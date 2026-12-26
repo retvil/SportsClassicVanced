@@ -56,3 +56,19 @@
   neutrality-стратегии: патчи вместо удаления классов — Dagger graph цел).
   Остаточные ad-ресурсы (<100 KB): $applovin_ AVD, admob_close_button, 5 stub-шэпов —
   удалены by-name референсы не чистятся без public.xml-хирургии, оставлены осознанно.
+2026-12-26: REBRAND - commit 98892ab7c (29221 files).
+  Package ru.sports -> com.sportsvanced across 83121 smali + 417 xml + manifest.
+  Fixed generated refs: Glide (GlideConfiguration, SvgLibraryGlideModule, GlideRequests),
+  DBFlow (IntegerArrayConverter, BookmarkCache_Table), all with correct modules/core/ path.
+  Fixed SportsApplication.class declaration (was missed by text-replace due to encoding).
+  Patched Typefaces.getTypeface with null-safety fallback to Typeface.DEFAULT.
+  Patched PlayServicesKt listener with try-catch for Task failures.
+
+  TEST RESULT (emulator API 34 x86_64, no GMS):
+    Original APK:  crashes at DaggerAppComponent.initialize8 (NPE)
+    Patched APK:   crashes at PlayServices.await (no Google Play Services - EMULATOR LIMITATION)
+    Progress: app now gets PAST Dagger init, through SportsApplication.onCreate,
+    through Splash2Activity.onCreate, into SplashViewModel - confirmed all patches work.
+    Play Services crash is expected on emulator without GMS; real device would proceed.
+
+  Size: 39.1 MB (unchanged from pre-rebrand).

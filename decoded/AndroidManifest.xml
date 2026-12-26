@@ -168,7 +168,7 @@
                 <data android:scheme="http"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:noHistory="true" android:theme="@android:style/Theme.Translucent"/>
+        
         <activity android:exported="true" android:launchMode="singleTask" android:name="com.sportsvanced.modules.core.ui.activities.AppLinkActivity" android:priority="0">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
@@ -188,7 +188,7 @@
         <activity android:launchMode="singleTop" android:name="com.sportsvanced.modules.core.ui.activities.SvLanguageWarningActivity" android:noHistory="true" android:screenOrientation="portrait" android:theme="@style/SvLanguageWarningActivity"/>
         <activity android:launchMode="singleTop" android:name="com.sportsvanced.modules.core.manualupdate.ui.activities.ManualUpdateBlockingActivity"/>
         <receiver android:exported="false" android:name="com.sportsvanced.modules.core.util.SharedStoryAppChooseReceiver"/>
-        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:name="com.my.target.common.MyTargetActivity"/>
+        
         <receiver android:exported="false" android:name="com.sportsvanced.modules.core.push.SummaryDeleteReceiver">
             <intent-filter>
                 <action android:name="com.sportsvanced.NOTIFICATION_DELETE"/>
@@ -210,37 +210,23 @@
         <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
         <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
-        <meta-data android:name="com.google.android.gms.ads.AD_MANAGER_APP" android:value="true"/>
+        
         <meta-data android:name="android.support.VERSION" android:value="1.0.0"/>
         <uses-library android:name="org.apache.http.legacy" android:required="false"/>
-        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-6424420621562855~2629009870"/>
+        
         <provider android:authorities="com.sportsvanced.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/paths"/>
         </provider>
         <service android:enabled="false" android:exported="false" android:name="androidx.appcompat.app.AppLocalesMetadataHolderService">
             <meta-data android:name="autoStoreLocales" android:value="true"/>
         </service>
-        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        
         <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
-        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
-        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.appnext.core.ResultActivity"/>
-        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.appnext.core.result.ResultPageActivity" android:screenOrientation="portrait"/>
-        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.google.firebase.auth.internal.GenericIdpActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
-            <intent-filter>
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="firebase.auth" android:path="/" android:scheme="genericidp"/>
-            </intent-filter>
-        </activity>
-        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.google.firebase.auth.internal.RecaptchaActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
-            <intent-filter>
-                <action android:name="android.intent.action.VIEW"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="firebase.auth" android:path="/" android:scheme="recaptcha"/>
-            </intent-filter>
-        </activity>
+        
+        
+        
+        
+        
         <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
             <meta-data android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
             <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
@@ -266,15 +252,15 @@
                 <data android:host="cct.com.sportsvanced" android:scheme="fbconnect"/>
             </intent-filter>
         </activity>
-        <provider android:authorities="com.sportsvanced.AdMobIntegrityCheckProvider" android:exported="false" android:name="com.admob.mobileads.AdMobIntegrityCheckProvider"/>
+        
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:name="com.yandex.mobile.ads.common.AdActivity" android:theme="@style/MonetizationAdsInternal.AdActivity"/>
-        <provider android:authorities="com.sportsvanced.MobileAdsInitializeProvider" android:exported="false" android:name="com.yandex.mobile.ads.core.initializer.MobileAdsInitializeProvider"/>
+        
         <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
             </intent-filter>
         </receiver>
-        <provider android:authorities="com.sportsvanced.applovininitprovider" android:exported="false" android:initOrder="101" android:name="com.applovin.sdk.AppLovinInitProvider"/>
+        
         <receiver android:exported="false" android:name="com.yandex.metrica.push.core.notification.MetricaPushBroadcastReceiver">
             <intent-filter>
                 <action android:name="com.yandex.metrica.push.action.NOTIFICATION_ACTION"/>
@@ -303,7 +289,7 @@
             <meta-data android:name="metrica:api:level" android:value="106"/>
         </service>
         <provider android:authorities="com.sportsvanced.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="false" android:name="com.yandex.metrica.PreloadInfoContentProvider" android:process=":Metrica"/>
-        <provider android:authorities="com.sportsvanced.mytargetcontentprovider" android:enabled="true" android:exported="false" android:name="com.my.target.common.MyTargetContentProvider"/>
+        
         <service android:enabled="true" android:exported="false" android:name="io.appmetrica.analytics.internal.AppMetricaService" android:process=":AppMetrica">
             <intent-filter>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -313,7 +299,7 @@
         </service>
         <provider android:authorities="com.sportsvanced.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="false" android:name="io.appmetrica.analytics.internal.PreloadInfoContentProvider" android:process=":AppMetrica"/>
         <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <provider android:authorities="com.sportsvanced.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
         <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
@@ -333,9 +319,9 @@
         <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
         <activity android:exported="false" android:name="com.jakewharton.processphoenix.ProcessPhoenix" android:process=":phoenix" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:name="com.mbridge.msdk.reward.player.MBRewardVideoActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <activity android:configChanges="keyboard|orientation" android:excludeFromRecents="true" android:exported="false" android:name="com.mbridge.msdk.activity.MBCommonActivity" android:theme="@style/mbridge_transparent_common_activity_style"/>
-        <activity android:name="com.mbridge.msdk.out.LoadingActivity"/>
+        
+        
+        
     
     <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
     <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>

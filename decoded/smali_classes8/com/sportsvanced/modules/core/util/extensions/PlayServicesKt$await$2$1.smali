@@ -1,4 +1,4 @@
-.class final Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$await$2$1;
+.class final Lru/sports/modules/core/util/extensions/PlayServicesKt$await$2$1;
 .super Ljava/lang/Object;
 .source "playServices.kt"
 
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt;->await(Lcom/google/android/gms/tasks/Task;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    value = Lru/sports/modules/core/util/extensions/PlayServicesKt;->await(Lcom/google/android/gms/tasks/Task;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -53,7 +53,7 @@
     .end annotation
 
     .line 0
-    iput-object p1, p0, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$await$2$1;->$cont:Lkotlinx/coroutines/CancellableContinuation;
+    iput-object p1, p0, Lru/sports/modules/core/util/extensions/PlayServicesKt$await$2$1;->$cont:Lkotlinx/coroutines/CancellableContinuation;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -77,7 +77,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
-    iget-object v0, p0, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$await$2$1;->$cont:Lkotlinx/coroutines/CancellableContinuation;
+    iget-object v0, p0, Lru/sports/modules/core/util/extensions/PlayServicesKt$await$2$1;->$cont:Lkotlinx/coroutines/CancellableContinuation;
 
     invoke-static {p1}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
 
