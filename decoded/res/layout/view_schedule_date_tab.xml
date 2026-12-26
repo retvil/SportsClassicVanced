@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_subheading" android:gravity="center_horizontal" android:id="@id/date" style="@style/TextDatePickerTab" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_subheading" android:gravity="center_horizontal" android:id="@id/date" style="@style/TextDatePickerTab" />
     <TextView android:gravity="center_horizontal" android:id="@id/day_of_week" android:layout_marginTop="-4.0dip" style="@style/TextDatePickerTab" />
 </LinearLayout>

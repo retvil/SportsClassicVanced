@@ -6,6 +6,6 @@
     <ImageView android:id="@id/medal" android:layout_width="18.0dip" android:layout_height="16.0dip" android:src="@drawable/ic_final_type_gold" android:adjustViewBounds="true" android:layout_marginEnd="8.0dip" />
     <TextView android:gravity="center_horizontal" android:id="@id/place" android:layout_width="18.0dip" android:layout_marginEnd="8.0dip" style="@style/TextPrimary" />
     <ImageView android:id="@id/flag" android:layout_width="wrap_content" android:layout_height="12.0dip" android:src="@drawable/flag_1285" android:adjustViewBounds="true" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/winner" android:layout_width="0.0dip" android:layout_weight="0.9" android:layout_marginStart="12.0dip" style="@style/TextPrimaryMedium" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/winner" android:layout_width="0.0dip" android:layout_weight="0.9" android:layout_marginStart="12.0dip" style="@style/TextPrimaryMedium" />
     <TextView android:id="@id/result" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" style="@style/TextSecondaryGray" />
 </LinearLayout>

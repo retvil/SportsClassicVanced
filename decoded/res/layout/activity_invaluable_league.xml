@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" style="@style/Toolbar" />
+    <com.sportsvanced.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" style="@style/Toolbar" />
     <ScrollView android:background="@color/black_il" android:layout_width="fill_parent" android:layout_height="fill_parent">
         <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container" android:layout_width="fill_parent" android:layout_height="wrap_content">
             <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="@color/gray_A4" android:gravity="end" android:id="@id/labelAge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/_18" android:fontFamily="sans-serif" android:layout_marginEnd="16.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />

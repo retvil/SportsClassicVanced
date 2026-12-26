@@ -3,10 +3,10 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/button_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="@dimen/mvp_button_container_margin_right">
         <LinearLayout android:gravity="center" android:id="@id/best_player_button" android:background="@drawable/bg_best_player" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
-            <ru.sports.modules.core.ui.view.text.RichTextView android:text="@string/vote_best_player" style="@style/PlayerVoteTextStyle" />
+            <com.sportsvanced.modules.core.ui.view.text.RichTextView android:text="@string/vote_best_player" style="@style/PlayerVoteTextStyle" />
         </LinearLayout>
         <LinearLayout android:gravity="center" android:id="@id/worse_player_button" android:background="@drawable/bg_worse_player" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
-            <ru.sports.modules.core.ui.view.text.RichTextView android:text="@string/vote_worse_player" style="@style/PlayerVoteTextStyle" />
+            <com.sportsvanced.modules.core.ui.view.text.RichTextView android:text="@string/vote_worse_player" style="@style/PlayerVoteTextStyle" />
         </LinearLayout>
     </LinearLayout>
     <ImageView android:layout_gravity="center|right" android:id="@id/close_button" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:src="@drawable/ic_close" />

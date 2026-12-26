@@ -3,7 +3,7 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="104.0dip" android:baselineAligned="false" android:weightSum="1.0">
         <LinearLayout android:id="@id/to_app" android:background="@drawable/item_list_selector" android:padding="@dimen/default_margin_hor" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
-            <ru.sports.modules.core.ui.view.RoundedImageView android:id="@id/logo" android:layout_width="72.0dip" android:layout_height="72.0dip" app:cornerRadius="2.0dip" xmlns:app="http://schemas.android.com/apk/res-auto" />
+            <com.sportsvanced.modules.core.ui.view.RoundedImageView android:id="@id/logo" android:layout_width="72.0dip" android:layout_height="72.0dip" app:cornerRadius="2.0dip" xmlns:app="http://schemas.android.com/apk/res-auto" />
             <TextView android:layout_gravity="center_vertical" android:id="@id/title" android:paddingLeft="16.0dip" style="@style/TextPrimary" />
         </LinearLayout>
         <LinearLayout android:gravity="center" android:id="@id/to_play_view" android:background="#fffafafa" android:layout_width="72.0dip" android:layout_height="fill_parent">

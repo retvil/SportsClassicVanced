@@ -3,9 +3,9 @@
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <FrameLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <include android:id="@id/dummy_item" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" layout="@layout/item_ad_bookmaker_carousel_entry" />
-        <ru.sports.modules.core.ui.view.NestedScrollableHost android:id="@id/scrollable_host" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.sportsvanced.modules.core.ui.view.NestedScrollableHost android:id="@id/scrollable_host" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
             <androidx.viewpager2.widget.ViewPager2 android:orientation="horizontal" android:id="@id/view_pager" android:paddingLeft="32.0dip" android:paddingRight="32.0dip" android:visibility="visible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" />
-        </ru.sports.modules.core.ui.view.NestedScrollableHost>
+        </com.sportsvanced.modules.core.ui.view.NestedScrollableHost>
     </FrameLayout>
-    <ru.sports.modules.core.ui.view.AgeRestrictionTextView android:id="@id/ads" android:layout_marginStart="@dimen/default_margin_hor" app:type="betting_ad" style="@style/AgeRestrictionTextView" />
+    <com.sportsvanced.modules.core.ui.view.AgeRestrictionTextView android:id="@id/ads" android:layout_marginStart="@dimen/default_margin_hor" app:type="betting_ad" style="@style/AgeRestrictionTextView" />
 </LinearLayout>

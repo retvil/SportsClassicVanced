@@ -2,12 +2,12 @@
 <LinearLayout android:orientation="vertical" android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="72.0dip"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip">
-        <ru.sports.modules.match.legacy.ui.view.LegacyScoreView android:id="@id/match_score" style="@style/ScoreViewIndexPage" />
+        <com.sportsvanced.modules.match.legacy.ui.view.LegacyScoreView android:id="@id/match_score" style="@style/ScoreViewIndexPage" />
         <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingTop="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginStart="8.0dip">
-            <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="12.0sp" android:textStyle="normal" android:textColor="#ff000000" android:id="@id/teams" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:fontFamily="sans-serif-medium" />
+            <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="12.0sp" android:textStyle="normal" android:textColor="#ff000000" android:id="@id/teams" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:fontFamily="sans-serif-medium" />
             <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/live" android:visibility="gone" android:text="@string/match_in_live" android:layout_marginEnd="4.0dip" style="@style/TextPrimaryAccent" />
-                <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="10.0sp" android:textStyle="normal" android:textColor="#ff9b9b9b" android:ellipsize="end" android:id="@id/tournament" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif" />
+                <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/live" android:visibility="gone" android:text="@string/match_in_live" android:layout_marginEnd="4.0dip" style="@style/TextPrimaryAccent" />
+                <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="10.0sp" android:textStyle="normal" android:textColor="#ff9b9b9b" android:ellipsize="end" android:id="@id/tournament" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif" />
             </LinearLayout>
         </LinearLayout>
     </LinearLayout>

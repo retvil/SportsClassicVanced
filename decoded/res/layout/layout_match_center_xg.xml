@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:background="@color/match_center_xg_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/xg_home" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/MatchCenterMatchXg" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/xg" android:paddingStart="4.0dip" android:paddingEnd="4.0dip" style="@style/MatchCenterMatchXg" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/xg_guest" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/MatchCenterMatchXg" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/xg_home" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/MatchCenterMatchXg" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/xg" android:paddingStart="4.0dip" android:paddingEnd="4.0dip" style="@style/MatchCenterMatchXg" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/xg_guest" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/MatchCenterMatchXg" />
 </LinearLayout>

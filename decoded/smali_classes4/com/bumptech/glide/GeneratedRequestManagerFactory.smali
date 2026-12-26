@@ -40,9 +40,9 @@
     .end annotation
 
     .line 18
-    new-instance v0, Lru/sports/modules/core/ui/util/gilde/GlideRequests;
+    new-instance v0, Lcom/sportsvanced/modules/core/ui/util/gilde/GlideRequests;
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lru/sports/modules/core/ui/util/gilde/GlideRequests;-><init>(Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/manager/Lifecycle;Lcom/bumptech/glide/manager/RequestManagerTreeNode;Landroid/content/Context;)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/sportsvanced/modules/core/ui/util/gilde/GlideRequests;-><init>(Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/manager/Lifecycle;Lcom/bumptech/glide/manager/RequestManagerTreeNode;Landroid/content/Context;)V
 
     return-object v0
 .end method

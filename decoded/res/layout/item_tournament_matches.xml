@@ -2,6 +2,6 @@
 <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="2.0dip"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <androidx.viewpager2.widget.ViewPager2 android:id="@id/pager" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
-    <ru.sports.modules.feed.ui.view.SliderDotsContainer android:id="@id/dots" android:layout_width="fill_parent" android:layout_height="48.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/pager" />
+    <com.sportsvanced.modules.feed.ui.view.SliderDotsContainer android:id="@id/dots" android:layout_width="fill_parent" android:layout_height="48.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/pager" />
     <View android:layout_gravity="bottom" android:layout_width="fill_parent" app:layout_constraintBottom_toBottomOf="parent" style="@style/ListDivider" />
 </androidx.constraintlayout.widget.ConstraintLayout>

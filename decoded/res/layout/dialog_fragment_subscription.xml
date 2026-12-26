@@ -11,6 +11,6 @@
             <TextView android:textSize="11.0sp" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/text_amediateka" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/text_amediateka" android:lineSpacingExtra="5.0sp" app:layout_constraintTop_toBottomOf="@id/divider" />
         </LinearLayout>
         <Button android:id="@id/subscription_btn" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:text="@string/know_more" android:textAllCaps="true" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" style="@style/GreenButton" />
-        <ru.sports.modules.core.ui.view.text.RichTextView android:textColor="@color/text_button" android:layout_gravity="center" android:id="@id/not_now" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="32.0dip" android:text="@string/not_now" android:textAllCaps="true" />
+        <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textColor="@color/text_button" android:layout_gravity="center" android:id="@id/not_now" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="32.0dip" android:text="@string/not_now" android:textAllCaps="true" />
     </LinearLayout>
 </ScrollView>

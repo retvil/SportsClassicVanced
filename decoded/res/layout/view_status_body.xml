@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.text.SizeableTextView android:textColorHighlight="@color/text_link_highlight" android:textColorLink="@color/text_link" android:id="@id/text" android:layout_marginLeft="@dimen/status_inner_margin" android:layout_marginRight="@dimen/status_inner_margin" android:layout_marginBottom="@dimen/status_inner_margin" android:text="Самый эмоциональный шахматный комментатор в прямом эфире!" app:textSizeFamily="body" style="@style/TextPrimary" />
-    <ru.sports.modules.statuses.ui.views.StatusAttachmentView android:id="@id/attachment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:textColorHighlight="@color/text_link_highlight" android:textColorLink="@color/text_link" android:id="@id/text" android:layout_marginLeft="@dimen/status_inner_margin" android:layout_marginRight="@dimen/status_inner_margin" android:layout_marginBottom="@dimen/status_inner_margin" android:text="Самый эмоциональный шахматный комментатор в прямом эфире!" app:textSizeFamily="body" style="@style/TextPrimary" />
+    <com.sportsvanced.modules.statuses.ui.views.StatusAttachmentView android:id="@id/attachment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
 </LinearLayout>

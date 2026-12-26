@@ -2,11 +2,11 @@
 <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
-        <ru.sports.modules.core.ui.view.ElevatedAppBar android:theme="@style/ThemeOverlay.Tabs" android:layout_width="fill_parent" android:layout_height="wrap_content">
-            <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" app:layout_scrollFlags="scroll|enterAlways" style="@style/Toolbar" />
+        <com.sportsvanced.modules.core.ui.view.ElevatedAppBar android:theme="@style/ThemeOverlay.Tabs" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.sportsvanced.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" app:layout_scrollFlags="scroll|enterAlways" style="@style/Toolbar" />
             <com.google.android.material.tabs.TabLayout android:id="@id/tabs" android:elevation="0.0dip" style="@style/TabsFixed" />
-        </ru.sports.modules.core.ui.view.ElevatedAppBar>
+        </com.sportsvanced.modules.core.ui.view.ElevatedAppBar>
         <androidx.viewpager2.widget.ViewPager2 android:id="@id/pager" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
-    <fragment android:name="ru.sports.modules.comments.ui.fragments.CommentInputFragment" android:id="@id/comment_input_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <fragment android:name="com.sportsvanced.modules.comments.ui.fragments.CommentInputFragment" android:id="@id/comment_input_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
 </FrameLayout>

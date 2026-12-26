@@ -2,5 +2,5 @@
 <LinearLayout android:orientation="vertical" android:id="@id/root" android:paddingBottom="4.0dip" android:visibility="visible" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/bannerContainer" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginTop="10.0dip" android:layout_marginRight="@dimen/default_margin_hor" android:layout_marginBottom="10.0dip" />
-    <ru.sports.modules.core.ui.view.AgeRestrictionTextView android:id="@id/ads" android:layout_marginStart="@dimen/default_margin_hor" style="@style/AgeRestrictionTextView" />
+    <com.sportsvanced.modules.core.ui.view.AgeRestrictionTextView android:id="@id/ads" android:layout_marginStart="@dimen/default_margin_hor" style="@style/AgeRestrictionTextView" />
 </LinearLayout>

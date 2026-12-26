@@ -2,10 +2,10 @@
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip">
-        <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="16.0sp" android:textStyle="bold" android:gravity="end" android:id="@id/time" android:layout_width="46.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" style="@style/TextPrimaryMedium" />
+        <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="16.0sp" android:textStyle="bold" android:gravity="end" android:id="@id/time" android:layout_width="46.0dip" android:layout_marginRight="16.0dip" android:maxLines="1" style="@style/TextPrimaryMedium" />
         <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="16.0dip">
             <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="0.9">
-                <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/competition" style="@style/TextSubheading" />
+                <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/competition" style="@style/TextSubheading" />
                 <TextView android:id="@id/type" android:layout_marginTop="2.0dip" style="@style/TextPrimaryGray" />
             </LinearLayout>
             <ImageView android:gravity="center" android:layout_gravity="end|center|top" android:id="@id/calendar" android:background="@drawable/ic_schedule_item_calendar" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginLeft="16.0dip" />
@@ -14,7 +14,7 @@
     <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <LinearLayout android:orientation="vertical" android:id="@id/results_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
         <LinearLayout android:orientation="vertical" android:id="@id/more_results_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
-        <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/show_more_results" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_marginLeft="74.0dip" android:text="@string/action_more_results" style="@style/LinkActionButton" />
+        <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/show_more_results" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_marginLeft="74.0dip" android:text="@string/action_more_results" style="@style/LinkActionButton" />
         <View android:id="@id/short_divider" android:layout_marginLeft="74.0dip" android:layout_marginTop="16.0dip" style="@style/ListDivider" />
     </LinearLayout>
     <View android:id="@id/long_divider" android:layout_marginTop="16.0dip" style="@style/ListDivider" />

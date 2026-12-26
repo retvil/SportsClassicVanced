@@ -4,11 +4,11 @@
     <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
         <FrameLayout android:id="@id/non_video_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
             <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_refresh" android:layout_width="fill_parent" android:layout_height="fill_parent">
-                <ru.sports.modules.core.ui.util.web.VideoEnabledWebView android:id="@id/web_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.sportsvanced.modules.core.ui.util.web.VideoEnabledWebView android:id="@id/web_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
             </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
         </FrameLayout>
         <FrameLayout android:id="@id/video_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
     </FrameLayout>
     <include android:id="@id/zero_data" android:background="@color/background" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/view_zero_data2" />
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:background="@color/background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" android:background="@color/background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
 </FrameLayout>

@@ -3,5 +3,5 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <TextView android:id="@id/time" style="@style/TextPrimaryGray" />
     <TextView android:id="@id/blogTitle" style="@style/TextPrimary" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/title" android:paddingTop="@dimen/content_title_top_padding" style="@style/TextContentTitle" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/title" android:paddingTop="@dimen/content_title_top_padding" style="@style/TextContentTitle" />
 </LinearLayout>

@@ -4,5 +4,5 @@
     <Space android:id="@id/anchor_stub" android:layout_width="0.0dip" android:layout_height="220.0dip" android:layout_centerInParent="true" />
     <ViewStub android:id="@id/stub_zero" android:layout="@layout/view_zero" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/anchor_stub" />
     <ViewStub android:id="@id/stub_error" android:layout="@layout/view_error" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/anchor_stub" />
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:background="@color/background" android:paddingBottom="56.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" android:background="@color/background" android:paddingBottom="56.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="56.0dip" />
 </merge>

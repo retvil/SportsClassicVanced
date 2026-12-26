@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.AdjustableImageView android:layout_gravity="center" android:id="@id/image" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+    <com.sportsvanced.modules.core.ui.view.AdjustableImageView android:layout_gravity="center" android:id="@id/image" android:layout_width="fill_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" />
     <com.wang.avi.AVLoadingIndicatorView android:layout_gravity="center" android:id="@id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content" app:indicatorColor="@color/white" app:indicatorName="LineScaleIndicator" />
     <ImageView android:layout_gravity="start|bottom|center" android:id="@id/gif_icon" android:visibility="gone" android:layout_width="43.0dip" android:layout_height="25.0dip" android:layout_margin="8.0dip" android:src="@drawable/ic_gif" />
 </merge>

@@ -2,8 +2,8 @@
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <com.google.android.material.tabs.TabLayout android:id="@id/tabs" android:background="@color/primary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="@dimen/toolbar_elevation" app:tabIndicatorColor="@color/tab_selected_color" app:tabMode="scrollable" app:tabSelectedTextColor="@color/tab_selected_color" app:tabTextColor="@color/white" />
-    <ru.sports.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
+    <com.sportsvanced.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
         <androidx.viewpager.widget.ViewPager android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
         <include layout="@layout/include_network_fragment_football" />
-    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+    </com.sportsvanced.modules.core.ui.view.ShadowFrameLayout>
 </LinearLayout>

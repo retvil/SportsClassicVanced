@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout android:id="@id/container_login" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
+    <com.sportsvanced.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
         <ScrollView android:id="@id/scroll" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
             <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/profile_margin_side" android:paddingTop="32.0dip" android:paddingRight="@dimen/profile_margin_side" android:paddingBottom="@dimen/default_margin_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                <ru.sports.modules.core.ui.view.AutofitButton android:id="@id/login_fb" android:background="@drawable/bg_button_fb" android:text="@string/sign_in_fb" android:contentDescription="@string/desc_login_fb" android:drawableStart="@drawable/ic_social_fb" style="@style/SocialButtonDark" />
-                <ru.sports.modules.core.ui.view.AutofitButton android:id="@id/login_vk" android:background="@drawable/bg_button_vk" android:text="@string/sign_in_vk" android:contentDescription="@string/desc_login_vk" android:drawableStart="@drawable/ic_social_vk" style="@style/SocialButtonDark" />
-                <ru.sports.modules.core.ui.view.AutofitButton android:id="@id/login_gp" android:background="@drawable/bg_button_gp" android:text="@string/sign_in_gp" android:contentDescription="@string/desc_login_gp" android:drawableStart="@drawable/ic_social_gp" android:forceDarkAllowed="false" style="@style/SocialButtonWhite" />
+                <com.sportsvanced.modules.core.ui.view.AutofitButton android:id="@id/login_fb" android:background="@drawable/bg_button_fb" android:text="@string/sign_in_fb" android:contentDescription="@string/desc_login_fb" android:drawableStart="@drawable/ic_social_fb" style="@style/SocialButtonDark" />
+                <com.sportsvanced.modules.core.ui.view.AutofitButton android:id="@id/login_vk" android:background="@drawable/bg_button_vk" android:text="@string/sign_in_vk" android:contentDescription="@string/desc_login_vk" android:drawableStart="@drawable/ic_social_vk" style="@style/SocialButtonDark" />
+                <com.sportsvanced.modules.core.ui.view.AutofitButton android:id="@id/login_gp" android:background="@drawable/bg_button_gp" android:text="@string/sign_in_gp" android:contentDescription="@string/desc_login_gp" android:drawableStart="@drawable/ic_social_gp" android:forceDarkAllowed="false" style="@style/SocialButtonWhite" />
                 <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="8.0dip">
                     <View android:layout_gravity="center_vertical" android:background="#ffeeeeee" android:layout_height="1.0dip" style="@style/ListDivider" />
                     <TextView android:gravity="top" android:layout_gravity="bottom|center" android:background="@color/white" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:text="или" style="@style/TextPrimaryGray" />
                 </FrameLayout>
                 <EditText android:id="@id/email" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="8.0dip" android:hint="@string/hint_email" android:inputType="textEmailAddress" android:imeOptions="flagNoExtractUi" android:nextFocusForward="@id/profile_password" style="@style/LinedInput" />
-                <ru.sports.modules.core.ui.view.PasswordView android:id="@id/password" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="8.0dip" app:pv_hint="@string/hint_password" />
+                <com.sportsvanced.modules.core.ui.view.PasswordView android:id="@id/password" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginTop="22.0dip" android:layout_marginRight="8.0dip" app:pv_hint="@string/hint_password" />
                 <TextView android:id="@id/forgot_psw_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/forgot_password" android:layout_marginStart="8.0dip" style="@style/LinkActionButton" />
-                <ru.sports.modules.core.ui.view.ProgressButton android:id="@id/login_button" android:layout_height="40.0dip" android:layout_marginTop="40.0dip" android:text="@string/login_button" android:textAllCaps="true" style="@style/GreenButton" />
+                <com.sportsvanced.modules.core.ui.view.ProgressButton android:id="@id/login_button" android:layout_height="40.0dip" android:layout_marginTop="40.0dip" android:text="@string/login_button" android:textAllCaps="true" style="@style/GreenButton" />
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="8.0dip" android:text="@string/sign_up_propose" style="@style/TextPrimary" />
                 <TextView android:id="@id/sign_up_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="@string/sign_up_action" style="@style/LinkActionButton" />
                 <Space android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
                 <TextView android:gravity="center" android:id="@id/agreement" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" style="@style/TextPrimary" />
             </LinearLayout>
         </ScrollView>
-    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+    </com.sportsvanced.modules.core.ui.view.ShadowFrameLayout>
 </FrameLayout>

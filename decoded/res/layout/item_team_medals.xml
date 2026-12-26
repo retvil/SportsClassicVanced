@@ -3,9 +3,9 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
         <TextView android:id="@id/silver" android:background="@drawable/img_medal_silver_2" style="@style/TeamMedalsTextView" />
-        <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/gold" android:background="@drawable/img_medal_gold_2" android:layout_marginStart="16.0dip" style="@style/TeamMedalsTextView" />
+        <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/gold" android:background="@drawable/img_medal_gold_2" android:layout_marginStart="16.0dip" style="@style/TeamMedalsTextView" />
         <TextView android:id="@id/bronze" android:background="@drawable/img_medal_bronze_2" android:layout_marginStart="16.0dip" style="@style/TeamMedalsTextView" />
     </LinearLayout>
-    <ru.sports.modules.core.ui.view.text.RichTextView android:layout_gravity="center_horizontal" android:id="@id/total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="24.0dip" style="@style/TextPrimaryMedium" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:layout_gravity="center_horizontal" android:id="@id/total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="24.0dip" style="@style/TextPrimaryMedium" />
     <View style="@style/ListDivider" />
 </LinearLayout>

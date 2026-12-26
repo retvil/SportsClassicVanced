@@ -1,0 +1,175 @@
+.class public final Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;
+.super Lcom/hannesdorfmann/adapterdelegates4/AbsListItemAdapterDelegate;
+.source "UniteAdRequestDelegate.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate$Companion;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/hannesdorfmann/adapterdelegates4/AbsListItemAdapterDelegate<",
+        "Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;",
+        "Lcom/sportsvanced/modules/core/ui/items/Item;",
+        "Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate$Companion;
+
+.field private static final VIEW_TYPE:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;->Companion:Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate$Companion;
+
+    .line 13
+    sget v0, Lcom/sportsvanced/modules/ads/R$layout;->item_ad_request:I
+
+    sput v0, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;->VIEW_TYPE:I
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 10
+    invoke-direct {p0}, Lcom/hannesdorfmann/adapterdelegates4/AbsListItemAdapterDelegate;-><init>()V
+
+    return-void
+.end method
+
+.method public static final synthetic access$getVIEW_TYPE$cp()I
+    .locals 1
+
+    .line 9
+    sget v0, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;->VIEW_TYPE:I
+
+    return v0
+.end method
+
+
+# virtual methods
+.method public bridge synthetic isForViewType(Ljava/lang/Object;Ljava/util/List;I)Z
+    .locals 0
+
+    .line 9
+    check-cast p1, Lcom/sportsvanced/modules/core/ui/items/Item;
+
+    invoke-virtual {p0, p1, p2, p3}, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;->isForViewType(Lcom/sportsvanced/modules/core/ui/items/Item;Ljava/util/List;I)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method protected isForViewType(Lcom/sportsvanced/modules/core/ui/items/Item;Ljava/util/List;I)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/sportsvanced/modules/core/ui/items/Item;",
+            "Ljava/util/List<",
+            "Lcom/sportsvanced/modules/core/ui/items/Item;",
+            ">;I)Z"
+        }
+    .end annotation
+
+    const-string p3, "item"
+
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p3, "items"
+
+    invoke-static {p2, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 27
+    instance-of p1, p1, Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;
+
+    return p1
+.end method
+
+.method public bridge synthetic onBindViewHolder(Ljava/lang/Object;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Ljava/util/List;)V
+    .locals 0
+
+    .line 9
+    check-cast p1, Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;
+
+    check-cast p2, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;
+
+    invoke-virtual {p0, p1, p2, p3}, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;->onBindViewHolder(Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method protected onBindViewHolder(Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;Ljava/util/List;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;",
+            "Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;",
+            "Ljava/util/List<",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 0
+    const-string v0, "item"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p1, "holder"
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p1, "payloads"
+
+    invoke-static {p3, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onCreateViewHolder(Landroid/view/ViewGroup;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    .locals 0
+
+    .line 9
+    invoke-virtual {p0, p1}, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestDelegate;->onCreateViewHolder(Landroid/view/ViewGroup;)Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method protected onCreateViewHolder(Landroid/view/ViewGroup;)Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;
+    .locals 1
+
+    const-string v0, "parent"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17
+    new-instance v0, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;
+
+    invoke-direct {v0, p1}, Lcom/sportsvanced/modules/ads/framework/unite/view/UniteAdRequestHolder;-><init>(Landroid/view/ViewGroup;)V
+
+    return-object v0
+.end method

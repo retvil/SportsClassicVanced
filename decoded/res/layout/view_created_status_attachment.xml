@@ -5,7 +5,7 @@
         <FrameLayout android:id="@id/progress" android:background="@color/bg_status_attachment" android:layout_width="fill_parent" android:layout_height="78.0dip">
             <com.wang.avi.AVLoadingIndicatorView android:layout_gravity="center" android:layout_width="36.0dip" android:layout_height="36.0dip" app:indicatorColor="#ffe0e0e0" app:indicatorName="LineScaleIndicator" />
         </FrameLayout>
-        <ru.sports.modules.statuses.ui.views.StatusAttachmentView android:id="@id/attachment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.sportsvanced.modules.statuses.ui.views.StatusAttachmentView android:id="@id/attachment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
         <FrameLayout android:layout_gravity="end|center|top" android:id="@id/cancel_attachment" android:layout_width="40.0dip" android:layout_height="40.0dip">
             <View android:layout_gravity="end|center|top" android:background="@drawable/ic_status_cancel_attachment" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginEnd="8.0dip" />
         </FrameLayout>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.match.ui.views.ChatMessageTextView android:id="@id/chat_message_content_text" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:paddingStart="12.0dip" android:paddingEnd="8.0dip" app:color="@color/chat_other_bg" app:cornerRadius="2.0dip" app:isTriangleOnLeftSide="true" app:triangleHeight="@dimen/chat_message_triangle_size" app:triangleWidth="@dimen/chat_message_triangle_size" style="@style/TextPrimary" />
+    <com.sportsvanced.modules.match.ui.views.ChatMessageTextView android:id="@id/chat_message_content_text" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:paddingStart="12.0dip" android:paddingEnd="8.0dip" app:color="@color/chat_other_bg" app:cornerRadius="2.0dip" app:isTriangleOnLeftSide="true" app:triangleHeight="@dimen/chat_message_triangle_size" app:triangleWidth="@dimen/chat_message_triangle_size" style="@style/TextPrimary" />
     <TextView android:layout_gravity="center_vertical" android:id="@id/chat_message_date" android:layout_marginStart="8.0dip" style="@style/TextPrimaryGray" />
     <Space android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
 </merge>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/header" style="@style/TextSectionTitle" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/header" style="@style/TextSectionTitle" />
     <LinearLayout android:orientation="vertical" android:id="@id/items_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
     <View style="@style/ListDivider" />
 </LinearLayout>

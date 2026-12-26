@@ -2,5 +2,5 @@
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android">
     <ImageView android:id="@id/team_logo" android:layout_width="74.0dip" android:layout_height="74.0dip" />
-    <ru.sports.modules.core.ui.view.AutofitTextView android:gravity="center" android:id="@id/team_name" android:layout_height="32.0dip" style="@style/TeamTextAppearance" />
+    <com.sportsvanced.modules.core.ui.view.AutofitTextView android:gravity="center" android:id="@id/team_name" android:layout_height="32.0dip" style="@style/TeamTextAppearance" />
 </merge>

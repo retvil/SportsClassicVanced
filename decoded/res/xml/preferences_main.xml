@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.settings.ui.preferences.FavTeamPreference android:enabled="false" android:title="@string/prefs_favourite_team" android:key="$my_team" app:isPreferenceVisible="false" app:layout="@layout/view_team_preference" />
+    <com.sportsvanced.modules.settings.ui.preferences.FavTeamPreference android:enabled="false" android:title="@string/prefs_favourite_team" android:key="$my_team" app:isPreferenceVisible="false" app:layout="@layout/view_team_preference" />
     <PreferenceCategory android:title="@string/prefs_category_account" android:key="account_category" app:layout="@layout/view_preference_category">
-        <ru.sports.modules.settings.ui.preferences.ProfilePreference android:key="$account" app:layout="@layout/view_preference_profile" />
+        <com.sportsvanced.modules.settings.ui.preferences.ProfilePreference android:key="$account" app:layout="@layout/view_preference_profile" />
         <Preference app:layout="@layout/view_preference_divider" />
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/prefs_category_notifications" app:layout="@layout/view_preference_category">

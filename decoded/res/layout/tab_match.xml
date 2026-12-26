@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ru.sports.modules.match.legacy.ui.view.MatchTab style="@style/MatchTab" />
+<com.sportsvanced.modules.match.legacy.ui.view.MatchTab style="@style/MatchTab" />

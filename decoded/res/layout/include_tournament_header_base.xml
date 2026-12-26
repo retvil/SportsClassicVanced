@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center_vertical" android:id="@id/column0" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="4.0dip" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/TextHeader" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column1" android:paddingLeft="4.0dip" style="@style/TournamentTableHeaderTextCell" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column2" style="@style/TournamentTableHeaderTextCell" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column3" style="@style/TournamentTableHeaderTextCell" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column4" style="@style/TournamentTableHeaderTextCell" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column5" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:gravity="center_vertical" android:id="@id/column0" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="4.0dip" android:layout_width="0.0dip" android:layout_weight="1.0" style="@style/TextHeader" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column1" android:paddingLeft="4.0dip" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column2" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column3" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column4" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column5" style="@style/TournamentTableHeaderTextCell" />
 </merge>

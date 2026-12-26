@@ -4,5 +4,5 @@
     <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent">
         <ViewStub android:layout_gravity="bottom" android:id="@id/antihate_warning" android:layout="@layout/layout_antihate_comment_warning" android:inflatedId="@id/antihate_warning" android:layout_width="fill_parent" android:layout_height="wrap_content" />
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
-    <ru.sports.modules.comments.ui.views.CommentInputScreenLayout android:id="@id/comment_input_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.comments.ui.views.CommentInputScreenLayout android:id="@id/comment_input_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
 </FrameLayout>

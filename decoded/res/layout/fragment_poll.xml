@@ -7,6 +7,6 @@
             <include android:id="@id/poll_view" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/image" layout="@layout/item_poll" />
         </androidx.constraintlayout.widget.ConstraintLayout>
     </androidx.core.widget.NestedScrollView>
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

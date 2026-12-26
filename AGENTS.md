@@ -20,12 +20,14 @@ ad SDK strip + internal optimization при 100% сохранении функц
 $env:JAVA_HOME = "D:\Project\SportsClassicVanced\tools\jdk\jdk-21.0.5+11"
 # ВСЕГДА background (8 DEX, минуты; 600s foreground timeout падал)
 java -jar tools\apktool.jar b decoded -o patched-unsigned.apk -f --no-crunch
-tools\bt\android-14\zipalign.exe -f -p 4 patched-unsigned.apk aligned.apk
+# 16KB page alignment (Android 15+ / Play Store requirement Nov 2025)
+tools\bt\android-14\zipalign.exe -v -c -P 16 -p 4 patched-unsigned.apk aligned.apk
 java -cp tools\bt\android-14\lib\apksigner.jar com.android.apksigner.ApkSignerTool `
   sign --ks .agents\debug.keystore --ks-pass pass:android `
   --ks-key-alias androiddebugkey --key-pass pass:android aligned.apk  # in-place!
 Copy-Item aligned.apk SportsClassicNoAds.apk -Force
 ```
+- zipalign: `-P 16` (16KB page alignment), `-v -c` (verify), `-p 4` (page size 4KB for APK)
 - apksigner: `--ks` (не `-k`), один positional arg (in-place), потом copy.
 - Ошибки билда: grep `error:` в build-log.txt (не `W:` warnings).
 - Keystore: `.agents/debug.keystore` (android/androiddebugkey).

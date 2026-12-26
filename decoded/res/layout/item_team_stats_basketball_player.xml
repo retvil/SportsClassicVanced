@@ -2,9 +2,9 @@
 <RelativeLayout android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="48.0dip"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <include android:id="@id/player" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/matches_played" android:layout_alignParentLeft="true" layout="@layout/item_team_stats_player" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/matches_played" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/points_avg" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/points_avg" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/passes_avg" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/passes_avg" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/rebounds_avg" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/rebounds_avg" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_marginEnd="8.0dip" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/matches_played" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/points_avg" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/points_avg" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/passes_avg" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/passes_avg" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_toLeftOf="@id/rebounds_avg" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/rebounds_avg" android:layout_width="40.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_marginEnd="8.0dip" />
     <View android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
 </RelativeLayout>

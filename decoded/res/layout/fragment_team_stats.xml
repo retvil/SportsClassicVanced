@@ -3,6 +3,6 @@
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <include android:id="@id/spinners" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/item_spinners" />
     <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/spinners" />
-    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Progress" />
+    <com.sportsvanced.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Progress" />
 </androidx.constraintlayout.widget.ConstraintLayout>

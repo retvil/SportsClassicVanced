@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.ElevatedAppBar android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" app:layout_scrollFlags="scroll|enterAlways" style="@style/Toolbar" />
+    <com.sportsvanced.modules.core.ui.view.ElevatedAppBar android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.sportsvanced.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" app:layout_scrollFlags="scroll|enterAlways" style="@style/Toolbar" />
         <com.google.android.material.tabs.TabLayout android:id="@id/tabs" android:background="@color/primary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/toolbar" style="@style/Tabs" />
-    </ru.sports.modules.core.ui.view.ElevatedAppBar>
+    </com.sportsvanced.modules.core.ui.view.ElevatedAppBar>
     <androidx.viewpager.widget.ViewPager android:id="@id/pager" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
-    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:visibility="gone" style="@style/Progress" />
+    <com.sportsvanced.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" android:visibility="gone" style="@style/Progress" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

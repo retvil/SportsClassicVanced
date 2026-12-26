@@ -8,7 +8,7 @@
         <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:translationZ="-1.0dip" />
     </LinearLayout>
     <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <ru.sports.modules.matchcenter.ui.views.calendar.MatchCenterCalendarView android:id="@id/calendar" android:layout_width="fill_parent" android:layout_height="@dimen/match_center_calendar_height" />
+        <com.sportsvanced.modules.matchcenter.ui.views.calendar.MatchCenterCalendarView android:id="@id/calendar" android:layout_width="fill_parent" android:layout_height="@dimen/match_center_calendar_height" />
         <View android:background="@color/match_center_calendar_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:forceDarkAllowed="false" />
     </LinearLayout>
     <ViewStub android:id="@id/snackbar" android:layout="@layout/layout_match_center_snackbar" android:inflatedId="@id/snackbar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/match_center_calendar_height" />

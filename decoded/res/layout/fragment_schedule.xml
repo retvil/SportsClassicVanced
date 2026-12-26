@@ -2,7 +2,7 @@
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.Tabs" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
-        <ru.sports.modules.core.ui.view.FlexibleTabLayout android:id="@id/tabs" style="@style/ScheduleTabs" />
+        <com.sportsvanced.modules.core.ui.view.FlexibleTabLayout android:id="@id/tabs" style="@style/ScheduleTabs" />
     </com.google.android.material.appbar.AppBarLayout>
     <androidx.viewpager.widget.ViewPager android:id="@id/pager" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
 </LinearLayout>

@@ -8,7 +8,7 @@
         <ImageView android:id="@id/sportsChoice" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sports_choice" app:layout_constraintBottom_toBottomOf="@id/description" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/description" />
         <FrameLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="40.0dip" android:layout_marginTop="12.0dip" android:layout_marginEnd="16.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/sportsChoice">
             <include android:layout_gravity="start" android:id="@id/infoContainer" android:layout_width="40.0dip" android:layout_height="40.0dip" layout="@layout/include_bookmaker_info_button" />
-            <ru.sports.modules.bookmaker.bonus.ui.views.BookmakerBonusButton android:layout_gravity="end" android:id="@id/bonusButton" android:layout_width="248.0dip" android:layout_height="40.0dip" />
+            <com.sportsvanced.modules.bookmaker.bonus.ui.views.BookmakerBonusButton android:layout_gravity="end" android:id="@id/bonusButton" android:layout_width="248.0dip" android:layout_height="40.0dip" />
         </FrameLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>
 </androidx.cardview.widget.CardView>

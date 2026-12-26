@@ -2,8 +2,8 @@
 <FrameLayout android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout android:orientation="vertical" android:id="@id/news_authors" android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <ru.sports.modules.core.ui.view.text.SizeableTextView android:id="@id/published_by" app:textSizeFamily="body" style="@style/TextPrimaryGray" />
-        <ru.sports.modules.core.ui.view.text.SizeableTextView android:id="@id/source" app:textSizeFamily="body" style="@style/TextPrimaryGray" />
+        <com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:id="@id/published_by" app:textSizeFamily="body" style="@style/TextPrimaryGray" />
+        <com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:id="@id/source" app:textSizeFamily="body" style="@style/TextPrimaryGray" />
     </LinearLayout>
-    <ru.sports.modules.core.ui.view.text.SizeableTextView android:id="@id/article_authors" app:textSizeFamily="body" style="@style/TextPrimaryMedium" />
+    <com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:id="@id/article_authors" app:textSizeFamily="body" style="@style/TextPrimaryMedium" />
 </FrameLayout>

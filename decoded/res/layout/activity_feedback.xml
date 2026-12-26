@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" style="@style/Toolbar" />
-    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:shadowHeight="@dimen/appbar_compat_shadow_height" app:shadowVisible="@bool/compat_shadow">
+    <com.sportsvanced.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" style="@style/Toolbar" />
+    <com.sportsvanced.modules.core.ui.view.ShadowFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:shadowHeight="@dimen/appbar_compat_shadow_height" app:shadowVisible="@bool/compat_shadow">
         <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
             <FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="56.0dip">
                 <TextView android:id="@id/support_label_name" android:text="@string/hint_your_name" style="@style/FeedbackLabel" />
@@ -17,5 +17,5 @@
             <EditText android:id="@id/message" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:hint="@string/hint_message" android:inputType="textMultiLine" style="@style/FeedbackSubject" />
             <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
         </LinearLayout>
-    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+    </com.sportsvanced.modules.core.ui.view.ShadowFrameLayout>
 </LinearLayout>

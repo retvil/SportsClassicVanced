@@ -5,8 +5,8 @@
     <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <include layout="@layout/include_chat_event_vote" />
         <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
-            <ru.sports.modules.match.ui.views.OnlineScoreView android:layout_gravity="center_horizontal" android:id="@id/online_score_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:forceDarkAllowed="false" />
-            <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/team_names" android:layout_marginTop="8.0dip" style="@style/TextPrimaryMedium" />
+            <com.sportsvanced.modules.match.ui.views.OnlineScoreView android:layout_gravity="center_horizontal" android:id="@id/online_score_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:forceDarkAllowed="false" />
+            <com.sportsvanced.modules.core.ui.view.text.RichTextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/team_names" android:layout_marginTop="8.0dip" style="@style/TextPrimaryMedium" />
             <TextView android:layout_gravity="center_horizontal" android:layout_marginTop="2.0dip" android:text="@string/match_status_finished" style="@style/TextSecondaryGray" />
         </LinearLayout>
     </RelativeLayout>

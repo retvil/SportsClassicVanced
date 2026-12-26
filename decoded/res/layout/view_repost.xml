@@ -3,7 +3,7 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:background="@drawable/bg_borderless_button" android:layout_width="fill_parent" android:layout_height="fill_parent">
         <ImageView android:id="@id/icon" android:layout_width="18.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_repost" />
-        <ru.sports.modules.core.ui.view.text.RichTextView android:textColor="@color/txt_repost_count" android:id="@id/count" android:layout_marginLeft="8.0dip" android:layout_marginRight="16.0dip" android:text="54" style="@style/TextPrimaryMedium" />
+        <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textColor="@color/txt_repost_count" android:id="@id/count" android:layout_marginLeft="8.0dip" android:layout_marginRight="16.0dip" android:text="54" style="@style/TextPrimaryMedium" />
     </LinearLayout>
     <ProgressBar android:layout_gravity="center" android:id="@id/progress" android:visibility="gone" android:layout_width="52.0dip" android:layout_height="25.0dip" android:layout_marginLeft="-2.0dip" android:layout_marginStart="-2.0dip" />
 </FrameLayout>

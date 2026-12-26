@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field private final appGlideModule:Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;
+.field private final appGlideModule:Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;
 
 
 # direct methods
@@ -15,11 +15,11 @@
     invoke-direct {p0}, Lcom/bumptech/glide/GeneratedAppGlideModule;-><init>()V
 
     .line 17
-    new-instance p1, Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;
+    new-instance p1, Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;
 
-    invoke-direct {p1}, Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;-><init>()V
+    invoke-direct {p1}, Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;-><init>()V
 
-    iput-object p1, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;
+    iput-object p1, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;
 
     const/4 p1, 0x3
 
@@ -65,9 +65,9 @@
     .end param
 
     .line 27
-    iget-object v0, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;
+    iget-object v0, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;
 
-    invoke-virtual {v0, p1, p2}, Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;->applyOptions(Landroid/content/Context;Lcom/bumptech/glide/GlideBuilder;)V
+    invoke-virtual {v0, p1, p2}, Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;->applyOptions(Landroid/content/Context;Lcom/bumptech/glide/GlideBuilder;)V
 
     return-void
 .end method
@@ -124,7 +124,7 @@
     .locals 1
 
     .line 40
-    iget-object v0, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;
+    iget-object v0, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;
 
     invoke-virtual {v0}, Lcom/bumptech/glide/module/AppGlideModule;->isManifestParsingEnabled()Z
 
@@ -156,16 +156,16 @@
     invoke-virtual {v0, p1, p2, p3}, Lcom/bumptech/glide/integration/okhttp3/OkHttpLibraryGlideModule;->registerComponents(Landroid/content/Context;Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/Registry;)V
 
     .line 34
-    new-instance v0, Lru/sports/modules/core/ui/util/gilde/SvgLibraryGlideModule;
+    new-instance v0, Lcom/sportsvanced/modules/core/ui/util/gilde/SvgLibraryGlideModule;
 
-    invoke-direct {v0}, Lru/sports/modules/core/ui/util/gilde/SvgLibraryGlideModule;-><init>()V
+    invoke-direct {v0}, Lcom/sportsvanced/modules/core/ui/util/gilde/SvgLibraryGlideModule;-><init>()V
 
-    invoke-virtual {v0, p1, p2, p3}, Lru/sports/modules/core/ui/util/gilde/SvgLibraryGlideModule;->registerComponents(Landroid/content/Context;Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/Registry;)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/sportsvanced/modules/core/ui/util/gilde/SvgLibraryGlideModule;->registerComponents(Landroid/content/Context;Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/Registry;)V
 
     .line 35
-    iget-object v0, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;
+    iget-object v0, p0, Lcom/bumptech/glide/GeneratedAppGlideModuleImpl;->appGlideModule:Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;
 
-    invoke-virtual {v0, p1, p2, p3}, Lru/sports/modules/core/ui/util/gilde/GlideConfiguration;->registerComponents(Landroid/content/Context;Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/Registry;)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/sportsvanced/modules/core/ui/util/gilde/GlideConfiguration;->registerComponents(Landroid/content/Context;Lcom/bumptech/glide/Glide;Lcom/bumptech/glide/Registry;)V
 
     return-void
 .end method

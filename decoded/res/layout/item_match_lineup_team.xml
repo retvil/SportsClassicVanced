@@ -2,5 +2,5 @@
 <LinearLayout android:gravity="center" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="40.0dip"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <ImageView android:id="@id/team_logo" android:layout_width="30.0dip" android:layout_height="30.0dip" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="20.0sp" android:textColor="@color/text_black" android:ellipsize="end" android:id="@id/team_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:maxLines="1" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="20.0sp" android:textColor="@color/text_black" android:ellipsize="end" android:id="@id/team_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:maxLines="1" />
 </LinearLayout>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.match.legacy.ui.view.match.MvpVotingPanel android:id="@id/mvp_vote_panel" android:background="#ff0393f4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_alignParentBottom="true" />
+    <com.sportsvanced.modules.match.legacy.ui.view.match.MvpVotingPanel android:id="@id/mvp_vote_panel" android:background="#ff0393f4" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_alignParentBottom="true" />
     <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/mvp_vote_panel" android:layout_alignParentTop="true" android:layout_alignWithParentIfMissing="true">
         <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
     </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

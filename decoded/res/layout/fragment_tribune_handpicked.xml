@@ -4,6 +4,6 @@
     <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefresh" android:layout_width="fill_parent" android:layout_height="fill_parent">
         <androidx.recyclerview.widget.RecyclerView android:id="@id/posts_list" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" />
     </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
-    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
+    <com.sportsvanced.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
 </LinearLayout>

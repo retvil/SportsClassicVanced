@@ -2,5 +2,5 @@
 <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <View android:id="@id/divider" style="@style/ListDivider" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/title" style="@style/TextSectionTitle" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/title" style="@style/TextSectionTitle" />
 </FrameLayout>

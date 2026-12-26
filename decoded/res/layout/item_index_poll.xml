@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.text.SizeableTextView android:id="@id/title" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginRight="@dimen/default_margin_hor" android:text="@string/dummy_poll_title" app:textSizeFamily="title" app:textSizeFamilyGroup="feed_list" style="@style/TextPrimary" />
-    <ru.sports.modules.core.ui.view.text.SizeableTextView android:id="@id/votes_count" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginRight="@dimen/default_margin_hor" android:text="@string/dummy_votes_count" app:textSizeFamily="title" app:textSizeFamilyGroup="feed_list" style="@style/TextPrimaryGray" />
+    <com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:id="@id/title" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginRight="@dimen/default_margin_hor" android:text="@string/dummy_poll_title" app:textSizeFamily="title" app:textSizeFamilyGroup="feed_list" style="@style/TextPrimary" />
+    <com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:id="@id/votes_count" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginRight="@dimen/default_margin_hor" android:text="@string/dummy_votes_count" app:textSizeFamily="title" app:textSizeFamilyGroup="feed_list" style="@style/TextPrimaryGray" />
     <View android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginTop="16.0dip" android:layout_marginRight="@dimen/default_margin_hor" android:layout_marginBottom="8.0dip" style="@style/ListDivider" />
 </LinearLayout>

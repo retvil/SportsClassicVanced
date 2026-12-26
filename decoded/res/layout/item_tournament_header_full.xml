@@ -2,7 +2,7 @@
 <LinearLayout android:background="@color/divider" android:layout_width="fill_parent" android:layout_height="28.0dip"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <include layout="@layout/include_tournament_header_base" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column6" android:layout_width="30.0dip" style="@style/TournamentTableHeaderTextCell" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column7" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column6" android:layout_width="30.0dip" style="@style/TournamentTableHeaderTextCell" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/column7" style="@style/TournamentTableHeaderTextCell" />
     <Space android:layout_width="8.0dip" android:layout_height="0.0dip" />
 </LinearLayout>

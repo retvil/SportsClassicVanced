@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:id="@id/container" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.ElevatedAppBar android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" style="@style/Toolbar" />
-    </ru.sports.modules.core.ui.view.ElevatedAppBar>
+    <com.sportsvanced.modules.core.ui.view.ElevatedAppBar android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.sportsvanced.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" style="@style/Toolbar" />
+    </com.sportsvanced.modules.core.ui.view.ElevatedAppBar>
     <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator" android:layout_width="fill_parent" android:layout_height="fill_parent">
-        <ru.sports.modules.core.ui.view.ElevatedAppBar android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/appbar" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.sportsvanced.modules.core.ui.view.ElevatedAppBar android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/appbar" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
             <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed" app:scrimAnimationDuration="0" app:titleEnabled="false">
                 <include android:id="@id/mini_post" app:layout_collapseMode="none" app:layout_collapseParallaxMultiplier="0.1" layout="@layout/item_mini_post" />
             </com.google.android.material.appbar.CollapsingToolbarLayout>
             <include android:id="@id/parent_comment" layout="@layout/item_parent_comment" />
-        </ru.sports.modules.core.ui.view.ElevatedAppBar>
+        </com.sportsvanced.modules.core.ui.view.ElevatedAppBar>
         <androidx.fragment.app.FragmentContainerView android:id="@id/comment_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
 </LinearLayout>

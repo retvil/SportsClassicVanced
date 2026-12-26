@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_primary" android:textColor="@android:color/white" android:id="@id/setup_team_home" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fontFamily="sans-serif-medium" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_primary" android:textColor="@android:color/white" android:id="@id/setup_team_guest" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fontFamily="sans-serif-medium" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_primary" android:textColor="@android:color/white" android:id="@id/setup_team_home" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fontFamily="sans-serif-medium" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_primary" android:textColor="@android:color/white" android:id="@id/setup_team_guest" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fontFamily="sans-serif-medium" />
 </merge>

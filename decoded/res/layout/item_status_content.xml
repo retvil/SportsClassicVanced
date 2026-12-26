@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ru.sports.modules.statuses.ui.views.StatusView android:id="@id/status" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<com.sportsvanced.modules.statuses.ui.views.StatusView android:id="@id/status" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.match.legacy.ui.view.IconView android:id="@id/live_message_new_icon" android:background="@drawable/new_live_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
+    <com.sportsvanced.modules.match.legacy.ui.view.IconView android:id="@id/live_message_new_icon" android:background="@drawable/new_live_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
     <TextView android:id="@id/live_message_minutes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" style="@style/SecondaryTextAppearance" />
-    <ru.sports.modules.match.legacy.ui.view.IconView android:id="@id/live_action_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false" />
+    <com.sportsvanced.modules.match.legacy.ui.view.IconView android:id="@id/live_action_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false" />
     <TextView android:textColorLink="@color/text_link" android:id="@id/live_message_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="48.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="10.0dip" style="@style/PrimaryTextAppearance" />
 </merge>

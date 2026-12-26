@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/sportsvanced/modules/match/legacy/ui/view/match/TimerController$OnTimeElapsedListener;
+.super Ljava/lang/Object;
+.source "TimerController.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sportsvanced/modules/match/legacy/ui/view/match/TimerController;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnTimeElapsedListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onTimeElapsed()V
+.end method

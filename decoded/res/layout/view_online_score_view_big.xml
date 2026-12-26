@@ -2,8 +2,8 @@
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:orientation="vertical" android:id="@id/score_and_penalty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
-        <ru.sports.modules.match.ui.views.ScoreViewMatchOnline android:layout_gravity="center_horizontal" android:id="@id/match_score" android:layout_width="96.0dip" android:layout_height="44.0dip" style="@style/BigScoreView" />
-        <ru.sports.modules.match.ui.views.PenaltyView android:layout_gravity="center_horizontal" android:id="@id/match_penalty" android:layout_width="96.0dip" android:layout_height="20.0dip" style="@style/OnlinePenalty" />
+        <com.sportsvanced.modules.match.ui.views.ScoreViewMatchOnline android:layout_gravity="center_horizontal" android:id="@id/match_score" android:layout_width="96.0dip" android:layout_height="44.0dip" style="@style/BigScoreView" />
+        <com.sportsvanced.modules.match.ui.views.PenaltyView android:layout_gravity="center_horizontal" android:id="@id/match_penalty" android:layout_width="96.0dip" android:layout_height="20.0dip" style="@style/OnlinePenalty" />
     </LinearLayout>
     <TextView android:id="@id/match_minute" android:layout_above="@id/score_and_penalty" android:layout_centerHorizontal="true" style="@style/TextSecondaryGray" />
 </merge>

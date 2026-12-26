@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ru.sports.modules.match.legacy.ui.view.match.MatchEventMessageTextView android:gravity="center" android:layout_width="fill_parent" android:layout_height="@dimen/match_event_height_one_line" style="@style/SecondaryTextAppearance"
+<com.sportsvanced.modules.match.legacy.ui.view.match.MatchEventMessageTextView android:gravity="center" android:layout_width="fill_parent" android:layout_height="@dimen/match_event_height_one_line" style="@style/SecondaryTextAppearance"
   xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -3,5 +3,5 @@
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/check_box" android:background="@drawable/bg_checkbox_accent" android:layout_width="wrap_content" android:layout_height="wrap_content" />
     <com.google.android.material.imageview.ShapeableImageView android:id="@id/logo" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize50Percent" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/title" style="@style/TextPrimaryMedium" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/title" style="@style/TextPrimaryMedium" />
 </LinearLayout>

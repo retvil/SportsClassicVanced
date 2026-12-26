@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <merge
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player1" style="@style/MatchOnlineSetUpPlayer" />
-    <ru.sports.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player2" style="@style/MatchOnlineSetUpPlayer" />
-    <ru.sports.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player3" style="@style/MatchOnlineSetUpPlayer" />
-    <ru.sports.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player4" style="@style/MatchOnlineSetUpPlayer" />
-    <ru.sports.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player5" style="@style/MatchOnlineSetUpPlayer" />
+    <com.sportsvanced.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player1" style="@style/MatchOnlineSetUpPlayer" />
+    <com.sportsvanced.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player2" style="@style/MatchOnlineSetUpPlayer" />
+    <com.sportsvanced.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player3" style="@style/MatchOnlineSetUpPlayer" />
+    <com.sportsvanced.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player4" style="@style/MatchOnlineSetUpPlayer" />
+    <com.sportsvanced.modules.match.legacy.ui.view.match.SetUpPlayerView android:id="@id/match_online_set_up_player5" style="@style/MatchOnlineSetUpPlayer" />
 </merge>

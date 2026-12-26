@@ -1531,7 +1531,7 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="pattern_player_weight">%1$s кг</string>
     <string name="pattern_share_best_player">" %1$s — лучший игрок в матче %2$s &lt;a href=http://sports.ru/>http://sports.ru&lt;/a> "</string>
     <string name="pattern_share_ended_match">Итоговый счет: %1$s %2$d-%3$d %4$s! Смотри видео голов и статистику на <a translatable="false" href="http://sports.ru/">sports.ru</a></string>
-    <string name="pattern_share_match">Слежу за матчем %1$s — %2$s через приложение Спортс на Android https://www.rustore.ru/catalog/app/ru.sports</string>
+    <string name="pattern_share_match">Слежу за матчем %1$s — %2$s через приложение Спортс на Android https://www.rustore.ru/catalog/app/com.sportsvanced</string>
     <string name="pattern_share_match_goal">%1$s забивает в матче %2$s - %3$s!</string>
     <string name="pattern_share_match_goal_no_scorer">Гол в матче %1$s - %2$s!</string>
     <string name="pattern_share_worse_player">" %1$s — худший игрок в матче %2$s &lt;a href=http://sports.ru/>http://sports.ru&lt;/a> "</string>
@@ -1757,9 +1757,9 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="sending_feedback">Отзыв отправляется…</string>
     <string name="sending_status">Статус отправляется…</string>
     <string name="set_notifications">Настроить уведомления</string>
-    <string name="share_app_html">" Скачай лучшее приложение о спорте #прямосейчас. Новости, футбольные и хоккейные онлайн трансляции, статистика, расписание матчей и общение. &lt;a href=https://www.rustore.ru/catalog/app/ru.sports>Спортс&lt;/a> — вся информация о спорте сегодня. "</string>
+    <string name="share_app_html">" Скачай лучшее приложение о спорте #прямосейчас. Новости, футбольные и хоккейные онлайн трансляции, статистика, расписание матчей и общение. &lt;a href=https://www.rustore.ru/catalog/app/com.sportsvanced>Спортс&lt;/a> — вся информация о спорте сегодня. "</string>
     <string name="share_app_subject">Спортс</string>
-    <string name="share_app_text">Скачай лучшее приложение о спорте #прямосейчас. Новости, футбольные и хоккейные онлайн трансляции, статистика, расписание матчей и общение. https://www.rustore.ru/catalog/app/ru.sports — вся информация о спорте сегодня.</string>
+    <string name="share_app_text">Скачай лучшее приложение о спорте #прямосейчас. Новости, футбольные и хоккейные онлайн трансляции, статистика, расписание матчей и общение. https://www.rustore.ru/catalog/app/com.sportsvanced — вся информация о спорте сегодня.</string>
     <string name="share_friends">Рассказать друзьям</string>
     <string name="share_via">Поделиться через</string>
     <string name="shared_status">Поделился статусом</string>

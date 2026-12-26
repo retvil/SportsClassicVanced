@@ -2,9 +2,9 @@
 <RelativeLayout android:layout_width="fill_parent" android:layout_height="48.0dip"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <include layout="@layout/item_team_stats_header" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/matches_played" android:text="@string/column_games" android:layout_toLeftOf="@id/goals" style="@style/TeamStatsFootballPlayerResult.Header" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/goals" android:text="@string/column_goals_scored" android:layout_toLeftOf="@id/passes" style="@style/TeamStatsFootballPlayerResult.Header" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/passes" android:text="@string/column_assists" android:layout_toLeftOf="@id/goals_and_passes" style="@style/TeamStatsFootballPlayerResult.Header" />
-    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/goals_and_passes" android:text="@string/column_goals_plus_pass" android:layout_alignParentRight="true" android:layout_marginEnd="12.0dip" style="@style/TeamStatsFootballPlayerResult.Header" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/matches_played" android:text="@string/column_games" android:layout_toLeftOf="@id/goals" style="@style/TeamStatsFootballPlayerResult.Header" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/goals" android:text="@string/column_goals_scored" android:layout_toLeftOf="@id/passes" style="@style/TeamStatsFootballPlayerResult.Header" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/passes" android:text="@string/column_assists" android:layout_toLeftOf="@id/goals_and_passes" style="@style/TeamStatsFootballPlayerResult.Header" />
+    <com.sportsvanced.modules.core.ui.view.text.RichTextView android:id="@id/goals_and_passes" android:text="@string/column_goals_plus_pass" android:layout_alignParentRight="true" android:layout_marginEnd="12.0dip" style="@style/TeamStatsFootballPlayerResult.Header" />
     <View android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
 </RelativeLayout>

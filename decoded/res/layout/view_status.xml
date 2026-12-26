@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.statuses.ui.views.StatusHeader android:id="@id/status_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
-    <ru.sports.modules.statuses.ui.views.StatusBody android:id="@id/status_body" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.sportsvanced.modules.statuses.ui.views.StatusHeader android:id="@id/status_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.sportsvanced.modules.statuses.ui.views.StatusBody android:id="@id/status_body" android:layout_width="fill_parent" android:layout_height="wrap_content" />
     <View style="@style/ListDivider" />
-    <ru.sports.modules.core.ui.view.RateInfoPanel android:id="@id/status_footer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.sportsvanced.modules.core.ui.view.RateInfoPanel android:id="@id/status_footer" android:layout_width="fill_parent" android:layout_height="wrap_content" />
     <View android:id="@id/divider" style="@style/ListDivider" />
 </LinearLayout>

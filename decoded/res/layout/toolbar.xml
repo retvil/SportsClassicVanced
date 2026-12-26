@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" app:layout_scrollFlags="scroll|enterAlways" style="@style/Toolbar"
+<com.sportsvanced.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" app:layout_scrollFlags="scroll|enterAlways" style="@style/Toolbar"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

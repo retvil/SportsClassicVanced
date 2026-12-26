@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ru.sports.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
+    <com.sportsvanced.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
         <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefresh" android:layout_width="fill_parent" android:layout_height="wrap_content">
             <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:focusable="true" android:focusableInTouchMode="true" android:scrollbars="vertical" android:clipToPadding="false" android:descendantFocusability="beforeDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="always" />
         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
-        <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-        <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
-    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+        <com.sportsvanced.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
+    </com.sportsvanced.modules.core.ui.view.ShadowFrameLayout>
     <FrameLayout android:id="@id/comment_input_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
-        <fragment android:name="ru.sports.modules.comments.ui.fragments.CommentInputFragment" android:id="@id/comment_input_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <fragment android:name="com.sportsvanced.modules.comments.ui.fragments.CommentInputFragment" android:id="@id/comment_input_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
     </FrameLayout>
 </FrameLayout>

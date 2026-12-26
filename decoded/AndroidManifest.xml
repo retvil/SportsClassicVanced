@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="ru.sports" platformBuildVersionCode="34" platformBuildVersionName="14">
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.sportsvanced" platformBuildVersionCode="34" platformBuildVersionName="14">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.READ_CALENDAR"/>
     <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
@@ -70,28 +70,28 @@
     <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
     <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
-    <permission android:name="ru.sports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
-    <uses-permission android:name="ru.sports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <permission android:name="com.sportsvanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.sportsvanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <uses-permission android:name="com.android.vending.BILLING"/>
-    <application android:allowBackup="false" android:appComponentFactory="@string/app_name" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/application_name" android:largeHeap="true" android:name="ru.sports.SportsApplication" android:networkSecurityConfig="@xml/network_security_config" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/MainApplicationTheme" android:usesCleartextTraffic="false">
-        <receiver android:exported="false" android:name="ru.sports.analytics.LocaleChangeReceiver">
+    <application android:allowBackup="false" android:appComponentFactory="@string/app_name" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/application_name" android:largeHeap="true" android:name="com.sportsvanced.SportsApplication" android:networkSecurityConfig="@xml/network_security_config" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/MainApplicationTheme" android:usesCleartextTraffic="false">
+        <receiver android:exported="false" android:name="com.sportsvanced.analytics.LocaleChangeReceiver">
             <intent-filter>
                 <action android:name="android.intent.action.LOCALE_CHANGED"/>
             </intent-filter>
         </receiver>
         <meta-data android:name="firebase_performance_logcat_enabled" android:value="false"/>
-        <activity android:name="ru.sports.modules.tour.tournament.ui.activity.TournamentTourActivity"/>
-        <activity android:name="ru.sports.modules.tour.new_tour.ui.activities.NewTourActivity" android:theme="@style/NewTourTheme"/>
-        <activity android:label="@string/title_video_gallery" android:name="ru.sports.modules.feed.extended.ui.activities.IndexVideoGalleryActivity"/>
-        <activity android:configChanges="uiMode" android:exported="false" android:label="@string/sidebar_preferences" android:name="ru.sports.modules.settings.ui.activities.MainPreferencesActivity" android:parentActivityName="ru.sports.modules.core.ui.activities.MainActivity">
+        <activity android:name="com.sportsvanced.modules.tour.tournament.ui.activity.TournamentTourActivity"/>
+        <activity android:name="com.sportsvanced.modules.tour.new_tour.ui.activities.NewTourActivity" android:theme="@style/NewTourTheme"/>
+        <activity android:label="@string/title_video_gallery" android:name="com.sportsvanced.modules.feed.extended.ui.activities.IndexVideoGalleryActivity"/>
+        <activity android:configChanges="uiMode" android:exported="false" android:label="@string/sidebar_preferences" android:name="com.sportsvanced.modules.settings.ui.activities.MainPreferencesActivity" android:parentActivityName="com.sportsvanced.modules.core.ui.activities.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
             </intent-filter>
         </activity>
-        <activity android:name="ru.sports.modules.olympics.ui.activities.OlympicsTeamActivity"/>
-        <activity android:configChanges="layoutDirection|locale" android:exported="true" android:name="ru.sports.modules.match.legacy.ui.activities.MatchActivity" android:parentActivityName="ru.sports.modules.core.ui.activities.MainActivity">
-            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="ru.sports.modules.core.ui.activities.MainActivity"/>
+        <activity android:name="com.sportsvanced.modules.olympics.ui.activities.OlympicsTeamActivity"/>
+        <activity android:configChanges="layoutDirection|locale" android:exported="true" android:name="com.sportsvanced.modules.match.legacy.ui.activities.MatchActivity" android:parentActivityName="com.sportsvanced.modules.core.ui.activities.MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.sportsvanced.modules.core.ui.activities.MainActivity"/>
             <intent-filter android:autoVerify="true" android:order="1" android:priority="0">
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -113,30 +113,30 @@
                 <data android:host="match" android:pathPrefix="/" android:scheme="sports"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="layoutDirection|locale" android:name="ru.sports.modules.match.legacy.ui.activities.PickMvpActivity"/>
-        <activity android:configChanges="layoutDirection|locale" android:name="ru.sports.modules.match.legacy.ui.activities.MvpActivity"/>
-        <activity android:name="ru.sports.modules.match.ui.activities.TagDetailsActivity"/>
-        <activity android:configChanges="layoutDirection|locale" android:label="@string/sidebar_chat" android:launchMode="singleTop" android:name="ru.sports.modules.match.ui.activities.ChatActivity"/>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="" android:name="ru.sports.modules.feed.ui.activities.ContentActivity" android:parentActivityName="ru.sports.modules.core.ui.activities.MainActivity"/>
-        <activity android:label="@string/title_photo" android:name="ru.sports.modules.core.ui.activities.UrlImageActivity"/>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/title_web_page" android:name="ru.sports.modules.core.ui.activities.WebPageActivity"/>
-        <activity android:configChanges="layoutDirection|locale|orientation" android:hardwareAccelerated="true" android:name="ru.sports.modules.core.ui.activities.web.UrlVideoActivity"/>
-        <activity android:name="ru.sports.modules.feed.ui.activities.TagFeedActivity"/>
-        <activity android:name="ru.sports.modules.statuses.ui.activities.StatusActivity"/>
-        <activity android:name="ru.sports.modules.statuses.ui.activities.TagStatusesActivity"/>
-        <activity android:label="@string/title_new_status" android:name="ru.sports.modules.statuses.ui.activities.NewStatusActivity" android:windowSoftInputMode="adjustResize|stateVisible"/>
-        <activity android:name="ru.sports.modules.notifications.presentation.activities.MailActivity"/>
-        <activity android:label="@string/title_comments" android:launchMode="singleTop" android:name="ru.sports.modules.comments.ui.activities.FeedCommentsActivity"/>
-        <activity android:hardwareAccelerated="true" android:label="@string/comment_answers" android:name="ru.sports.modules.comments.ui.activities.CommentsTreeActivity"/>
-        <receiver android:enabled="true" android:exported="false" android:name="ru.sports.modules.comments.push.directreply.PushDirectReplyCommentHandler"/>
-        <activity android:label="@string/sidebar_about_app" android:name="ru.sports.modules.dev.ui.activities.DebugActivity" android:screenOrientation="portrait"/>
-        <activity android:label="@string/used_libraries" android:name="ru.sports.modules.dev.ui.activities.DebugDependenciesActivity"/>
-        <activity android:label="@string/sidebar_playoff" android:name="ru.sports.modules.playoff.ui.PlayoffActivity"/>
-        <activity android:name="ru.sports.modules.playoff.ui.activities.MatchSeriesActivity" android:theme="@style/AppTheme.Transparent"/>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize|uiMode" android:label="@string/post_editor_title" android:name="ru.sports.modules.postseditor.ui.activity.PostEditorActivity"/>
-        <activity android:label="@string/prefs_buy_subscription" android:name="ru.sports.modules.purchases.ui.activities.BuySubscriptionActivity"/>
-        <activity android:label="@string/amediateka_present_label" android:name="ru.sports.modules.purchases.ui.activities.AmediatekaActivity" android:theme="@style/Amediateka"/>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize|uiMode" android:exported="true" android:label="@string/donation_title" android:launchMode="singleTop" android:name="ru.sports.modules.donations.ui.activities.DonationPaymentActivity">
+        <activity android:configChanges="layoutDirection|locale" android:name="com.sportsvanced.modules.match.legacy.ui.activities.PickMvpActivity"/>
+        <activity android:configChanges="layoutDirection|locale" android:name="com.sportsvanced.modules.match.legacy.ui.activities.MvpActivity"/>
+        <activity android:name="com.sportsvanced.modules.match.ui.activities.TagDetailsActivity"/>
+        <activity android:configChanges="layoutDirection|locale" android:label="@string/sidebar_chat" android:launchMode="singleTop" android:name="com.sportsvanced.modules.match.ui.activities.ChatActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="" android:name="com.sportsvanced.modules.feed.ui.activities.ContentActivity" android:parentActivityName="com.sportsvanced.modules.core.ui.activities.MainActivity"/>
+        <activity android:label="@string/title_photo" android:name="com.sportsvanced.modules.core.ui.activities.UrlImageActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/title_web_page" android:name="com.sportsvanced.modules.core.ui.activities.WebPageActivity"/>
+        <activity android:configChanges="layoutDirection|locale|orientation" android:hardwareAccelerated="true" android:name="com.sportsvanced.modules.core.ui.activities.web.UrlVideoActivity"/>
+        <activity android:name="com.sportsvanced.modules.feed.ui.activities.TagFeedActivity"/>
+        <activity android:name="com.sportsvanced.modules.statuses.ui.activities.StatusActivity"/>
+        <activity android:name="com.sportsvanced.modules.statuses.ui.activities.TagStatusesActivity"/>
+        <activity android:label="@string/title_new_status" android:name="com.sportsvanced.modules.statuses.ui.activities.NewStatusActivity" android:windowSoftInputMode="adjustResize|stateVisible"/>
+        <activity android:name="com.sportsvanced.modules.notifications.presentation.activities.MailActivity"/>
+        <activity android:label="@string/title_comments" android:launchMode="singleTop" android:name="com.sportsvanced.modules.comments.ui.activities.FeedCommentsActivity"/>
+        <activity android:hardwareAccelerated="true" android:label="@string/comment_answers" android:name="com.sportsvanced.modules.comments.ui.activities.CommentsTreeActivity"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.sportsvanced.modules.comments.push.directreply.PushDirectReplyCommentHandler"/>
+        <activity android:label="@string/sidebar_about_app" android:name="com.sportsvanced.modules.dev.ui.activities.DebugActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/used_libraries" android:name="com.sportsvanced.modules.dev.ui.activities.DebugDependenciesActivity"/>
+        <activity android:label="@string/sidebar_playoff" android:name="com.sportsvanced.modules.playoff.ui.PlayoffActivity"/>
+        <activity android:name="com.sportsvanced.modules.playoff.ui.activities.MatchSeriesActivity" android:theme="@style/AppTheme.Transparent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|uiMode" android:label="@string/post_editor_title" android:name="com.sportsvanced.modules.postseditor.ui.activity.PostEditorActivity"/>
+        <activity android:label="@string/prefs_buy_subscription" android:name="com.sportsvanced.modules.purchases.ui.activities.BuySubscriptionActivity"/>
+        <activity android:label="@string/amediateka_present_label" android:name="com.sportsvanced.modules.purchases.ui.activities.AmediatekaActivity" android:theme="@style/Amediateka"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize|uiMode" android:exported="true" android:label="@string/donation_title" android:launchMode="singleTop" android:name="com.sportsvanced.modules.donations.ui.activities.DonationPaymentActivity">
             <intent-filter android:autoVerify="true" android:order="1" android:priority="0">
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -145,7 +145,7 @@
                 <data android:host="senoval.stage.sports.ru" android:path="/static-resources/donations/payment-result.html" android:scheme="https"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="ru.sports.modules.core.ui.activities.Splash2Activity" android:screenOrientation="portrait" android:theme="@style/SplashActivity">
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.sportsvanced.modules.core.ui.activities.Splash2Activity" android:screenOrientation="portrait" android:theme="@style/SplashActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
@@ -169,7 +169,7 @@
             </intent-filter>
         </activity>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:noHistory="true" android:theme="@android:style/Theme.Translucent"/>
-        <activity android:exported="true" android:launchMode="singleTask" android:name="ru.sports.modules.core.ui.activities.AppLinkActivity" android:priority="0">
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.sportsvanced.modules.core.ui.activities.AppLinkActivity" android:priority="0">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -179,31 +179,31 @@
                 <data android:scheme="dummyscheme123"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/application_name" android:launchMode="singleTask" android:name="ru.sports.modules.core.ui.activities.MainActivity"/>
-        <activity android:name="ru.sports.modules.core.ui.activities.ContainerActivity"/>
-        <activity android:name="ru.sports.modules.core.ui.activities.SimpleFragmentActivity"/>
-        <activity android:label="@string/title_login" android:name="ru.sports.modules.core.ui.activities.auth.LoginActivity"/>
-        <activity android:label="@string/sidebar_invaluable_league" android:name="ru.sports.modules.core.ui.activities.InvaluableLeagueActivity"/>
-        <activity android:label="@string/sidebar_favourite_team" android:name="ru.sports.modules.core.ui.activities.TourTeamsActivity"/>
-        <activity android:launchMode="singleTop" android:name="ru.sports.modules.core.ui.activities.SvLanguageWarningActivity" android:noHistory="true" android:screenOrientation="portrait" android:theme="@style/SvLanguageWarningActivity"/>
-        <activity android:launchMode="singleTop" android:name="ru.sports.modules.core.manualupdate.ui.activities.ManualUpdateBlockingActivity"/>
-        <receiver android:exported="false" android:name="ru.sports.modules.core.util.SharedStoryAppChooseReceiver"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/application_name" android:launchMode="singleTask" android:name="com.sportsvanced.modules.core.ui.activities.MainActivity"/>
+        <activity android:name="com.sportsvanced.modules.core.ui.activities.ContainerActivity"/>
+        <activity android:name="com.sportsvanced.modules.core.ui.activities.SimpleFragmentActivity"/>
+        <activity android:label="@string/title_login" android:name="com.sportsvanced.modules.core.ui.activities.auth.LoginActivity"/>
+        <activity android:label="@string/sidebar_invaluable_league" android:name="com.sportsvanced.modules.core.ui.activities.InvaluableLeagueActivity"/>
+        <activity android:label="@string/sidebar_favourite_team" android:name="com.sportsvanced.modules.core.ui.activities.TourTeamsActivity"/>
+        <activity android:launchMode="singleTop" android:name="com.sportsvanced.modules.core.ui.activities.SvLanguageWarningActivity" android:noHistory="true" android:screenOrientation="portrait" android:theme="@style/SvLanguageWarningActivity"/>
+        <activity android:launchMode="singleTop" android:name="com.sportsvanced.modules.core.manualupdate.ui.activities.ManualUpdateBlockingActivity"/>
+        <receiver android:exported="false" android:name="com.sportsvanced.modules.core.util.SharedStoryAppChooseReceiver"/>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:name="com.my.target.common.MyTargetActivity"/>
-        <receiver android:exported="false" android:name="ru.sports.modules.core.push.SummaryDeleteReceiver">
+        <receiver android:exported="false" android:name="com.sportsvanced.modules.core.push.SummaryDeleteReceiver">
             <intent-filter>
-                <action android:name="ru.sports.NOTIFICATION_DELETE"/>
+                <action android:name="com.sportsvanced.NOTIFICATION_DELETE"/>
             </intent-filter>
         </receiver>
-        <service android:exported="false" android:name="ru.sports.modules.core.push.PushService">
+        <service android:exported="false" android:name="com.sportsvanced.modules.core.push.PushService">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
                 <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
             </intent-filter>
         </service>
         <meta-data android:name="com.yandex.metrica.push.default_notification_icon" android:resource="@drawable/ic_notification"/>
-        <receiver android:exported="false" android:name="ru.sports.modules.core.push.SilentPushReceiver">
+        <receiver android:exported="false" android:name="com.sportsvanced.modules.core.push.SilentPushReceiver">
             <intent-filter>
-                <action android:name="ru.sports.action.ymp.SILENT_PUSH_RECEIVE"/>
+                <action android:name="com.sportsvanced.action.ymp.SILENT_PUSH_RECEIVE"/>
             </intent-filter>
         </receiver>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:label="@string/application_name" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
@@ -214,7 +214,7 @@
         <meta-data android:name="android.support.VERSION" android:value="1.0.0"/>
         <uses-library android:name="org.apache.http.legacy" android:required="false"/>
         <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-6424420621562855~2629009870"/>
-        <provider android:authorities="ru.sports.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+        <provider android:authorities="com.sportsvanced.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/paths"/>
         </provider>
         <service android:enabled="false" android:exported="false" android:name="androidx.appcompat.app.AppLocalesMetadataHolderService">
@@ -263,18 +263,18 @@
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="cct.ru.sports" android:scheme="fbconnect"/>
+                <data android:host="cct.com.sportsvanced" android:scheme="fbconnect"/>
             </intent-filter>
         </activity>
-        <provider android:authorities="ru.sports.AdMobIntegrityCheckProvider" android:exported="false" android:name="com.admob.mobileads.AdMobIntegrityCheckProvider"/>
+        <provider android:authorities="com.sportsvanced.AdMobIntegrityCheckProvider" android:exported="false" android:name="com.admob.mobileads.AdMobIntegrityCheckProvider"/>
         <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:name="com.yandex.mobile.ads.common.AdActivity" android:theme="@style/MonetizationAdsInternal.AdActivity"/>
-        <provider android:authorities="ru.sports.MobileAdsInitializeProvider" android:exported="false" android:name="com.yandex.mobile.ads.core.initializer.MobileAdsInitializeProvider"/>
+        <provider android:authorities="com.sportsvanced.MobileAdsInitializeProvider" android:exported="false" android:name="com.yandex.mobile.ads.core.initializer.MobileAdsInitializeProvider"/>
         <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
             </intent-filter>
         </receiver>
-        <provider android:authorities="ru.sports.applovininitprovider" android:exported="false" android:initOrder="101" android:name="com.applovin.sdk.AppLovinInitProvider"/>
+        <provider android:authorities="com.sportsvanced.applovininitprovider" android:exported="false" android:initOrder="101" android:name="com.applovin.sdk.AppLovinInitProvider"/>
         <receiver android:exported="false" android:name="com.yandex.metrica.push.core.notification.MetricaPushBroadcastReceiver">
             <intent-filter>
                 <action android:name="com.yandex.metrica.push.action.NOTIFICATION_ACTION"/>
@@ -302,8 +302,8 @@
             </intent-filter>
             <meta-data android:name="metrica:api:level" android:value="106"/>
         </service>
-        <provider android:authorities="ru.sports.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="false" android:name="com.yandex.metrica.PreloadInfoContentProvider" android:process=":Metrica"/>
-        <provider android:authorities="ru.sports.mytargetcontentprovider" android:enabled="true" android:exported="false" android:name="com.my.target.common.MyTargetContentProvider"/>
+        <provider android:authorities="com.sportsvanced.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="false" android:name="com.yandex.metrica.PreloadInfoContentProvider" android:process=":Metrica"/>
+        <provider android:authorities="com.sportsvanced.mytargetcontentprovider" android:enabled="true" android:exported="false" android:name="com.my.target.common.MyTargetContentProvider"/>
         <service android:enabled="true" android:exported="false" android:name="io.appmetrica.analytics.internal.AppMetricaService" android:process=":AppMetrica">
             <intent-filter>
                 <category android:name="android.intent.category.DEFAULT"/>
@@ -311,9 +311,9 @@
                 <data android:scheme="appmetrica"/>
             </intent-filter>
         </service>
-        <provider android:authorities="ru.sports.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="false" android:name="io.appmetrica.analytics.internal.PreloadInfoContentProvider" android:process=":AppMetrica"/>
+        <provider android:authorities="com.sportsvanced.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="false" android:name="io.appmetrica.analytics.internal.PreloadInfoContentProvider" android:process=":AppMetrica"/>
         <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <provider android:authorities="ru.sports.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        <provider android:authorities="com.sportsvanced.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
         <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
@@ -342,10 +342,10 @@
     <activity android:name="com.vk.api.sdk.ui.VKCaptchaActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
     <activity android:name="com.vk.api.sdk.ui.VKConfirmationActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
     <activity android:name="com.vk.api.sdk.ui.VKWebViewAuthActivity" android:theme="@style/WebViewAuthActivityTheme"/>
-    <provider android:authorities="ru.sports.VKInitProvider" android:enabled="@bool/com_vk_sdk_init_provider_enabled" android:exported="false" android:name="com.vk.api.sdk.internal.VKInitProvider"/>
-    <provider android:authorities="ru.sports.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
-    <provider android:authorities="ru.sports.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
-    <provider android:authorities="ru.sports.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+    <provider android:authorities="com.sportsvanced.VKInitProvider" android:enabled="@bool/com_vk_sdk_init_provider_enabled" android:exported="false" android:name="com.vk.api.sdk.internal.VKInitProvider"/>
+    
+    <provider android:authorities="com.sportsvanced.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+    <provider android:authorities="com.sportsvanced.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
             <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
             <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
             <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>

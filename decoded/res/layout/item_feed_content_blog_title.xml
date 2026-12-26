@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ru.sports.modules.core.ui.view.text.SizeableTextView android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" style="@style/TextPrimaryMedium"
+<com.sportsvanced.modules.core.ui.view.text.SizeableTextView android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" style="@style/TextPrimaryMedium"
   xmlns:android="http://schemas.android.com/apk/res/android" />

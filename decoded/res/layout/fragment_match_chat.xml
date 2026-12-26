@@ -6,12 +6,12 @@
         <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" />
     </com.omadahealth.github.swipyrefreshlayout.library.SwipyRefreshLayout>
     <TextView android:textColor="@color/white" android:id="@id/new_messages" android:background="@drawable/bg_chat_new_messages" android:paddingTop="13.0dip" android:paddingBottom="13.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="@string/see_new_messages" android:layout_above="@id/anchor_bottom" android:layout_centerHorizontal="true" android:paddingStart="29.0dip" android:paddingEnd="29.0dip" />
-    <ru.sports.modules.match.ui.views.SendMessageView android:id="@id/chat_message_view" android:background="@drawable/bg_chat_field" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <com.sportsvanced.modules.match.ui.views.SendMessageView android:id="@id/chat_message_view" android:background="@drawable/bg_chat_field" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
     <LinearLayout android:orientation="vertical" android:id="@id/banner_layout" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
         <FrameLayout android:id="@id/bannerContainer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginTop="10.0dip" android:layout_marginRight="@dimen/default_margin_hor" android:layout_marginBottom="10.0dip" />
         <View android:background="@drawable/list_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
     </LinearLayout>
     <ViewStub android:id="@id/stub_zero" android:layout="@layout/view_zero_chat" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/chat_message_view" />
     <ViewStub android:id="@id/stub_error" android:layout="@layout/view_error_v2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/chat_message_view" />
-    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:background="@color/background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/chat_message_view" />
+    <com.sportsvanced.modules.core.ui.view.ProgressView android:id="@id/progress" android:background="@color/background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/chat_message_view" />
 </RelativeLayout>

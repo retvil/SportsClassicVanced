@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ru.sports.modules.match.legacy.ui.view.StubView android:id="@id/zero_view" app:layout="@layout/include_stub_view" style="@style/ZeroStub"
+<com.sportsvanced.modules.match.legacy.ui.view.StubView android:id="@id/zero_view" app:layout="@layout/include_stub_view" style="@style/ZeroStub"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
