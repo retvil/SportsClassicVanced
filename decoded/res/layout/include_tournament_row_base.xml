@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/table_col0" android:paddingRight="4.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <View android:id="@id/view_indicator" android:layout_width="5.0dip" android:layout_height="fill_parent" />
+        <TextView android:id="@id/text_place" style="@style/TournamentTableTextCell" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/image_logo" android:layout_width="32.0dip" android:layout_height="32.0dip" />
+        <ru.sports.modules.match.legacy.ui.view.IconView android:layout_gravity="center_vertical" android:id="@id/icon_selection" android:layout_width="8.0dip" android:layout_height="8.0dip" android:layout_margin="4.0dip" />
+        <TextView android:gravity="center_vertical" android:id="@id/text_name" android:layout_width="wrap_content" style="@style/TextCell" />
+    </LinearLayout>
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/table_col1" android:paddingLeft="4.0dip" style="@style/TournamentTableTextCell" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/table_col2" style="@style/TournamentTableTextCell" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/table_col3" style="@style/TournamentTableTextCell" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/table_col4" style="@style/TournamentTableTextCell" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/table_col5" style="@style/TournamentTableTextCell" />
+</merge>

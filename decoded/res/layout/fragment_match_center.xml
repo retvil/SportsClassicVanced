@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/container" android:background="@color/match_center_background_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/match_center_calendar_height">
+        <FrameLayout android:id="@id/return_to_today_container" android:background="@color/match_center_background_color" android:paddingTop="@dimen/default_margin_ver_half" android:paddingBottom="@dimen/default_margin_ver_half" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/default_margin_hor" android:paddingEnd="@dimen/default_margin_hor">
+            <com.google.android.material.button.MaterialButton android:textSize="12.0sp" android:textStyle="bold" android:id="@id/return_to_today" android:layout_width="fill_parent" android:layout_height="40.0dip" android:text="@string/return_to_today" android:insetLeft="0.0dip" android:insetRight="0.0dip" android:insetTop="0.0dip" android:insetBottom="0.0dip" android:letterSpacing="0.0" app:backgroundTint="@color/match_center_green" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize50Percent" />
+        </FrameLayout>
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:translationZ="-1.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ru.sports.modules.matchcenter.ui.views.calendar.MatchCenterCalendarView android:id="@id/calendar" android:layout_width="fill_parent" android:layout_height="@dimen/match_center_calendar_height" />
+        <View android:background="@color/match_center_calendar_divider" android:layout_width="fill_parent" android:layout_height="1.0px" android:forceDarkAllowed="false" />
+    </LinearLayout>
+    <ViewStub android:id="@id/snackbar" android:layout="@layout/layout_match_center_snackbar" android:inflatedId="@id/snackbar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/match_center_calendar_height" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

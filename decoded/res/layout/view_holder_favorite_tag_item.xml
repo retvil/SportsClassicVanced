@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="108.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="68.0dip" android:layout_height="68.0dip">
+        <ImageView android:id="@id/image" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/favourite_image" android:padding="4.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ic_tour_favourites" />
+    </FrameLayout>
+    <TextView android:ellipsize="end" android:gravity="center" android:id="@id/text" android:layout_width="88.0dip" android:layout_height="wrap_content" android:maxLines="2" style="@style/TextPrimary" />
+</LinearLayout>

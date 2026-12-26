@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView android:layout_gravity="center" android:id="@id/scale_photo" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/simple_photo" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" android:background="@drawable/bg_toolbar_smoky" android:layout_marginTop="24.0dip" style="@style/Toolbar" />
+    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
+    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

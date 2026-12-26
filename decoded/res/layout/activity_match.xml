@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" style="@style/Toolbar" />
+    <ru.sports.modules.match.legacy.ui.view.match.MatchTabBar android:id="@id/match_tab_bar" style="@style/MatchTabBar" />
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:shadowHeight="@dimen/appbar_compat_shadow_height" app:shadowVisible="@bool/compat_shadow">
+        <androidx.viewpager.widget.ViewPager android:id="@id/match_view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+</LinearLayout>

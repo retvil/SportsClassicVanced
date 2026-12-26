@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.sports.modules.core.ui.view.ShadowFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/data" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ru.sports.modules.core.ui.view.TitleTextView android:id="@id/creation_date" android:layout_marginTop="0.0dip" app:ttw_title="@string/blog_info_creation_date" style="@style/BlogInfo.Item" />
+            <ru.sports.modules.core.ui.view.TitleTextView android:id="@id/post_count" app:ttw_title="@string/blog_info_post_count" style="@style/BlogInfo.Item" />
+            <ru.sports.modules.core.ui.view.TitleTextView android:id="@id/founder" app:ttw_title="@string/blog_info_founder" style="@style/BlogInfo.Item" />
+            <ru.sports.modules.core.ui.view.TitleTextView android:id="@id/moderators" app:ttw_title="@string/blog_info_moderators" style="@style/BlogInfo.Item" />
+            <ru.sports.modules.core.ui.view.TitleTextView android:id="@id/authors" app:ttw_title="@string/blog_info_authors" style="@style/BlogInfo.Item" />
+            <View android:background="@color/list_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="16.0dip" />
+            <TextView android:textColor="@color/black" android:id="@id/description" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:visibility="gone" style="@style/Progress" />
+</ru.sports.modules.core.ui.view.ShadowFrameLayout>

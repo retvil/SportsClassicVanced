@@ -1,0 +1,261 @@
+.class final Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "TournamentTourTeamsFragment.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;->onTeamItemClick(Lru/sports/modules/core/ui/items/Item;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/SuspendLambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        "Lkotlin/coroutines/Continuation<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "ru.sports.modules.tour.tournament.ui.fragment.TournamentTourTeamsFragment$onTeamItemClick$1"
+    f = "TournamentTourTeamsFragment.kt"
+    l = {
+        0x51,
+        0x52
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field final synthetic $item:Lru/sports/modules/core/ui/items/Item;
+
+.field label:I
+
+.field final synthetic this$0:Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;
+
+
+# direct methods
+.method constructor <init>(Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;Lru/sports/modules/core/ui/items/Item;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;",
+            "Lru/sports/modules/core/ui/items/Item;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->this$0:Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;
+
+    iput-object p2, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->$item:Lru/sports/modules/core/ui/items/Item;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p3}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lkotlin/coroutines/Continuation<",
+            "*>;)",
+            "Lkotlin/coroutines/Continuation<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    new-instance p1, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;
+
+    iget-object v0, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->this$0:Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;
+
+    iget-object v1, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->$item:Lru/sports/modules/core/ui/items/Item;
+
+    invoke-direct {p1, v0, v1, p2}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;-><init>(Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;Lru/sports/modules/core/ui/items/Item;Lkotlin/coroutines/Continuation;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 0
+    check-cast p1, Lkotlinx/coroutines/CoroutineScope;
+
+    check-cast p2, Lkotlin/coroutines/Continuation;
+
+    invoke-virtual {p0, p1, p2}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 0
+    invoke-virtual {p0, p1, p2}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    move-result-object p1
+
+    check-cast p1, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;
+
+    sget-object p2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    invoke-virtual {p1, p2}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 80
+    iget v1, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->label:I
+
+    const/4 v2, 0x2
+
+    const/4 v3, 0x1
+
+    if-eqz v1, :cond_2
+
+    if-eq v1, v3, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_2
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 81
+    iget-object p1, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->this$0:Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;
+
+    invoke-virtual {p1}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;->getFavTagManager()Lru/sports/modules/core/favorites/tags/FavoriteTagsManager;
+
+    move-result-object v4
+
+    const/4 v5, 0x1
+
+    const/4 v6, 0x0
+
+    const/4 v8, 0x2
+
+    const/4 v9, 0x0
+
+    iput v3, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->label:I
+
+    move-object v7, p0
+
+    invoke-static/range {v4 .. v9}, Lru/sports/modules/core/favorites/tags/FavoriteTagsManager;->getByType$default(Lru/sports/modules/core/favorites/tags/FavoriteTagsManager;ILjava/lang/Long;Lkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_3
+
+    return-object v0
+
+    .line 80
+    :cond_3
+    :goto_0
+    check-cast p1, Ljava/util/List;
+
+    .line 82
+    iget-object v1, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->this$0:Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;
+
+    invoke-virtual {v1}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;->getFavTagManager()Lru/sports/modules/core/favorites/tags/FavoriteTagsManager;
+
+    move-result-object v1
+
+    iput v2, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->label:I
+
+    invoke-virtual {v1, p1, p0}, Lru/sports/modules/core/favorites/tags/FavoriteTagsManager;->removeAll(Ljava/util/List;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_4
+
+    return-object v0
+
+    .line 83
+    :cond_4
+    :goto_1
+    iget-object p1, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->this$0:Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;
+
+    iget-object v0, p0, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment$onTeamItemClick$1;->$item:Lru/sports/modules/core/ui/items/Item;
+
+    const-string v1, "null cannot be cast to non-null type ru.sports.modules.tour.tournament.ui.item.TournamentTourTeamItem"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v0, Lru/sports/modules/tour/tournament/ui/item/TournamentTourTeamItem;
+
+    invoke-static {p1, v0}, Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;->access$addToFavourite(Lru/sports/modules/tour/tournament/ui/fragment/TournamentTourTeamsFragment;Lru/sports/modules/tour/tournament/ui/item/TournamentTourTeamItem;)V
+
+    .line 84
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method

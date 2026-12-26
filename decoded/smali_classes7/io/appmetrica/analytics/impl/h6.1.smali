@@ -1,0 +1,55 @@
+.class public final Lio/appmetrica/analytics/impl/h6;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lio/appmetrica/analytics/impl/V8;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Integer;Ljava/lang/String;)Lio/appmetrica/analytics/impl/A5$d$a$b;
+    .locals 1
+    .param p1    # Ljava/lang/Integer;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lio/appmetrica/analytics/impl/A5$d$a$b;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/A5$d$a$b;-><init>()V
+
+    if-eqz p1, :cond_0
+
+    .line 5
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iput p1, v0, Lio/appmetrica/analytics/impl/A5$d$a$b;->a:I
+
+    :cond_0
+    if-eqz p2, :cond_1
+
+    .line 8
+    iput-object p2, v0, Lio/appmetrica/analytics/impl/A5$d$a$b;->b:Ljava/lang/String;
+
+    :cond_1
+    return-object v0
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider" style="@style/ListDivider" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/include_chat_event_vote" />
+        <include layout="@layout/include_chat_action" />
+    </RelativeLayout>
+    <View android:layout_gravity="center_horizontal" android:layout_width="216.0dip" android:layout_marginTop="16.0dip" style="@style/ListDivider" />
+    <include layout="@layout/include_match_goal_share" />
+</LinearLayout>

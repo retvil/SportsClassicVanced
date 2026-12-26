@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="32.0dip" android:layout_marginStart="32.0dip" android:layout_marginEnd="32.0dip">
+        <ru.sports.modules.core.ui.view.CoSearchView android:id="@id/search_view" android:layout_width="fill_parent" android:layout_height="42.0dip" android:iconifiedByDefault="false" android:queryHint="@string/search_hint" android:queryBackground="@color/transparent" app:queryBackground="@color/transparent" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

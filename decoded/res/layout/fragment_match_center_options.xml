@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.text.RichTextView android:textColor="@color/text_gray2" android:id="@id/extra_stat_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/match_center_extra_statistics" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="@dimen/default_margin_hor" style="@style/TextPrimaryMedium" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/extra_stat_buttons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginStart="@dimen/default_margin_hor_half" android:layout_marginEnd="@dimen/default_margin_hor_half">
+        <com.google.android.material.button.MaterialButton android:id="@id/xg" android:text="@string/xg" style="@style/MatchCenterCheckableButton" />
+        <Space android:id="@id/extra_stat_buttons_space" android:layout_width="@dimen/default_margin_hor_half" android:layout_height="wrap_content" />
+        <com.google.android.material.button.MaterialButton android:id="@id/coefs" android:text="@string/coefficients" style="@style/MatchCenterCheckableButton" />
+    </LinearLayout>
+    <TextView android:textColor="@color/text_gray2" android:id="@id/xg_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_ver" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="@dimen/default_margin_hor" style="@style/TextSecondary" />
+    <com.google.android.material.button.MaterialButton android:id="@id/collapse_all" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginTop="@dimen/default_margin_ver" android:text="@string/match_center_collapse_all" android:layout_marginStart="@dimen/default_margin_hor_half" android:layout_marginEnd="@dimen/default_margin_hor_half" app:icon="@drawable/ic_baseline_expand_less_24" style="@style/MatchCenterButton" />
+    <com.google.android.material.button.MaterialButton android:id="@id/expand_all" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginTop="@dimen/default_margin_ver_half" android:text="@string/match_center_expand_all" android:layout_marginStart="@dimen/default_margin_hor_half" android:layout_marginEnd="@dimen/default_margin_hor_half" app:icon="@drawable/ic_baseline_expand_more_24" style="@style/MatchCenterButton" />
+    <Space android:layout_width="wrap_content" android:layout_height="@dimen/default_margin_ver" />
+    <View android:id="@id/extra_settings_divider" android:background="@color/match_center_divider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/extra_settings" android:background="@drawable/item_list_selector" android:padding="@dimen/default_margin" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <ImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_settings_24" app:tint="@color/match_center_green" />
+        <ru.sports.modules.core.ui.view.text.RichTextView android:textStyle="bold" android:textColor="@color/match_center_green" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/match_center_extra_settings" android:layout_weight="1.0" android:textAllCaps="true" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="@dimen/default_margin_hor" />
+        <ImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_baseline_chevron_right_24" app:tint="@color/match_center_green" />
+    </LinearLayout>
+</LinearLayout>

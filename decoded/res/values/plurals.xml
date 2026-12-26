@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ages">
+        <item quantity="other">%d лет</item>
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d года</item>
+        <item quantity="many">%d лет</item>
+    </plurals>
+    <plurals name="al_exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Fast forward %d seconds</item>
+        <item quantity="one">Fast forward %d second</item>
+    </plurals>
+    <plurals name="al_exo_controls_rewind_by_amount_description">
+        <item quantity="other">Rewind %d seconds</item>
+        <item quantity="one">Rewind %d second</item>
+    </plurals>
+    <plurals name="comments_all_answers">
+        <item quantity="other">Посмотреть все %d ответов</item>
+        <item quantity="one">Посмотреть %d ответ</item>
+        <item quantity="few">Посмотреть все %d ответа</item>
+        <item quantity="many">Посмотреть все %d ответов</item>
+    </plurals>
+    <plurals name="comments_more_answers">
+        <item quantity="other">Показать еще %d комментариев</item>
+        <item quantity="one">Показать еще %d комментарий</item>
+        <item quantity="few">Показать еще %d комментария</item>
+        <item quantity="many">Показать еще %d комментариев</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d дней</item>
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+    </plurals>
+    <plurals name="donation_days_left">
+        <item quantity="other">Осталось %d дней</item>
+        <item quantity="one">Остался %d день</item>
+        <item quantity="few">Осталось %d дня</item>
+        <item quantity="many">Осталось %d дней</item>
+    </plurals>
+    <plurals name="games">
+        <item quantity="other">%d игр</item>
+        <item quantity="one">%d игра</item>
+        <item quantity="few">%d игры</item>
+    </plurals>
+    <plurals name="goals">
+        <item quantity="other">%d голов</item>
+        <item quantity="one">%d гол</item>
+        <item quantity="few">%d гола</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="other">часов назад</item>
+        <item quantity="one">час назад</item>
+        <item quantity="few">часа назад</item>
+        <item quantity="many">часов назад</item>
+    </plurals>
+    <plurals name="mins_ago">
+        <item quantity="other">минут назад</item>
+        <item quantity="one">минута назад</item>
+        <item quantity="few">минуты назад</item>
+        <item quantity="many">минут назад</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="profile_info_show_more_blogs">
+        <item quantity="other">Показать еще %d блогов</item>
+        <item quantity="one">Показать еще %d блог</item>
+        <item quantity="few">Показать еще %d блога</item>
+        <item quantity="many">Показать еще %d блогов</item>
+    </plurals>
+    <plurals name="subscribers">
+        <item quantity="other">%s подписчиков</item>
+        <item quantity="zero">нет подписчиков</item>
+        <item quantity="one">%s подписчик</item>
+        <item quantity="two">%s подписчика</item>
+        <item quantity="few">%s подписчика</item>
+        <item quantity="many">%s подписчиков</item>
+    </plurals>
+    <plurals name="users">
+        <item quantity="other">%1$d пользователей</item>
+        <item quantity="zero">%1$d пользователей</item>
+        <item quantity="one">%1$d пользователь</item>
+        <item quantity="two">%1$d пользователя</item>
+        <item quantity="few">%1$d пользователя</item>
+        <item quantity="many">%1$d пользователей</item>
+    </plurals>
+    <plurals name="votes">
+        <item quantity="other">%d голосов</item>
+        <item quantity="one">%d голос</item>
+        <item quantity="two">%d голоса</item>
+        <item quantity="few">%d голоса</item>
+        <item quantity="many">%d голосов</item>
+    </plurals>
+    <plurals name="x_items_deleted">
+        <item quantity="other">Вы удалили %d позиций</item>
+        <item quantity="one">Вы удалили %d позицию</item>
+    </plurals>
+    <plurals name="x_items_selected">
+        <item quantity="other">Выбрано %d позиций</item>
+        <item quantity="one">Выбрана %d позиция</item>
+        <item quantity="two">Выбрано %d позиции</item>
+        <item quantity="few">Выбрано %d позиции</item>
+        <item quantity="many">Выбрано %d позиций</item>
+    </plurals>
+    <plurals name="x_tags">
+        <item quantity="other">%d тэгов</item>
+        <item quantity="one">%d тэг</item>
+        <item quantity="few">%d тэга</item>
+        <item quantity="many">%d тэгов</item>
+    </plurals>
+</resources>

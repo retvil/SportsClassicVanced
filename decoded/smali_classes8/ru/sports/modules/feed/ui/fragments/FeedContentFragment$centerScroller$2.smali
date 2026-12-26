@@ -1,0 +1,85 @@
+.class final Lru/sports/modules/feed/ui/fragments/FeedContentFragment$centerScroller$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "FeedContentFragment.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/feed/ui/fragments/FeedContentFragment;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lru/sports/modules/utils/ui/BiasSmoothScroller;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lru/sports/modules/feed/ui/fragments/FeedContentFragment;
+
+
+# direct methods
+.method constructor <init>(Lru/sports/modules/feed/ui/fragments/FeedContentFragment;)V
+    .locals 0
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/feed/ui/fragments/FeedContentFragment$centerScroller$2;->this$0:Lru/sports/modules/feed/ui/fragments/FeedContentFragment;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 180
+    invoke-virtual {p0}, Lru/sports/modules/feed/ui/fragments/FeedContentFragment$centerScroller$2;->invoke()Lru/sports/modules/utils/ui/BiasSmoothScroller;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invoke()Lru/sports/modules/utils/ui/BiasSmoothScroller;
+    .locals 5
+
+    .line 181
+    new-instance v0, Lru/sports/modules/utils/ui/BiasSmoothScroller;
+
+    iget-object v1, p0, Lru/sports/modules/feed/ui/fragments/FeedContentFragment$centerScroller$2;->this$0:Lru/sports/modules/feed/ui/fragments/FeedContentFragment;
+
+    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "requireContext(...)"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v2, 0x2
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    invoke-direct {v0, v1, v4, v2, v3}, Lru/sports/modules/utils/ui/BiasSmoothScroller;-><init>(Landroid/content/Context;FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-object v0
+.end method

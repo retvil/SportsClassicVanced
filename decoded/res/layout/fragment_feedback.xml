@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:id="@id/support_label_name" android:text="@string/hint_your_name" style="@style/FeedbackLabel" />
+        <EditText android:id="@id/name" android:imeOptions="flagNoExtractUi" style="@style/FeedbackName" />
+    </FrameLayout>
+    <View style="@style/ListDivider" />
+    <FrameLayout android:gravity="center_vertical" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:id="@id/support_label_email" android:text="@string/hint_your_email" style="@style/FeedbackLabel" />
+        <EditText android:id="@id/email" android:inputType="textEmailAddress" android:imeOptions="flagNoExtractUi" style="@style/FeedbackName" />
+    </FrameLayout>
+    <View style="@style/ListDivider" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <EditText android:id="@id/message" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:hint="@string/hint_message" android:inputType="textMultiLine" style="@style/FeedbackSubject" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

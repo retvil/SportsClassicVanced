@@ -1,0 +1,91 @@
+.class final Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;
+.super Lkotlin/coroutines/jvm/internal/ContinuationImpl;
+.source "SendCommentProcess.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/comments/viewmodel/SendCommentProcess;->createComment(Lru/sports/modules/comments/viewmodel/SendCommentProcess$CommentTransaction;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "ru.sports.modules.comments.viewmodel.SendCommentProcess"
+    f = "SendCommentProcess.kt"
+    l = {
+        0xf1
+    }
+    m = "createComment"
+.end annotation
+
+
+# instance fields
+.field L$0:Ljava/lang/Object;
+
+.field L$1:Ljava/lang/Object;
+
+.field L$2:Ljava/lang/Object;
+
+.field Z$0:Z
+
+.field label:I
+
+.field synthetic result:Ljava/lang/Object;
+
+.field final synthetic this$0:Lru/sports/modules/comments/viewmodel/SendCommentProcess;
+
+
+# direct methods
+.method constructor <init>(Lru/sports/modules/comments/viewmodel/SendCommentProcess;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lru/sports/modules/comments/viewmodel/SendCommentProcess;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;->this$0:Lru/sports/modules/comments/viewmodel/SendCommentProcess;
+
+    invoke-direct {p0, p2}, Lkotlin/coroutines/jvm/internal/ContinuationImpl;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;->result:Ljava/lang/Object;
+
+    iget p1, p0, Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;->label:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;->label:I
+
+    iget-object p1, p0, Lru/sports/modules/comments/viewmodel/SendCommentProcess$createComment$2;->this$0:Lru/sports/modules/comments/viewmodel/SendCommentProcess;
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    invoke-static {p1, v0, v1, p0}, Lru/sports/modules/comments/viewmodel/SendCommentProcess;->access$createComment(Lru/sports/modules/comments/viewmodel/SendCommentProcess;Lru/sports/modules/comments/viewmodel/SendCommentProcess$CommentTransaction;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,552 @@
+.class public final Landroidx/compose/foundation/selection/ToggleableKt;
+.super Ljava/lang/Object;
+.source "Toggleable.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nToggleable.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Toggleable.kt\nandroidx/compose/foundation/selection/ToggleableKt\n+ 2 InspectableValue.kt\nandroidx/compose/ui/platform/InspectableValueKt\n+ 3 Clickable.kt\nandroidx/compose/foundation/ClickableKt\n*L\n1#1,493:1\n135#2:494\n135#2:508\n363#3,13:495\n363#3,13:509\n*S KotlinDebug\n*F\n+ 1 Toggleable.kt\nandroidx/compose/foundation/selection/ToggleableKt\n*L\n67#1:494\n299#1:508\n136#1:495,13\n371#1:509,13\n*E\n"
+.end annotation
+
+
+# direct methods
+.method public static final toggleable-O2vRcR0(Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/Indication;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)Landroidx/compose/ui/Modifier;
+    .locals 10
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/ui/Modifier;",
+            "Z",
+            "Landroidx/compose/foundation/interaction/MutableInteractionSource;",
+            "Landroidx/compose/foundation/Indication;",
+            "Z",
+            "Landroidx/compose/ui/semantics/Role;",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Ljava/lang/Boolean;",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Landroidx/compose/ui/Modifier;"
+        }
+    .end annotation
+
+    move-object v2, p2
+
+    move-object v1, p3
+
+    .line 365
+    instance-of v0, v1, Landroidx/compose/foundation/IndicationNodeFactory;
+
+    if-eqz v0, :cond_0
+
+    move-object v3, v1
+
+    check-cast v3, Landroidx/compose/foundation/IndicationNodeFactory;
+
+    .line 140
+    new-instance v8, Landroidx/compose/foundation/selection/ToggleableElement;
+
+    const/4 v7, 0x0
+
+    move-object v0, v8
+
+    move v1, p1
+
+    move-object v2, p2
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/selection/ToggleableElement;-><init>(ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/IndicationNodeFactory;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    :goto_0
+    move-object v0, p0
+
+    goto :goto_1
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v3, 0x0
+
+    new-instance v8, Landroidx/compose/foundation/selection/ToggleableElement;
+
+    const/4 v7, 0x0
+
+    move-object v0, v8
+
+    move v1, p1
+
+    move-object v2, p2
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/selection/ToggleableElement;-><init>(ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/IndicationNodeFactory;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    goto :goto_0
+
+    :cond_1
+    if-eqz v2, :cond_2
+
+    .line 369
+    sget-object v0, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    .line 370
+    invoke-static {v0, p2, p3}, Landroidx/compose/foundation/IndicationKt;->indication(Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/InteractionSource;Landroidx/compose/foundation/Indication;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v8
+
+    const/4 v3, 0x0
+
+    .line 140
+    new-instance v9, Landroidx/compose/foundation/selection/ToggleableElement;
+
+    const/4 v7, 0x0
+
+    move-object v0, v9
+
+    move v1, p1
+
+    move-object v2, p2
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/selection/ToggleableElement;-><init>(ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/IndicationNodeFactory;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 371
+    invoke-interface {v8, v9}, Landroidx/compose/ui/Modifier;->then(Landroidx/compose/ui/Modifier;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v8
+
+    goto :goto_0
+
+    .line 375
+    :cond_2
+    sget-object v6, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    new-instance v7, Landroidx/compose/foundation/selection/ToggleableKt$toggleable-O2vRcR0$$inlined$clickableWithIndicationIfNeeded$1;
+
+    move-object v0, v7
+
+    move-object v1, p3
+
+    move v2, p1
+
+    move v3, p4
+
+    move-object v4, p5
+
+    move-object/from16 v5, p6
+
+    invoke-direct/range {v0 .. v5}, Landroidx/compose/foundation/selection/ToggleableKt$toggleable-O2vRcR0$$inlined$clickableWithIndicationIfNeeded$1;-><init>(Landroidx/compose/foundation/Indication;ZZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)V
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    invoke-static {v6, v1, v7, v0, v1}, Landroidx/compose/ui/ComposedModifierKt;->composed$default(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v8
+
+    goto :goto_0
+
+    .line 363
+    :goto_1
+    invoke-interface {p0, v8}, Landroidx/compose/ui/Modifier;->then(Landroidx/compose/ui/Modifier;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static synthetic toggleable-O2vRcR0$default(Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/Indication;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+    .locals 7
+
+    and-int/lit8 p8, p7, 0x8
+
+    if-eqz p8, :cond_0
+
+    const/4 p4, 0x1
+
+    :cond_0
+    move v4, p4
+
+    and-int/lit8 p4, p7, 0x10
+
+    if-eqz p4, :cond_1
+
+    const/4 p5, 0x0
+
+    :cond_1
+    move-object v5, p5
+
+    move-object v0, p0
+
+    move v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v6, p6
+
+    .line 129
+    invoke-static/range {v0 .. v6}, Landroidx/compose/foundation/selection/ToggleableKt;->toggleable-O2vRcR0(Landroidx/compose/ui/Modifier;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/Indication;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final toggleable-XHw0xAI(Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)Landroidx/compose/ui/Modifier;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/ui/Modifier;",
+            "ZZ",
+            "Landroidx/compose/ui/semantics/Role;",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Ljava/lang/Boolean;",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Landroidx/compose/ui/Modifier;"
+        }
+    .end annotation
+
+    .line 135
+    invoke-static {}, Landroidx/compose/ui/platform/InspectableValueKt;->isDebugInspectorInfoEnabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Landroidx/compose/foundation/selection/ToggleableKt$toggleable-XHw0xAI$$inlined$debugInspectorInfo$1;
+
+    invoke-direct {v0, p1, p2, p3, p4}, Landroidx/compose/foundation/selection/ToggleableKt$toggleable-XHw0xAI$$inlined$debugInspectorInfo$1;-><init>(ZZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Landroidx/compose/ui/platform/InspectableValueKt;->getNoInspectorInfo()Lkotlin/jvm/functions/Function1;
+
+    move-result-object v0
+
+    .line 66
+    :goto_0
+    new-instance v1, Landroidx/compose/foundation/selection/ToggleableKt$toggleable$2;
+
+    invoke-direct {v1, p1, p2, p3, p4}, Landroidx/compose/foundation/selection/ToggleableKt$toggleable$2;-><init>(ZZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)V
+
+    invoke-static {p0, v0, v1}, Landroidx/compose/ui/ComposedModifierKt;->composed(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic toggleable-XHw0xAI$default(Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+    .locals 0
+
+    and-int/lit8 p6, p5, 0x2
+
+    if-eqz p6, :cond_0
+
+    const/4 p2, 0x1
+
+    :cond_0
+    and-int/lit8 p5, p5, 0x4
+
+    if-eqz p5, :cond_1
+
+    const/4 p3, 0x0
+
+    .line 61
+    :cond_1
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/compose/foundation/selection/ToggleableKt;->toggleable-XHw0xAI(Landroidx/compose/ui/Modifier;ZZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function1;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final triStateToggleable-O2vRcR0(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/state/ToggleableState;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/Indication;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
+    .locals 10
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/ui/Modifier;",
+            "Landroidx/compose/ui/state/ToggleableState;",
+            "Landroidx/compose/foundation/interaction/MutableInteractionSource;",
+            "Landroidx/compose/foundation/Indication;",
+            "Z",
+            "Landroidx/compose/ui/semantics/Role;",
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Landroidx/compose/ui/Modifier;"
+        }
+    .end annotation
+
+    move-object v2, p2
+
+    move-object v1, p3
+
+    .line 365
+    instance-of v0, v1, Landroidx/compose/foundation/IndicationNodeFactory;
+
+    if-eqz v0, :cond_0
+
+    move-object v3, v1
+
+    check-cast v3, Landroidx/compose/foundation/IndicationNodeFactory;
+
+    .line 375
+    new-instance v8, Landroidx/compose/foundation/selection/TriStateToggleableElement;
+
+    const/4 v7, 0x0
+
+    move-object v0, v8
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/selection/TriStateToggleableElement;-><init>(Landroidx/compose/ui/state/ToggleableState;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/IndicationNodeFactory;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    :goto_0
+    move-object v0, p0
+
+    goto :goto_1
+
+    :cond_0
+    if-nez v1, :cond_1
+
+    const/4 v3, 0x0
+
+    new-instance v8, Landroidx/compose/foundation/selection/TriStateToggleableElement;
+
+    const/4 v7, 0x0
+
+    move-object v0, v8
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/selection/TriStateToggleableElement;-><init>(Landroidx/compose/ui/state/ToggleableState;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/IndicationNodeFactory;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    goto :goto_0
+
+    :cond_1
+    if-eqz v2, :cond_2
+
+    .line 369
+    sget-object v0, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    .line 370
+    invoke-static {v0, p2, p3}, Landroidx/compose/foundation/IndicationKt;->indication(Landroidx/compose/ui/Modifier;Landroidx/compose/foundation/interaction/InteractionSource;Landroidx/compose/foundation/Indication;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v8
+
+    const/4 v3, 0x0
+
+    .line 375
+    new-instance v9, Landroidx/compose/foundation/selection/TriStateToggleableElement;
+
+    const/4 v7, 0x0
+
+    move-object v0, v9
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/selection/TriStateToggleableElement;-><init>(Landroidx/compose/ui/state/ToggleableState;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/IndicationNodeFactory;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 371
+    invoke-interface {v8, v9}, Landroidx/compose/ui/Modifier;->then(Landroidx/compose/ui/Modifier;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v8
+
+    goto :goto_0
+
+    .line 375
+    :cond_2
+    sget-object v6, Landroidx/compose/ui/Modifier;->Companion:Landroidx/compose/ui/Modifier$Companion;
+
+    new-instance v7, Landroidx/compose/foundation/selection/ToggleableKt$triStateToggleable-O2vRcR0$$inlined$clickableWithIndicationIfNeeded$1;
+
+    move-object v0, v7
+
+    move-object v1, p3
+
+    move-object v2, p1
+
+    move v3, p4
+
+    move-object v4, p5
+
+    move-object/from16 v5, p6
+
+    invoke-direct/range {v0 .. v5}, Landroidx/compose/foundation/selection/ToggleableKt$triStateToggleable-O2vRcR0$$inlined$clickableWithIndicationIfNeeded$1;-><init>(Landroidx/compose/foundation/Indication;Landroidx/compose/ui/state/ToggleableState;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)V
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    invoke-static {v6, v1, v7, v0, v1}, Landroidx/compose/ui/ComposedModifierKt;->composed$default(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v8
+
+    goto :goto_0
+
+    .line 363
+    :goto_1
+    invoke-interface {p0, v8}, Landroidx/compose/ui/Modifier;->then(Landroidx/compose/ui/Modifier;)Landroidx/compose/ui/Modifier;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static synthetic triStateToggleable-O2vRcR0$default(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/state/ToggleableState;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/Indication;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+    .locals 7
+
+    and-int/lit8 p8, p7, 0x8
+
+    if-eqz p8, :cond_0
+
+    const/4 p4, 0x1
+
+    :cond_0
+    move v4, p4
+
+    and-int/lit8 p4, p7, 0x10
+
+    if-eqz p4, :cond_1
+
+    const/4 p5, 0x0
+
+    :cond_1
+    move-object v5, p5
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v6, p6
+
+    .line 364
+    invoke-static/range {v0 .. v6}, Landroidx/compose/foundation/selection/ToggleableKt;->triStateToggleable-O2vRcR0(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/state/ToggleableState;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/foundation/Indication;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final triStateToggleable-XHw0xAI(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/state/ToggleableState;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/ui/Modifier;",
+            "Landroidx/compose/ui/state/ToggleableState;",
+            "Z",
+            "Landroidx/compose/ui/semantics/Role;",
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Landroidx/compose/ui/Modifier;"
+        }
+    .end annotation
+
+    .line 135
+    invoke-static {}, Landroidx/compose/ui/platform/InspectableValueKt;->isDebugInspectorInfoEnabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Landroidx/compose/foundation/selection/ToggleableKt$triStateToggleable-XHw0xAI$$inlined$debugInspectorInfo$1;
+
+    invoke-direct {v0, p1, p2, p3, p4}, Landroidx/compose/foundation/selection/ToggleableKt$triStateToggleable-XHw0xAI$$inlined$debugInspectorInfo$1;-><init>(Landroidx/compose/ui/state/ToggleableState;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Landroidx/compose/ui/platform/InspectableValueKt;->getNoInspectorInfo()Lkotlin/jvm/functions/Function1;
+
+    move-result-object v0
+
+    .line 298
+    :goto_0
+    new-instance v1, Landroidx/compose/foundation/selection/ToggleableKt$triStateToggleable$2;
+
+    invoke-direct {v1, p1, p2, p3, p4}, Landroidx/compose/foundation/selection/ToggleableKt$triStateToggleable$2;-><init>(Landroidx/compose/ui/state/ToggleableState;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)V
+
+    invoke-static {p0, v0, v1}, Landroidx/compose/ui/ComposedModifierKt;->composed(Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic triStateToggleable-XHw0xAI$default(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/state/ToggleableState;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+    .locals 0
+
+    and-int/lit8 p6, p5, 0x2
+
+    if-eqz p6, :cond_0
+
+    const/4 p2, 0x1
+
+    :cond_0
+    and-int/lit8 p5, p5, 0x4
+
+    if-eqz p5, :cond_1
+
+    const/4 p3, 0x0
+
+    .line 293
+    :cond_1
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/compose/foundation/selection/ToggleableKt;->triStateToggleable-XHw0xAI(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/state/ToggleableState;ZLandroidx/compose/ui/semantics/Role;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+.end method

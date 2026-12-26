@@ -1,0 +1,45 @@
+.class public final Lru/sports/graphql/postseditor/DeletePostMutation$Companion;
+.super Ljava/lang/Object;
+.source "DeletePostMutation.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lru/sports/graphql/postseditor/DeletePostMutation;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 61
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Lru/sports/graphql/postseditor/DeletePostMutation$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getOPERATION_DOCUMENT()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    const-string v0, "mutation deletePost($PostID: ID!) { postMutations { delete(id: $PostID) { status } } }"
+
+    return-object v0
+.end method

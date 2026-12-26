@@ -1,0 +1,392 @@
+.class public final Lru/sports/modules/feed/cache/articles/ArticlesAllSource;
+.super Lru/sports/modules/feed/cache/articles/ArticlesSource;
+.source "ArticlesAllSource.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lru/sports/modules/feed/cache/articles/ArticlesAllSource$Companion;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nArticlesAllSource.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ArticlesAllSource.kt\nru/sports/modules/feed/cache/articles/ArticlesAllSource\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,49:1\n1#2:50\n*E\n"
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lru/sports/modules/feed/cache/articles/ArticlesAllSource$Companion;
+
+
+# instance fields
+.field private final api:Lru/sports/modules/feed/api/FeedApi;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 0
+    new-instance v0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->Companion:Lru/sports/modules/feed/cache/articles/ArticlesAllSource$Companion;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lru/sports/modules/feed/api/FeedApi;Lru/sports/modules/core/di/Injector;)V
+    .locals 1
+    .annotation runtime Ljavax/inject/Inject;
+    .end annotation
+
+    const-string v0, "api"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "injector"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    invoke-direct {p0, p2}, Lru/sports/modules/feed/cache/articles/ArticlesSource;-><init>(Lru/sports/modules/core/di/Injector;)V
+
+    .line 17
+    iput-object p1, p0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->api:Lru/sports/modules/feed/api/FeedApi;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected getCacheKey(Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;)Ljava/lang/String;
+    .locals 3
+
+    const-string v0, "sourceParams"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    sget-object v0, Lkotlin/jvm/internal/StringCompanionObject;->INSTANCE:Lkotlin/jvm/internal/StringCompanionObject;
+
+    sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
+
+    invoke-virtual {p1}, Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;->getCategoryId()J
+
+    move-result-wide v1
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    filled-new-array {p1}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    const/4 v1, 0x1
+
+    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string v1, "all_articles_cache_%d"
+
+    invoke-static {v0, v1, p1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "format(...)"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic getCacheKey(Lru/sports/modules/core/api/datasource/params/source/SourceParams;)Ljava/lang/String;
+    .locals 0
+
+    .line 16
+    check-cast p1, Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;
+
+    invoke-virtual {p0, p1}, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->getCacheKey(Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method protected loadFeed(Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;Lru/sports/modules/core/api/datasource/params/ItemParams;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;",
+            "Lru/sports/modules/core/api/datasource/params/ItemParams;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lru/sports/modules/feed/api/model/Feed;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    instance-of p1, p3, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;
+
+    if-eqz p1, :cond_0
+
+    move-object p1, p3
+
+    check-cast p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;
+
+    iget v0, p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;->label:I
+
+    const/high16 v1, -0x80000000
+
+    and-int v2, v0, v1
+
+    if-eqz v2, :cond_0
+
+    sub-int/2addr v0, v1
+
+    iput v0, p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;->label:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;
+
+    invoke-direct {p1, p0, p3}, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;-><init>(Lru/sports/modules/feed/cache/articles/ArticlesAllSource;Lkotlin/coroutines/Continuation;)V
+
+    :goto_0
+    iget-object p3, p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;->result:Ljava/lang/Object;
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 37
+    iget v1, p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;->label:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_2
+
+    if-ne v1, v2, :cond_1
+
+    invoke-static {p3}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_2
+    invoke-static {p3}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 41
+    iget-object p3, p0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->api:Lru/sports/modules/feed/api/FeedApi;
+
+    invoke-virtual {p2}, Lru/sports/modules/core/api/datasource/params/ItemParams;->getId()J
+
+    move-result-wide v3
+
+    iput v2, p1, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeed$1;->label:I
+
+    const-string p2, "material"
+
+    invoke-interface {p3, p2, v3, v4, p1}, Lru/sports/modules/feed/api/FeedApi;->getFeedContent(Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p3
+
+    if-ne p3, v0, :cond_3
+
+    return-object v0
+
+    .line 42
+    :cond_3
+    :goto_1
+    move-object p1, p3
+
+    check-cast p1, Lru/sports/modules/feed/api/model/Feed;
+
+    sget-object p2, Lru/sports/modules/core/api/params/DocType;->MATERIAL:Lru/sports/modules/core/api/params/DocType;
+
+    invoke-virtual {p2}, Lru/sports/modules/core/api/params/DocType;->getId()I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Lru/sports/modules/feed/api/model/Feed;->setDocTypeId(I)Lru/sports/modules/feed/api/model/Feed;
+
+    return-object p3
+.end method
+
+.method public bridge synthetic loadFeed(Lru/sports/modules/core/api/datasource/params/source/SourceParams;Lru/sports/modules/core/api/datasource/params/ItemParams;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+
+    .line 16
+    check-cast p1, Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;
+
+    invoke-virtual {p0, p1, p2, p3}, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->loadFeed(Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;Lru/sports/modules/core/api/datasource/params/ItemParams;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method protected loadFeedList(Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;Lru/sports/modules/core/api/datasource/params/list/OffsetListParams;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 11
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;",
+            "Lru/sports/modules/core/api/datasource/params/list/OffsetListParams;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Ljava/util/List<",
+            "Lru/sports/modules/feed/api/model/Feed;",
+            ">;>;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    instance-of v0, p3, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p3
+
+    check-cast v0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;
+
+    iget v1, v0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;->label:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v3, v1, v2
+
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;->label:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;
+
+    invoke-direct {v0, p0, p3}, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;-><init>(Lru/sports/modules/feed/cache/articles/ArticlesAllSource;Lkotlin/coroutines/Continuation;)V
+
+    :goto_0
+    move-object v8, v0
+
+    iget-object p3, v8, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;->result:Ljava/lang/Object;
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 25
+    iget v1, v8, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;->label:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_2
+
+    if-ne v1, v2, :cond_1
+
+    invoke-static {p3}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_2
+    invoke-static {p3}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 29
+    iget-object v1, p0, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->api:Lru/sports/modules/feed/api/FeedApi;
+
+    const-string p3, "materials"
+
+    .line 31
+    invoke-virtual {p1}, Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;->getCategoryId()J
+
+    move-result-wide v3
+
+    .line 32
+    invoke-virtual {p2}, Lru/sports/modules/core/api/datasource/params/list/OffsetListParams;->getOffset()I
+
+    move-result v5
+
+    .line 33
+    invoke-virtual {p2}, Lru/sports/modules/core/api/datasource/params/list/OffsetListParams;->getCount()I
+
+    move-result v6
+
+    const/4 v7, 0x0
+
+    const/16 v9, 0x10
+
+    const/4 v10, 0x0
+
+    .line 29
+    iput v2, v8, Lru/sports/modules/feed/cache/articles/ArticlesAllSource$loadFeedList$1;->label:I
+
+    move-object v2, p3
+
+    invoke-static/range {v1 .. v10}, Lru/sports/modules/feed/api/FeedApi$DefaultImpls;->getFeed$default(Lru/sports/modules/feed/api/FeedApi;Ljava/lang/String;JIIILkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p3
+
+    if-ne p3, v0, :cond_3
+
+    return-object v0
+
+    .line 25
+    :cond_3
+    :goto_1
+    check-cast p3, Lru/sports/modules/feed/api/model/FeedWrapper;
+
+    .line 34
+    invoke-virtual {p3}, Lru/sports/modules/feed/api/model/FeedWrapper;->unwrap()Ljava/util/List;
+
+    move-result-object p1
+
+    const-string p2, "unwrap(...)"
+
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic loadFeedList(Lru/sports/modules/core/api/datasource/params/source/SourceParams;Lru/sports/modules/core/api/datasource/params/list/ListParams;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+
+    .line 16
+    check-cast p1, Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;
+
+    check-cast p2, Lru/sports/modules/core/api/datasource/params/list/OffsetListParams;
+
+    invoke-virtual {p0, p1, p2, p3}, Lru/sports/modules/feed/cache/articles/ArticlesAllSource;->loadFeedList(Lru/sports/modules/core/api/datasource/params/source/CategorySourceParams;Lru/sports/modules/core/api/datasource/params/list/OffsetListParams;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method

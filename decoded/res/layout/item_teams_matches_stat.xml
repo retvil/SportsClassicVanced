@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="28.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="128.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.match.legacy.ui.view.match.MatchResultView android:id="@id/matches_stat_draws" android:layout_width="92.0dip" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+    <ru.sports.modules.match.legacy.ui.view.match.MatchResultView android:id="@id/matches_stat_first_team_wins" android:layout_width="92.0dip" android:layout_height="wrap_content" android:layout_toLeftOf="@id/matches_stat_draws" />
+    <ru.sports.modules.match.legacy.ui.view.match.MatchResultView android:id="@id/matches_stat_second_team_wins" android:layout_width="92.0dip" android:layout_height="wrap_content" android:layout_toRightOf="@id/matches_stat_draws" />
+    <TextView android:id="@id/matches_stat_first_match_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_below="@id/matches_stat_draws" android:layout_centerHorizontal="true" style="@style/SecondaryTextAppearance" />
+</RelativeLayout>

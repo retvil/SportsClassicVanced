@@ -1,0 +1,127 @@
+.class public final Landroidx/compose/material/NavigationRailDefaults;
+.super Ljava/lang/Object;
+.source "NavigationRail.kt"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x1
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nNavigationRail.kt\nKotlin\n*S Kotlin\n*F\n+ 1 NavigationRail.kt\nandroidx/compose/material/NavigationRailDefaults\n+ 2 Dp.kt\nandroidx/compose/ui/unit/DpKt\n*L\n1#1,472:1\n149#2:473\n*S KotlinDebug\n*F\n+ 1 NavigationRail.kt\nandroidx/compose/material/NavigationRailDefaults\n*L\n267#1:473\n*E\n"
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+.field private static final Elevation:F
+
+.field public static final INSTANCE:Landroidx/compose/material/NavigationRailDefaults;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Landroidx/compose/material/NavigationRailDefaults;
+
+    invoke-direct {v0}, Landroidx/compose/material/NavigationRailDefaults;-><init>()V
+
+    sput-object v0, Landroidx/compose/material/NavigationRailDefaults;->INSTANCE:Landroidx/compose/material/NavigationRailDefaults;
+
+    const/16 v0, 0x8
+
+    int-to-float v0, v0
+
+    .line 149
+    invoke-static {v0}, Landroidx/compose/ui/unit/Dp;->constructor-impl(F)F
+
+    move-result v0
+
+    .line 267
+    sput v0, Landroidx/compose/material/NavigationRailDefaults;->Elevation:F
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 263
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getElevation-D9Ej5fM()F
+    .locals 1
+
+    .line 267
+    sget v0, Landroidx/compose/material/NavigationRailDefaults;->Elevation:F
+
+    return v0
+.end method
+
+.method public final getWindowInsets(Landroidx/compose/runtime/Composer;I)Landroidx/compose/foundation/layout/WindowInsets;
+    .locals 3
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    .line 274
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, -0x1
+
+    const-string v1, "androidx.compose.material.NavigationRailDefaults.<get-windowInsets> (NavigationRail.kt:273)"
+
+    const v2, 0x321845fd
+
+    invoke-static {v2, p2, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    :cond_0
+    sget-object p2, Landroidx/compose/foundation/layout/WindowInsets;->Companion:Landroidx/compose/foundation/layout/WindowInsets$Companion;
+
+    const/4 v0, 0x6
+
+    invoke-static {p2, p1, v0}, Landroidx/compose/material/SystemBarsDefaultInsets_androidKt;->getSystemBarsForVisualComponents(Landroidx/compose/foundation/layout/WindowInsets$Companion;Landroidx/compose/runtime/Composer;I)Landroidx/compose/foundation/layout/WindowInsets;
+
+    move-result-object p1
+
+    .line 275
+    sget-object p2, Landroidx/compose/foundation/layout/WindowInsetsSides;->Companion:Landroidx/compose/foundation/layout/WindowInsetsSides$Companion;
+
+    invoke-virtual {p2}, Landroidx/compose/foundation/layout/WindowInsetsSides$Companion;->getVertical-JoeWqyM()I
+
+    move-result v0
+
+    invoke-virtual {p2}, Landroidx/compose/foundation/layout/WindowInsetsSides$Companion;->getStart-JoeWqyM()I
+
+    move-result p2
+
+    invoke-static {v0, p2}, Landroidx/compose/foundation/layout/WindowInsetsSides;->plus-gK_yJZ4(II)I
+
+    move-result p2
+
+    invoke-static {p1, p2}, Landroidx/compose/foundation/layout/WindowInsetsKt;->only-bOOhFvg(Landroidx/compose/foundation/layout/WindowInsets;I)Landroidx/compose/foundation/layout/WindowInsets;
+
+    move-result-object p1
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1
+
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    :cond_1
+    return-object p1
+.end method

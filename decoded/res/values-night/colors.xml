@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="applovin_sdk_consentFlowGdprBackground">#ff121212</color>
+    <color name="applovin_sdk_consentFlowGdprSwitchTrackDisabled">#ff818282</color>
+    <color name="applovin_sdk_consentFlowGdprTextColor">#ffffffff</color>
+    <color name="background">#ff1a1a1a</color>
+    <color name="background_secondary">#ff232323</color>
+    <color name="bg_score_win">#ff21a67e</color>
+    <color name="dot_default">#ff9a9a9a</color>
+    <color name="dot_selected">#ffffffff</color>
+    <color name="icon_on_surface_tint">@color/white</color>
+    <color name="match_center_calendar_divider">#ff313131</color>
+    <color name="match_center_score_black_background">@color/black</color>
+    <color name="match_center_score_green_background">#ff12752e</color>
+    <color name="match_center_score_green_background_rebranding">#ff21a67e</color>
+    <color name="match_center_score_grey_background">#ff1f1f1f</color>
+    <color name="match_center_score_progress_rebranding">#ff12dea0</color>
+    <color name="match_center_snackbar_yellow">#ffffa000</color>
+    <color name="match_snippet_red_card_border">#ff1b1b1b</color>
+    <color name="score_bg">#ff1d1d1d</color>
+    <color name="score_bg_index_page_started">#ff2c2c2c</color>
+    <color name="score_bg_index_page_unstarted">@color/score_bg</color>
+    <color name="score_text_index_page_started">@color/white</color>
+    <color name="score_text_index_page_unstarted">@color/score_text</color>
+    <color name="sidebar_icon_normal">#ff969696</color>
+    <color name="social_gp">#ff2c2c2c</color>
+    <color name="text_link">#ff6ca8da</color>
+    <color name="text_online_pin_tint">#ffc9c9c9</color>
+    <color name="winline_free_broadcasts_divider">@color/black</color>
+</resources>

@@ -1,0 +1,140 @@
+.class public final Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;
+.super Ljava/lang/Object;
+.source "PersonalDigestABRemoteConfig.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Companion;,
+        Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;,
+        Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Initializer;
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Companion;
+
+.field private static final DEFAULT_VALUES:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field private final remoteConfig:Lru/sports/modules/core/config/remoteconfig/RemoteConfig;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;->Companion:Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Companion;
+
+    .line 37
+    sget-object v0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;->DISABLED:Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;
+
+    invoke-virtual {v0}, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;->getValue()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "ab_test_personal_digest_v2"
+
+    invoke-static {v1, v0}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/collections/MapsKt;->mapOf(Lkotlin/Pair;)Ljava/util/Map;
+
+    move-result-object v0
+
+    sput-object v0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;->DEFAULT_VALUES:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lru/sports/modules/core/config/remoteconfig/RemoteConfig;)V
+    .locals 1
+    .annotation runtime Ljavax/inject/Inject;
+    .end annotation
+
+    const-string v0, "remoteConfig"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    iput-object p1, p0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;->remoteConfig:Lru/sports/modules/core/config/remoteconfig/RemoteConfig;
+
+    return-void
+.end method
+
+.method public static final synthetic access$getDEFAULT_VALUES$cp()Ljava/util/Map;
+    .locals 1
+
+    .line 9
+    sget-object v0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;->DEFAULT_VALUES:Ljava/util/Map;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public getOption()Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;
+    .locals 3
+
+    .line 18
+    sget-object v0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;->Companion:Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group$Companion;
+
+    iget-object v1, p0, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;->remoteConfig:Lru/sports/modules/core/config/remoteconfig/RemoteConfig;
+
+    const-string v2, "ab_test_personal_digest_v2"
+
+    invoke-virtual {v1, v2}, Lru/sports/modules/core/config/remoteconfig/RemoteConfig;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group$Companion;->getByName(Ljava/lang/String;)Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final isEnabled()Z
+    .locals 2
+
+    .line 15
+    invoke-virtual {p0}, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig;->getOption()Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;
+
+    move-result-object v0
+
+    sget-object v1, Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;->ENABLED:Lru/sports/modules/core/ab/tests/PersonalDigestABRemoteConfig$Group;
+
+    if-ne v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method

@@ -1,0 +1,204 @@
+.class public Lru/sports/modules/feed/api/model/Tag;
+.super Ljava/lang/Object;
+.source "Tag.java"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lru/sports/modules/feed/api/model/Tag;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field private applink:Ljava/lang/String;
+
+.field private id:J
+
+.field private img:Ljava/lang/String;
+
+.field private isMain:I
+
+.field private name:Ljava/lang/String;
+
+.field private tagUrl:Ljava/lang/String;
+
+.field private type:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 52
+    new-instance v0, Lru/sports/modules/feed/api/model/Tag$1;
+
+    invoke-direct {v0}, Lru/sports/modules/feed/api/model/Tag$1;-><init>()V
+
+    sput-object v0, Lru/sports/modules/feed/api/model/Tag;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;)V
+    .locals 2
+
+    .line 26
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 27
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lru/sports/modules/feed/api/model/Tag;->id:J
+
+    .line 28
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->name:Ljava/lang/String;
+
+    .line 29
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->tagUrl:Ljava/lang/String;
+
+    .line 30
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->type:Ljava/lang/String;
+
+    .line 31
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->img:Ljava/lang/String;
+
+    .line 32
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result v0
+
+    iput v0, p0, Lru/sports/modules/feed/api/model/Tag;->isMain:I
+
+    .line 33
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lru/sports/modules/feed/api/model/Tag;->applink:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public describeContents()I
+    .locals 1
+
+    .line 0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public getApplink()Ljava/lang/String;
+    .locals 1
+
+    .line 118
+    iget-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->applink:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getId()J
+    .locals 2
+
+    .line 70
+    iget-wide v0, p0, Lru/sports/modules/feed/api/model/Tag;->id:J
+
+    return-wide v0
+.end method
+
+.method public getImg()Ljava/lang/String;
+    .locals 1
+
+    .line 102
+    iget-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->img:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getIsMain()I
+    .locals 1
+
+    .line 110
+    iget v0, p0, Lru/sports/modules/feed/api/model/Tag;->isMain:I
+
+    return v0
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 1
+
+    .line 78
+    iget-object v0, p0, Lru/sports/modules/feed/api/model/Tag;->name:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public writeToParcel(Landroid/os/Parcel;I)V
+    .locals 2
+
+    .line 38
+    iget-wide v0, p0, Lru/sports/modules/feed/api/model/Tag;->id:J
+
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeLong(J)V
+
+    .line 39
+    iget-object p2, p0, Lru/sports/modules/feed/api/model/Tag;->name:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 40
+    iget-object p2, p0, Lru/sports/modules/feed/api/model/Tag;->tagUrl:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 41
+    iget-object p2, p0, Lru/sports/modules/feed/api/model/Tag;->type:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 42
+    iget-object p2, p0, Lru/sports/modules/feed/api/model/Tag;->img:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 43
+    iget p2, p0, Lru/sports/modules/feed/api/model/Tag;->isMain:I
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 44
+    iget-object p2, p0, Lru/sports/modules/feed/api/model/Tag;->applink:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    return-void
+.end method

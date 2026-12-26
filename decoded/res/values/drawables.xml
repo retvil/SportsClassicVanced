@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="bg_borderless_ripple_accent">@drawable/item_sidebar_header_selector_borderless</item>
+    <item type="drawable" name="bg_borderless_ripple_selector">@drawable/item_list_selector</item>
+    <item type="drawable" name="bg_borderless_ripple_selector_light">@drawable/item_list_selector_light_grey</item>
+    <item type="drawable" name="bookmaker_bonuses_icon">@drawable/ic_sidebar_bookmaker_bonuses</item>
+    <item type="drawable" name="ic_fb_square">@drawable/ic_fb_square_banned</item>
+    <item type="drawable" name="ic_social_fb">@drawable/ic_social_fb_banned</item>
+    <item type="drawable" name="ic_social_fb_2">@drawable/ic_social_fb_2_banned</item>
+    <item type="drawable" name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</item>
+    <item type="drawable" name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</item>
+    <item type="drawable" name="notification_template_icon_bg">#3333b5e5</item>
+    <item type="drawable" name="notification_template_icon_low_bg">#0cffffff</item>
+    <item type="drawable" name="ref_article_header_selector">@drawable/bg_user_article_selector</item>
+    <item type="drawable" name="ref_status_attachment_author_selector">@drawable/bg_status_author</item>
+    <item type="drawable" name="ref_status_attachment_image_selector">@drawable/bg_attached_image_selector</item>
+    <item type="drawable" name="ref_status_attachment_selector">@drawable/bg_attachment_selector</item>
+    <item type="drawable" name="ref_tag_search_subscribe_button">@drawable/bg_tag_search_subscribe_button</item>
+</resources>

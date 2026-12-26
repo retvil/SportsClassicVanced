@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/default_margin_hor" android:paddingTop="24.0dip" android:paddingRight="@dimen/default_margin_hor" android:paddingBottom="@dimen/content_header_bottom_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/time" style="@style/TextPrimaryGray" />
+    <TextView android:id="@id/blogTitle" style="@style/TextPrimary" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/title" android:paddingTop="@dimen/content_title_top_padding" style="@style/TextContentTitle" />
+</LinearLayout>

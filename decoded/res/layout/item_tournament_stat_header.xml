@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.sports.modules.match.legacy.ui.view.TournamentStatCellLayout android:background="@color/divider" android:layout_width="fill_parent" android:layout_height="28.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column0" app:layout_centerRightOffset="64.0dip" style="@style/TournamentStatTextHeader" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/column1" app:layout_centerRightOffset="20.0dip" style="@style/TournamentStatTextHeader" />
+</ru.sports.modules.match.legacy.ui.view.TournamentStatCellLayout>

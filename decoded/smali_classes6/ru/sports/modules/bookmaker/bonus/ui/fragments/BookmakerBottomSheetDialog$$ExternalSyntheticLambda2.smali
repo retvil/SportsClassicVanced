@@ -1,0 +1,36 @@
+.class public final synthetic Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog$$ExternalSyntheticLambda2;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnShowListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog$$ExternalSyntheticLambda2;->f$0:Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onShow(Landroid/content/DialogInterface;)V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog$$ExternalSyntheticLambda2;->f$0:Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog;
+
+    invoke-static {v0, p1}, Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog;->$r8$lambda$UN_qrWlhn_p17fiVFDgIBxd0zDY(Lru/sports/modules/bookmaker/bonus/ui/fragments/BookmakerBottomSheetDialog;Landroid/content/DialogInterface;)V
+
+    return-void
+.end method

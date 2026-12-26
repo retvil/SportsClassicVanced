@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/material_drawer_vertical_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/material_drawer_vertical_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center_vertical" android:id="@id/text" android:layout_width="0.0dip" android:layout_height="@dimen/material_drawer_item_primary" android:layout_weight="1.0" style="@style/TextPrimaryMedium" />
+    <ImageView android:id="@id/image" android:background="@drawable/item_sidebar_header_selector_borderless" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="center" />
+</LinearLayout>

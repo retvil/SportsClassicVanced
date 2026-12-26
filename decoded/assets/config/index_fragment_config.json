@@ -1,0 +1,20 @@
+{
+  "scheme": [
+    {
+      "name": "main",
+      "default": true
+    },
+    {
+      "name": "news"
+    },
+    {
+      "name": "articles"
+    },
+    {
+      "name": "tribune"
+    },
+    {
+      "name": "statuses"
+    }
+  ]
+}

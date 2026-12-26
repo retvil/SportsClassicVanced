@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_pencil" android:id="@id/action_add_comment" android:title="@string/action_add_comment" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_menu_share" android:id="@id/action_share" android:title="@string/action_share" app:showAsAction="ifRoom" />
+    <item android:id="@id/action_add_bookmark" android:title="@string/action_add_bookmark" app:showAsAction="never" />
+    <item android:id="@id/action_remove_bookmark" android:title="@string/action_remove_bookmark" app:showAsAction="never" />
+    <item android:id="@id/action_copy_url" android:title="@string/action_copy_url" app:showAsAction="never" />
+    <item android:id="@id/action_ui_preferences" android:title="@string/action_ui_preferences" app:showAsAction="never" />
+    <item android:id="@id/action_report" android:title="@string/action_complain" app:showAsAction="never" />
+    <item android:id="@id/action_edit_post" android:visible="false" android:title="@string/action_edit_blog_post" app:showAsAction="never" />
+    <item android:id="@id/action_delete_post" android:visible="false" android:title="@string/action_delete_blog_post" app:iconTint="@color/red" app:showAsAction="never" />
+</menu>

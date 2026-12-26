@@ -1,0 +1,29 @@
+.class public final synthetic Lcom/yandex/div/core/dagger/DivKitHistogramsModule$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljavax/inject/Provider;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    invoke-static {}, Lcom/yandex/div/core/dagger/DivKitHistogramsModule;->$r8$lambda$pnk_TBIrn9xh88RoGFiN3gtwlOA()Ljava/util/concurrent/Executor;
+
+    move-result-object v0
+
+    return-object v0
+.end method

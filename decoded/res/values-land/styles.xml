@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ChatStub" parent="@style/ChatStubBase">
+        <item name="icon">@null</item>
+    </style>
+    <style name="ErrorStub" parent="@style/ErrorStubBase">
+        <item name="icon">@null</item>
+    </style>
+    <style name="ToolbarDropDownArrow">
+        <item name="android:gravity">start|center|top</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:layout_width">9.0dip</item>
+        <item name="android:layout_height">9.0dip</item>
+        <item name="android:layout_marginLeft">6.0dip</item>
+        <item name="android:layout_marginTop">7.0dip</item>
+        <item name="android:src">@drawable/ic_dropdown</item>
+    </style>
+    <style name="ToolbarSwitcherSmallTitle" parent="@style/ToolbarSwitcherTitle">
+        <item name="android:textSize">11.0sp</item>
+    </style>
+    <style name="ToolbarSwitcherTitle">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="WideButton" parent="@style/ButtonBase">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:layout_marginLeft">8.0dip</item>
+        <item name="android:layout_marginRight">8.0dip</item>
+        <item name="android:minWidth">300.0dip</item>
+    </style>
+    <style name="Widget.Design.TabLayout" parent="@style/Base.Widget.Design.TabLayout">
+        <item name="tabGravity">center</item>
+        <item name="tabMode">fixed</item>
+    </style>
+    <style name="Widget.MaterialComponents.MaterialCalendar.HeaderSelection" parent="@style/Widget.AppCompat.TextView">
+        <item name="android:textAppearance">?textAppearanceHeadline6</item>
+        <item name="android:textColor">?colorOnPrimary</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_gravity">start|center|top</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">@integer/mtrl_calendar_selection_text_lines</item>
+    </style>
+    <style name="Widget.MaterialComponents.MaterialCalendar.HeaderToggleButton" parent="@style/Base.Widget.MaterialComponents.MaterialCalendar.HeaderToggleButton">
+        <item name="android:layout_gravity">start|bottom|center</item>
+    </style>
+    <style name="ZeroStub" parent="@style/ZeroStubBase">
+        <item name="icon">@null</item>
+    </style>
+    <style name="AutofitButton" parent="@style/ButtonBase">
+        <item name="textSizeArray">@array/match_vote_button_text_sizes</item>
+    </style>
+</resources>

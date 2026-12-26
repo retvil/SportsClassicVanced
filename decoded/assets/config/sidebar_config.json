@@ -1,0 +1,183 @@
+{
+  "config_version": "0.0.1",
+  "config_name": "first_try",
+  "header": {
+    "show_search": true,
+    "background": "drawable/bg_sidebar_header_gradient",
+    "logo": "drawable/ic_sports_logo"
+  },
+  "items": [
+    {
+      "id": "10",
+      "type": "dynamic",
+      "adapter": "profile",
+      "selectable": true
+    },
+    {
+      "id": "100",
+      "type": "static",
+      "runner": "index_page",
+      "default": true,
+      "info": {
+        "icon": "drawable/ic_sidebar_main",
+        "text": "string/sidebar_index"
+      }
+    },
+    {
+      "id": "101",
+      "type": "dynamic",
+      "adapter": "all_news",
+      "selectable": "false"
+    },
+    {
+      "id": "110",
+      "type": "static",
+      "runner": "personal_feed_runner",
+      "info": {
+        "icon": "drawable/ic_sidebar_personal",
+        "text": "string/sidebar_personal_feed"
+      }
+    },
+    {
+      "id": "123",
+      "type": "dynamic",
+      "adapter": "sidebar_tag"
+    },
+    {
+      "id": "125",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "150",
+      "type": "dynamic",
+      "adapter": "categories"
+    },
+    {
+      "id": "160",
+      "type": "dynamic",
+      "adapter": "promobet"
+    },
+    {
+      "id": "165",
+      "type": "dynamic",
+      "adapter": "bookmaker_bonuses"
+    },
+    {
+      "id": "179",
+      "type": "dynamic",
+      "adapter": "post_editor_onboarding",
+      "selectable": "false"
+    },
+    {
+      "id": "180",
+      "type": "static",
+      "runner": "new_post",
+      "selectable": "false",
+      "info": {
+        "icon": "drawable/ic_new_post",
+        "text": "string/sidebar_new_post"
+      }
+    },
+    {
+      "id": "155",
+      "type": "static",
+      "runner": "categories_more",
+      "selectable": "false",
+      "data": "hold_sidebar",
+      "info": {
+        "icon": "drawable/ic_sidebar_empty",
+        "text": "string/sidebar_more"
+      }
+    },
+    {
+      "id": "200",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "300",
+      "type": "dynamic",
+      "adapter": "match_center"
+    },
+    {
+      "id": "320",
+      "type": "dynamic",
+      "adapter": "fantasy"
+    },
+    {
+      "id": "350",
+      "type": "dynamic",
+      "adapter": "podcasts_sidebar"
+    },
+    {
+      "id": "400",
+      "type": "static",
+      "runner": "statistics",
+      "info": {
+        "icon": "drawable/ic_sidebar_stat",
+        "text": "string/sidebar_statistics"
+      }
+    },
+    {
+      "id": "450",
+      "type": "static",
+      "runner": "transfers",
+      "info": {
+        "icon": "drawable/ic_sidebar_transfers",
+        "text": "string/sidebar_transfers"
+      }
+    },
+    {
+      "id": "499",
+      "type": "dynamic",
+      "adapter": "in_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_no_ads",
+        "text": "string/sidebar_in_app"
+      },
+      "selectable": "false"
+    },
+    {
+      "id": "600",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "625",
+      "type": "dynamic",
+      "adapter": "favourite_tags",
+      "selectable": "true"
+    },
+    {
+      "id": "650",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "700",
+      "type": "dynamic",
+      "adapter": "bookmarks"
+    },
+    {
+      "id": "800",
+      "type": "dynamic",
+      "adapter": "settings",
+      "selectable": "false"
+    },
+    {
+      "id": "1000",
+      "type": "static",
+      "runner": "feedback",
+      "info": {
+        "icon": "drawable/ic_sidebar_feedback",
+        "text": "string/sidebar_support"
+      }
+    },
+    {
+      "id": "1100",
+      "type": "static",
+      "runner": "about_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_about",
+        "text": "string/sidebar_about_app"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+.class final Lru/sports/modules/feed/ui/adapter/delegates/RecommenderArticleAdapterDelegate1Kt$RecommenderArticleAdapterDelegate1$3$binder$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "RecommenderArticleAdapterDelegate1.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/feed/ui/adapter/delegates/RecommenderArticleAdapterDelegate1Kt$RecommenderArticleAdapterDelegate1$3;->invoke(Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lru/sports/modules/feed/ui/items/FeedItem;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $this_adapterDelegateViewBinding:Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder<",
+            "Lru/sports/modules/feed/ui/items/FeedItem;",
+            "Lru/sports/modules/feed/databinding/ItemRecommenderArticle1Binding;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method constructor <init>(Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder<",
+            "Lru/sports/modules/feed/ui/items/FeedItem;",
+            "Lru/sports/modules/feed/databinding/ItemRecommenderArticle1Binding;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/feed/ui/adapter/delegates/RecommenderArticleAdapterDelegate1Kt$RecommenderArticleAdapterDelegate1$3$binder$1;->$this_adapterDelegateViewBinding:Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 22
+    invoke-virtual {p0}, Lru/sports/modules/feed/ui/adapter/delegates/RecommenderArticleAdapterDelegate1Kt$RecommenderArticleAdapterDelegate1$3$binder$1;->invoke()Lru/sports/modules/feed/ui/items/FeedItem;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invoke()Lru/sports/modules/feed/ui/items/FeedItem;
+    .locals 1
+
+    .line 25
+    iget-object v0, p0, Lru/sports/modules/feed/ui/adapter/delegates/RecommenderArticleAdapterDelegate1Kt$RecommenderArticleAdapterDelegate1$3$binder$1;->$this_adapterDelegateViewBinding:Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;
+
+    invoke-virtual {v0}, Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;->getItem()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lru/sports/modules/feed/ui/items/FeedItem;
+
+    return-object v0
+.end method

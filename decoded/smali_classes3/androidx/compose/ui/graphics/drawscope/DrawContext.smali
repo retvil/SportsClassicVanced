@@ -1,0 +1,82 @@
+.class public interface abstract Landroidx/compose/ui/graphics/drawscope/DrawContext;
+.super Ljava/lang/Object;
+.source "DrawContext.kt"
+
+
+# virtual methods
+.method public getCanvas()Landroidx/compose/ui/graphics/Canvas;
+    .locals 1
+
+    .line 55
+    new-instance v0, Landroidx/compose/ui/graphics/drawscope/EmptyCanvas;
+
+    invoke-direct {v0}, Landroidx/compose/ui/graphics/drawscope/EmptyCanvas;-><init>()V
+
+    return-object v0
+.end method
+
+.method public getDensity()Landroidx/compose/ui/unit/Density;
+    .locals 1
+
+    .line 74
+    invoke-static {}, Landroidx/compose/ui/graphics/drawscope/DrawContextKt;->getDefaultDensity()Landroidx/compose/ui/unit/Density;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getGraphicsLayer()Landroidx/compose/ui/graphics/layer/GraphicsLayer;
+    .locals 1
+
+    .line 0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public getLayoutDirection()Landroidx/compose/ui/unit/LayoutDirection;
+    .locals 1
+
+    .line 67
+    sget-object v0, Landroidx/compose/ui/unit/LayoutDirection;->Ltr:Landroidx/compose/ui/unit/LayoutDirection;
+
+    return-object v0
+.end method
+
+.method public abstract getSize-NH-jbRc()J
+.end method
+
+.method public abstract getTransform()Landroidx/compose/ui/graphics/drawscope/DrawTransform;
+.end method
+
+.method public setCanvas(Landroidx/compose/ui/graphics/Canvas;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public setDensity(Landroidx/compose/ui/unit/Density;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public setGraphicsLayer(Landroidx/compose/ui/graphics/layer/GraphicsLayer;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public setLayoutDirection(Landroidx/compose/ui/unit/LayoutDirection;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public abstract setSize-uvyYCjk(J)V
+.end method

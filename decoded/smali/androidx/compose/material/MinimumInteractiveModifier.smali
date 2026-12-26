@@ -1,0 +1,143 @@
+.class public final Landroidx/compose/material/MinimumInteractiveModifier;
+.super Landroidx/compose/ui/node/ModifierNodeElement;
+.source "InteractiveComponentSize.kt"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x1
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroidx/compose/ui/node/ModifierNodeElement<",
+        "Landroidx/compose/material/MinimumInteractiveModifierNode;",
+        ">;"
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nInteractiveComponentSize.kt\nKotlin\n*S Kotlin\n*F\n+ 1 InteractiveComponentSize.kt\nandroidx/compose/material/MinimumInteractiveModifier\n+ 2 InteractiveComponentSize.jvm.kt\nandroidx/compose/material/InteractiveComponentSize_jvmKt\n*L\n1#1,172:1\n20#2:173\n*S KotlinDebug\n*F\n+ 1 InteractiveComponentSize.kt\nandroidx/compose/material/MinimumInteractiveModifier\n*L\n66#1:173\n*E\n"
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+.field public static final INSTANCE:Landroidx/compose/material/MinimumInteractiveModifier;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 0
+    new-instance v0, Landroidx/compose/material/MinimumInteractiveModifier;
+
+    invoke-direct {v0}, Landroidx/compose/material/MinimumInteractiveModifier;-><init>()V
+
+    sput-object v0, Landroidx/compose/material/MinimumInteractiveModifier;->INSTANCE:Landroidx/compose/material/MinimumInteractiveModifier;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 52
+    invoke-direct {p0}, Landroidx/compose/ui/node/ModifierNodeElement;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public create()Landroidx/compose/material/MinimumInteractiveModifierNode;
+    .locals 1
+
+    .line 54
+    new-instance v0, Landroidx/compose/material/MinimumInteractiveModifierNode;
+
+    invoke-direct {v0}, Landroidx/compose/material/MinimumInteractiveModifierNode;-><init>()V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic create()Landroidx/compose/ui/Modifier$Node;
+    .locals 1
+
+    .line 51
+    invoke-virtual {p0}, Landroidx/compose/material/MinimumInteractiveModifier;->create()Landroidx/compose/material/MinimumInteractiveModifierNode;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 0
+    if-ne p1, p0, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    return p1
+.end method
+
+.method public hashCode()I
+    .locals 1
+
+    .line 20
+    invoke-static {p0}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public inspectableProperties(Landroidx/compose/ui/platform/InspectorInfo;)V
+    .locals 2
+
+    const-string/jumbo v0, "minimumInteractiveComponentSize"
+
+    .line 59
+    invoke-virtual {p1, v0}, Landroidx/compose/ui/platform/InspectorInfo;->setName(Ljava/lang/String;)V
+
+    .line 62
+    invoke-virtual {p1}, Landroidx/compose/ui/platform/InspectorInfo;->getProperties()Landroidx/compose/ui/platform/ValueElementSequence;
+
+    move-result-object p1
+
+    const-string v0, "README"
+
+    const-string v1, "Reserves at least 48.dp in size to disambiguate touch interactions if the element would measure smaller"
+
+    invoke-virtual {p1, v0, v1}, Landroidx/compose/ui/platform/ValueElementSequence;->set(Ljava/lang/String;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public update(Landroidx/compose/material/MinimumInteractiveModifierNode;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public bridge synthetic update(Landroidx/compose/ui/Modifier$Node;)V
+    .locals 0
+
+    .line 51
+    check-cast p1, Landroidx/compose/material/MinimumInteractiveModifierNode;
+
+    invoke-virtual {p0, p1}, Landroidx/compose/material/MinimumInteractiveModifier;->update(Landroidx/compose/material/MinimumInteractiveModifierNode;)V
+
+    return-void
+.end method

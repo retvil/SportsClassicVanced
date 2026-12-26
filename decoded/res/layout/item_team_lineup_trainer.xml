@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/item_list_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="56.0dip" android:paddingStart="48.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/trainer_logo" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/default_player_small" android:forceDarkAllowed="false" />
+    <TextView android:textSize="16.0sp" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/trainer_name" android:layout_width="wrap_content" android:layout_height="56.0dip" android:maxLines="2" android:layout_marginStart="16.0dip" style="@style/PrimaryTextAppearance" />
+    <LinearLayout android:layout_gravity="start|center" android:orientation="vertical" android:id="@id/trainer_flags" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="26.0dip" android:layout_height="wrap_content" android:divider="@drawable/divider_player_flags" android:showDividers="middle" android:layout_marginEnd="144.0dip" />
+</LinearLayout>

@@ -1,0 +1,224 @@
+.class public final Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;
+.super Ljava/lang/Object;
+.source "TournamentTableViewModel.kt"
+
+# interfaces
+.implements Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "TableReadyDivided"
+.end annotation
+
+
+# instance fields
+.field private final items:Lkotlin/Pair;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/Pair<",
+            "Ljava/util/List<",
+            "Lru/sports/modules/core/ui/items/Item;",
+            ">;",
+            "Ljava/util/List<",
+            "Lru/sports/modules/core/ui/items/Item;",
+            ">;>;"
+        }
+    .end annotation
+.end field
+
+.field private final loadingMore:Z
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/Pair;Z)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/Pair<",
+            "+",
+            "Ljava/util/List<",
+            "+",
+            "Lru/sports/modules/core/ui/items/Item;",
+            ">;+",
+            "Ljava/util/List<",
+            "+",
+            "Lru/sports/modules/core/ui/items/Item;",
+            ">;>;Z)V"
+        }
+    .end annotation
+
+    const-string v0, "items"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 167
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 168
+    iput-object p1, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->items:Lkotlin/Pair;
+
+    .line 169
+    iput-boolean p2, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->loadingMore:Z
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/Pair;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    and-int/lit8 p3, p3, 0x2
+
+    if-eqz p3, :cond_0
+
+    const/4 p2, 0x0
+
+    .line 167
+    :cond_0
+    invoke-direct {p0, p1, p2}, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;-><init>(Lkotlin/Pair;Z)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 0
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;
+
+    iget-object v1, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->items:Lkotlin/Pair;
+
+    iget-object v3, p1, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->items:Lkotlin/Pair;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-boolean v1, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->loadingMore:Z
+
+    iget-boolean p1, p1, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->loadingMore:Z
+
+    if-eq v1, p1, :cond_3
+
+    return v2
+
+    :cond_3
+    return v0
+.end method
+
+.method public final getItems()Lkotlin/Pair;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lkotlin/Pair<",
+            "Ljava/util/List<",
+            "Lru/sports/modules/core/ui/items/Item;",
+            ">;",
+            "Ljava/util/List<",
+            "Lru/sports/modules/core/ui/items/Item;",
+            ">;>;"
+        }
+    .end annotation
+
+    .line 168
+    iget-object v0, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->items:Lkotlin/Pair;
+
+    return-object v0
+.end method
+
+.method public final getLoadingMore()Z
+    .locals 1
+
+    .line 169
+    iget-boolean v0, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->loadingMore:Z
+
+    return v0
+.end method
+
+.method public hashCode()I
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->items:Lkotlin/Pair;
+
+    invoke-virtual {v0}, Lkotlin/Pair;->hashCode()I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v1, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->loadingMore:Z
+
+    invoke-static {v1}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 4
+
+    .line 0
+    iget-object v0, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->items:Lkotlin/Pair;
+
+    iget-boolean v1, p0, Lru/sports/modules/common/ui/viewmodels/TournamentTableViewModel$UiState$TableReadyDivided;->loadingMore:Z
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "TableReadyDivided(items="
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", loadingMore="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, ")"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

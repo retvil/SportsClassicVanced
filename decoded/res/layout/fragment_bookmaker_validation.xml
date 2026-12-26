@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/bg_age_validation" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip">
+            <TextView android:textSize="32.0sp" android:textStyle="bold" android:textColor="#ff414141" android:id="@id/ageLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:fontFamily="sans-serif" android:letterSpacing="0.01" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/input_date_birth" android:lineSpacingExtra="8.0sp" android:fontFamily="sans-serif" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/dateBirthInputLayout" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="24.0dip" app:endIconDrawable="@drawable/ic_calendar_date" app:endIconMode="custom" app:endIconTint="@color/white" style="@style/TextInputLayout.Outline">
+                <com.google.android.material.textfield.TextInputEditText android:textSize="17.0sp" android:textStyle="normal" android:textColor="@android:color/white" android:textColorHint="@color/box_stroke_color_disabled" android:gravity="center_vertical" android:id="@id/dateBirthEditText" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/hint_date_birth" android:lineSpacingExtra="7.0sp" android:inputType="none" android:fontFamily="sans-serif-medium" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView android:textSize="13.0sp" android:textStyle="normal" android:textColor="#ff7f7f7f" android:gravity="center_horizontal" android:id="@id/ageWarning" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:layout_marginBottom="100.0dip" android:text="@string/age_warning" android:lineSpacingExtra="7.5sp" android:fontFamily="sans-serif" />
+        </LinearLayout>
+    </ScrollView>
+    <Button android:enabled="false" android:layout_gravity="bottom" android:id="@id/confirmButton" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_margin="16.0dip" android:text="@string/confirm" android:textAllCaps="true" android:elevation="0.0dip" style="@style/CustomGreenButton" />
+</FrameLayout>

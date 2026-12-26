@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="@dimen/sidebar_width" android:layout_height="@dimen/sidebar_header_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_logo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/img_sidebar_header" android:scaleType="fitXY" android:forceDarkAllowed="false" />
+    <ImageView android:id="@id/mono_logo" android:background="@color/sidebar_logo_background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ic_logo_mono" android:scaleType="centerInside" android:alpha="@dimen/sidebar_logo_alpha" />
+    <FrameLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_gravity="center_vertical" android:id="@id/content_container" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <ImageView android:layout_gravity="bottom" android:id="@id/sidebar_search_btn" android:background="@drawable/item_sidebar_header_selector_borderless" android:paddingLeft="21.0dip" android:paddingTop="16.0dip" android:paddingRight="21.0dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sidebar_search" android:scaleType="center" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

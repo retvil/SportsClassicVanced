@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginEnd="@dimen/default_margin_hor_half"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.feed.extended.birthdayspecial.ui.view.BirthdaySwitch android:gravity="center_vertical" android:layout_gravity="end" android:id="@id/switcher" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@dimen/default_margin_hor_half" android:paddingEnd="@dimen/default_margin_hor_half" app:switchMinWidth="44.0dip" />
+</FrameLayout>

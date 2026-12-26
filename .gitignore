@@ -1,0 +1,11 @@
+tools/
+*.apk
+*.zip
+*.idsig
+decoded/build/
+tmp_orig/
+orig_res/
+build-log.txt
+.scratch/
+.venv/
+__pycache__/

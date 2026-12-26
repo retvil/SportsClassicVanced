@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_match_center_white_rounded_rect_tiny" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/item_list_selector" android:minHeight="48.0dip" android:paddingStart="@dimen/default_margin_hor" android:paddingEnd="@dimen/default_margin_hor"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/icon" android:layout_width="24.0dip" android:layout_height="24.0dip" app:tint="@color/green_goal" />
+    <TextView android:id="@id/text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="@dimen/default_margin_hor" style="@style/TextPrimary" />
+    <ImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_baseline_chevron_right_24" app:tint="@color/match_center_grey_aa" />
+</LinearLayout>

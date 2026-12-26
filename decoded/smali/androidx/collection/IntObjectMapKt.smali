@@ -1,0 +1,444 @@
+.class public final Landroidx/collection/IntObjectMapKt;
+.super Ljava/lang/Object;
+.source "IntObjectMap.kt"
+
+
+# static fields
+.field private static final EmptyIntObjectMap:Landroidx/collection/MutableIntObjectMap;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 42
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Landroidx/collection/MutableIntObjectMap;-><init>(I)V
+
+    sput-object v0, Landroidx/collection/IntObjectMapKt;->EmptyIntObjectMap:Landroidx/collection/MutableIntObjectMap;
+
+    return-void
+.end method
+
+.method public static final emptyIntObjectMap()Landroidx/collection/IntObjectMap;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">()",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 48
+    sget-object v0, Landroidx/collection/IntObjectMapKt;->EmptyIntObjectMap:Landroidx/collection/MutableIntObjectMap;
+
+    const-string/jumbo v1, "null cannot be cast to non-null type androidx.collection.IntObjectMap<V of androidx.collection.IntObjectMapKt.emptyIntObjectMap>"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public static final intObjectMapOf()Landroidx/collection/IntObjectMap;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">()",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 54
+    sget-object v0, Landroidx/collection/IntObjectMapKt;->EmptyIntObjectMap:Landroidx/collection/MutableIntObjectMap;
+
+    const-string/jumbo v1, "null cannot be cast to non-null type androidx.collection.IntObjectMap<V of androidx.collection.IntObjectMapKt.intObjectMapOf>"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object v0
+.end method
+
+.method public static final intObjectMapOf(ILjava/lang/Object;)Landroidx/collection/IntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;)",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 62
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 63
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final intObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/IntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;)",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 75
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 76
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 77
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final intObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/IntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;ITV;)",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 91
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 92
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 93
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 94
+    invoke-virtual {v0, p4, p5}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final intObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/IntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;ITV;ITV;)",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 110
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 111
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 112
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 113
+    invoke-virtual {v0, p4, p5}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 114
+    invoke-virtual {v0, p6, p7}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final intObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/IntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;ITV;ITV;ITV;)",
+            "Landroidx/collection/IntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 132
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 133
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 134
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 135
+    invoke-virtual {v0, p4, p5}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 136
+    invoke-virtual {v0, p6, p7}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 137
+    invoke-virtual {v0, p8, p9}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final mutableIntObjectMapOf()Landroidx/collection/MutableIntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">()",
+            "Landroidx/collection/MutableIntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 143
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-object v0
+.end method
+
+.method public static final mutableIntObjectMapOf(ILjava/lang/Object;)Landroidx/collection/MutableIntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;)",
+            "Landroidx/collection/MutableIntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 151
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 152
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final mutableIntObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/MutableIntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;)",
+            "Landroidx/collection/MutableIntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 164
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 165
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 166
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final mutableIntObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/MutableIntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;ITV;)",
+            "Landroidx/collection/MutableIntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 180
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 181
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 182
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 183
+    invoke-virtual {v0, p4, p5}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final mutableIntObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/MutableIntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;ITV;ITV;)",
+            "Landroidx/collection/MutableIntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 199
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 200
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 201
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 202
+    invoke-virtual {v0, p4, p5}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 203
+    invoke-virtual {v0, p6, p7}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public static final mutableIntObjectMapOf(ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;ILjava/lang/Object;)Landroidx/collection/MutableIntObjectMap;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<V:",
+            "Ljava/lang/Object;",
+            ">(ITV;ITV;ITV;ITV;ITV;)",
+            "Landroidx/collection/MutableIntObjectMap<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 221
+    new-instance v0, Landroidx/collection/MutableIntObjectMap;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v3, v1, v2}, Landroidx/collection/MutableIntObjectMap;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 222
+    invoke-virtual {v0, p0, p1}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 223
+    invoke-virtual {v0, p2, p3}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 224
+    invoke-virtual {v0, p4, p5}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 225
+    invoke-virtual {v0, p6, p7}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    .line 226
+    invoke-virtual {v0, p8, p9}, Landroidx/collection/MutableIntObjectMap;->set(ILjava/lang/Object;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/spinners" layout="@layout/item_spinners" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="48.0dip" />
+    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
+</FrameLayout>

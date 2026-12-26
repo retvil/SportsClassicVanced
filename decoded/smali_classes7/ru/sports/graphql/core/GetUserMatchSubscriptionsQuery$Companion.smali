@@ -1,0 +1,45 @@
+.class public final Lru/sports/graphql/core/GetUserMatchSubscriptionsQuery$Companion;
+.super Ljava/lang/Object;
+.source "GetUserMatchSubscriptionsQuery.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lru/sports/graphql/core/GetUserMatchSubscriptionsQuery;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 63
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Lru/sports/graphql/core/GetUserMatchSubscriptionsQuery$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getOPERATION_DOCUMENT()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    const-string v0, "query getUserMatchSubscriptions { matchSubscriptions { subscriptions: UserSubscriptions { id: ID } } }"
+
+    return-object v0
+.end method

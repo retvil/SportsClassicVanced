@@ -1,0 +1,344 @@
+.class public final Lru/sports/modules/notifications/utils/creators/UserCommentAnswerChunkCreator;
+.super Lru/sports/modules/notifications/utils/creators/NotificationItemCreator;
+.source "UserCommentAnswerChunkCreator.kt"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    const-string v0, "context"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    invoke-direct {p0, p1}, Lru/sports/modules/notifications/utils/creators/NotificationItemCreator;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method private final checkCommentObject(Lru/sports/modules/notifications/api/model/Notification;)Z
+    .locals 0
+
+    .line 43
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getComment()Lru/sports/modules/notifications/api/model/CommentNotification;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    return p1
+.end method
+
+.method private final checkKind(Lru/sports/modules/notifications/api/model/NotificationKind;)Z
+    .locals 1
+
+    .line 39
+    sget-object v0, Lru/sports/modules/notifications/api/model/NotificationKind;->USER_COMMENT_ANSWER_CHUNK:Lru/sports/modules/notifications/api/model/NotificationKind;
+
+    if-eq p1, v0, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    return p1
+.end method
+
+.method private final setNonNullProperties(Lru/sports/modules/notifications/api/model/Notification;Lru/sports/modules/notifications/presentation/items/NotificationItem;)V
+    .locals 4
+
+    .line 47
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getTime()Lru/sports/modules/notifications/api/model/DateTime;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    .line 48
+    invoke-virtual {p0}, Lru/sports/modules/notifications/utils/creators/NotificationItemCreator;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getTime()Lru/sports/modules/notifications/api/model/DateTime;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lru/sports/modules/notifications/api/model/DateTime;->getTimestamp()J
+
+    move-result-wide v1
+
+    invoke-static {v0, v1, v2}, Lru/sports/modules/core/util/DateTimeUtils;->createRelativeDateTime(Landroid/content/Context;J)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "createRelativeDateTime(...)"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p2, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setTime(Ljava/lang/String;)V
+
+    .line 50
+    :cond_0
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getParentComment()Lru/sports/modules/notifications/api/model/CommentNotification;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    .line 52
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 53
+    invoke-virtual {p0}, Lru/sports/modules/notifications/utils/creators/NotificationItemCreator;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    sget v3, Lru/sports/modules/notifications/R$string;->comment_answers:I
+
+    invoke-virtual {v2, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ":"
+
+    .line 54
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, " "
+
+    .line 55
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 56
+    invoke-virtual {v0}, Lru/sports/modules/notifications/api/model/CommentNotification;->getText()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lorg/jsoup/Jsoup;->parse(Ljava/lang/String;)Lorg/jsoup/nodes/Document;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lorg/jsoup/nodes/Element;->text()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 57
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 58
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "toString(...)"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p2, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setSubtitle(Ljava/lang/String;)V
+
+    .line 60
+    :cond_1
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getComment()Lru/sports/modules/notifications/api/model/CommentNotification;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Lru/sports/modules/notifications/api/model/CommentNotification;->getUser()Lru/sports/modules/notifications/api/model/User;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Lru/sports/modules/notifications/api/model/User;->getAvatar()Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    :goto_0
+    if-eqz v0, :cond_3
+
+    .line 62
+    invoke-virtual {p2, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setAvatar(Ljava/lang/String;)V
+
+    .line 64
+    :cond_3
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getNotificationChunk()Lru/sports/modules/notifications/api/model/NotificationChunk;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    .line 65
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getNotificationChunk()Lru/sports/modules/notifications/api/model/NotificationChunk;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/NotificationChunk;->getUniqueUsersCount()I
+
+    move-result p1
+
+    .line 66
+    invoke-virtual {p0}, Lru/sports/modules/notifications/utils/creators/NotificationItemCreator;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lru/sports/modules/notifications/R$plurals;->users:I
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v1, p1, v2}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "getQuantityString(...)"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p2, p1}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setTitle(Ljava/lang/String;)V
+
+    :cond_4
+    return-void
+.end method
+
+
+# virtual methods
+.method public create(Lru/sports/modules/notifications/api/model/Notification;)Lru/sports/modules/notifications/presentation/items/NotificationItem;
+    .locals 3
+
+    const-string v0, "raw"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getKind()Lru/sports/modules/notifications/api/model/NotificationKind;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lru/sports/modules/notifications/utils/creators/UserCommentAnswerChunkCreator;->checkKind(Lru/sports/modules/notifications/api/model/NotificationKind;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-direct {p0, p1}, Lru/sports/modules/notifications/utils/creators/UserCommentAnswerChunkCreator;->checkCommentObject(Lru/sports/modules/notifications/api/model/Notification;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    sget-object v0, Lru/sports/modules/notifications/presentation/items/utils/CommentTreeModelCreator;->INSTANCE:Lru/sports/modules/notifications/presentation/items/utils/CommentTreeModelCreator;
+
+    invoke-virtual {v0, p1}, Lru/sports/modules/notifications/presentation/items/utils/CommentTreeModelCreator;->createCommentModel(Lru/sports/modules/notifications/api/model/Notification;)Lru/sports/modules/comments/model/CommentTree;
+
+    move-result-object v0
+
+    .line 24
+    new-instance v1, Lru/sports/modules/notifications/presentation/items/UserCommentItem;
+
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getComment()Lru/sports/modules/notifications/api/model/CommentNotification;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    invoke-virtual {v2}, Lru/sports/modules/notifications/api/model/CommentNotification;->getStrId()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2, v0}, Lru/sports/modules/notifications/presentation/items/UserCommentItem;-><init>(Ljava/lang/String;Lru/sports/modules/comments/model/CommentTree;)V
+
+    .line 26
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getKind()Lru/sports/modules/notifications/api/model/NotificationKind;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setKind(Lru/sports/modules/notifications/api/model/NotificationKind;)V
+
+    .line 27
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getNotificationId()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setNotificationId(Ljava/lang/String;)V
+
+    .line 28
+    sget v0, Lru/sports/modules/notifications/R$drawable;->two_comments:I
+
+    invoke-virtual {v1, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setIconType(I)V
+
+    .line 29
+    sget v0, Lru/sports/modules/notifications/R$drawable;->two_comments_disable:I
+
+    invoke-virtual {v1, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setIconTypeDisabled(I)V
+
+    .line 30
+    invoke-virtual {p0}, Lru/sports/modules/notifications/utils/creators/NotificationItemCreator;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    sget v2, Lru/sports/modules/notifications/R$string;->tap_to_see_all_answers:I
+
+    invoke-virtual {v0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, "getString(...)"
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setSubject(Ljava/lang/String;)V
+
+    .line 31
+    invoke-virtual {p1}, Lru/sports/modules/notifications/api/model/Notification;->getUnread()Z
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Lru/sports/modules/notifications/presentation/items/NotificationItem;->setUnRead(Z)V
+
+    .line 33
+    invoke-direct {p0, p1, v1}, Lru/sports/modules/notifications/utils/creators/UserCommentAnswerChunkCreator;->setNonNullProperties(Lru/sports/modules/notifications/api/model/Notification;Lru/sports/modules/notifications/presentation/items/NotificationItem;)V
+
+    return-object v1
+
+    :cond_1
+    :goto_0
+    const/4 p1, 0x0
+
+    return-object p1
+.end method

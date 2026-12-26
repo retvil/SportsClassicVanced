@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/action_blacklist_permanent" android:title="@string/blacklist_option_permanent" />
+    <item android:id="@id/action_blacklist_temporary" android:title="@string/blacklist_option_30_days" />
+</menu>

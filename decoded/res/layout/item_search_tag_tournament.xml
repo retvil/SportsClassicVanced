@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/logo_and_name" android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_gravity="center_vertical" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:layout_marginStart="16.0dip">
+            <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/flag_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="0.0dip" app:cardElevation="1.0dip" app:cardUseCompatPadding="true">
+                <ImageView android:id="@id/logo" android:layout_width="15.0dip" android:layout_height="10.0dip" />
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+        <ru.sports.modules.core.ui.view.text.RichTextView android:layout_gravity="center_vertical" android:id="@id/name" android:layout_marginLeft="32.0dip" android:layout_marginRight="48.0dip" android:layout_marginStart="32.0dip" android:layout_marginEnd="48.0dip" style="@style/TextPrimaryMedium" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="end|center" android:id="@id/subscribe_icon" android:background="@drawable/bg_tag_search_subscribe_button" android:padding="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:src="@drawable/ic_star_search" android:scaleType="center" android:layout_marginEnd="4.0dip" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_circle_white" />
+    <item android:gravity="center" android:drawable="@drawable/ic_tournament_grey" android:left="32.0dip" android:top="32.0dip" android:right="32.0dip" android:bottom="32.0dip" />
+</layer-list>

@@ -1,0 +1,16 @@
+.class public final Lru/sports/modules/feed_extended/R$menu;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final menu_poll:I = 0x7f0f0014
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

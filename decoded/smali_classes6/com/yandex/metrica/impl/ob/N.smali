@@ -1,0 +1,41 @@
+.class public Lcom/yandex/metrica/impl/ob/N;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/yandex/metrica/impl/ob/ri;Lcom/yandex/metrica/impl/ob/xb;Landroid/content/Context;)Lcom/yandex/metrica/impl/ob/M;
+    .locals 1
+    .param p1    # Lcom/yandex/metrica/impl/ob/ri;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/yandex/metrica/impl/ob/xb;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/yandex/metrica/impl/ob/M;
+
+    invoke-direct {v0, p1, p2, p3}, Lcom/yandex/metrica/impl/ob/M;-><init>(Lcom/yandex/metrica/impl/ob/ri;Lcom/yandex/metrica/impl/ob/xb;Landroid/content/Context;)V
+
+    return-object v0
+.end method

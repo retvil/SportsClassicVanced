@@ -1,0 +1,121 @@
+.class final Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2$1$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "CommentOptionAdapterDelegate.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2;->invoke(Ljava/util/List;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Landroid/graphics/Bitmap;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $onImageLoaded:Lkotlin/jvm/functions/Function2;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/functions/Function2<",
+            "Lru/sports/modules/comments/ui/items/CommentOptionItem;",
+            "Landroid/graphics/Bitmap;",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field final synthetic $this_adapterDelegateViewBinding:Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder<",
+            "Lru/sports/modules/comments/ui/items/CommentOptionItem;",
+            "Lru/sports/modules/comments/databinding/ItemCommentOptionBinding;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method constructor <init>(Lkotlin/jvm/functions/Function2;Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function2<",
+            "-",
+            "Lru/sports/modules/comments/ui/items/CommentOptionItem;",
+            "-",
+            "Landroid/graphics/Bitmap;",
+            "Lkotlin/Unit;",
+            ">;",
+            "Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder<",
+            "Lru/sports/modules/comments/ui/items/CommentOptionItem;",
+            "Lru/sports/modules/comments/databinding/ItemCommentOptionBinding;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2$1$1;->$onImageLoaded:Lkotlin/jvm/functions/Function2;
+
+    iput-object p2, p0, Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2$1$1;->$this_adapterDelegateViewBinding:Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 38
+    check-cast p1, Landroid/graphics/Bitmap;
+
+    invoke-virtual {p0, p1}, Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2$1$1;->invoke(Landroid/graphics/Bitmap;)V
+
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method
+
+.method public final invoke(Landroid/graphics/Bitmap;)V
+    .locals 2
+
+    const-string v0, "it"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 44
+    iget-object v0, p0, Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2$1$1;->$onImageLoaded:Lkotlin/jvm/functions/Function2;
+
+    iget-object v1, p0, Lru/sports/modules/comments/ui/adapters/CommentOptionAdapterDelegateKt$CommentOptionAdapterDelegate$2$2$1$1;->$this_adapterDelegateViewBinding:Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;
+
+    invoke-virtual {v1}, Lcom/hannesdorfmann/adapterdelegates4/dsl/AdapterDelegateViewBindingViewHolder;->getItem()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1, p1}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method

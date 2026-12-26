@@ -1,0 +1,459 @@
+.class public final Lcom/yandex/div/core/view2/animations/Fade;
+.super Lcom/yandex/div/core/view2/animations/OutlineAwareVisibility;
+.source "Fade.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/yandex/div/core/view2/animations/Fade$Companion;,
+        Lcom/yandex/div/core/view2/animations/Fade$FadeAnimatorListener;
+    }
+.end annotation
+
+
+# static fields
+.field private static final Companion:Lcom/yandex/div/core/view2/animations/Fade$Companion;
+
+.field private static final PROPNAME_ALPHA:Ljava/lang/String; = "yandex:fade:alpha"
+
+.field private static final PROPNAME_SCREEN_POSITION:Ljava/lang/String; = "yandex:fade:screenPosition"
+
+
+# instance fields
+.field private final alpha:F
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 0
+    new-instance v0, Lcom/yandex/div/core/view2/animations/Fade$Companion;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/yandex/div/core/view2/animations/Fade$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Lcom/yandex/div/core/view2/animations/Fade;->Companion:Lcom/yandex/div/core/view2/animations/Fade$Companion;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    .line 0
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    invoke-direct {p0, v2, v0, v1}, Lcom/yandex/div/core/view2/animations/Fade;-><init>(FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(F)V
+    .locals 0
+    .param p1    # F
+        .annotation build Landroidx/annotation/FloatRange;
+            from = 0.0
+            to = 1.0
+        .end annotation
+    .end param
+
+    .line 14
+    invoke-direct {p0}, Lcom/yandex/div/core/view2/animations/OutlineAwareVisibility;-><init>()V
+
+    .line 13
+    iput p1, p0, Lcom/yandex/div/core/view2/animations/Fade;->alpha:F
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    and-int/lit8 p2, p2, 0x1
+
+    if-eqz p2, :cond_0
+
+    const/4 p1, 0x0
+
+    .line 12
+    :cond_0
+    invoke-direct {p0, p1}, Lcom/yandex/div/core/view2/animations/Fade;-><init>(F)V
+
+    return-void
+.end method
+
+.method private final createFadeAnimator(Landroid/view/View;FF)Landroid/animation/Animator;
+    .locals 4
+
+    cmpg-float v0, p2, p3
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-nez v0, :cond_0
+
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_0
+    move v0, v2
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_1
+    const/4 v0, 0x4
+
+    .line 91
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 92
+    sget-object v0, Landroid/view/View;->ALPHA:Landroid/util/Property;
+
+    const/4 v3, 0x2
+
+    new-array v3, v3, [F
+
+    aput p2, v3, v2
+
+    aput p3, v3, v1
+
+    invoke-static {p1, v0, v3}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object p2
+
+    .line 93
+    new-instance p3, Lcom/yandex/div/core/view2/animations/Fade$FadeAnimatorListener;
+
+    invoke-virtual {p1}, Landroid/view/View;->getAlpha()F
+
+    move-result v0
+
+    invoke-direct {p3, p1, v0}, Lcom/yandex/div/core/view2/animations/Fade$FadeAnimatorListener;-><init>(Landroid/view/View;F)V
+
+    invoke-virtual {p2, p3}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    return-object p2
+.end method
+
+.method private final getCapturedAlpha(Landroidx/transition/TransitionValues;F)F
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_0
+
+    .line 83
+    iget-object p1, p1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    if-eqz p1, :cond_0
+
+    const-string v1, "yandex:fade:alpha"
+
+    invoke-interface {p1, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    goto :goto_0
+
+    :cond_0
+    move-object p1, v0
+
+    :goto_0
+    instance-of v1, p1, Ljava/lang/Float;
+
+    if-eqz v1, :cond_1
+
+    move-object v0, p1
+
+    check-cast v0, Ljava/lang/Float;
+
+    :cond_1
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
+
+    move-result p2
+
+    :cond_2
+    return p2
+.end method
+
+
+# virtual methods
+.method public captureEndValues(Landroidx/transition/TransitionValues;)V
+    .locals 4
+
+    const-string v0, "transitionValues"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 32
+    invoke-super {p0, p1}, Landroidx/transition/Visibility;->captureEndValues(Landroidx/transition/TransitionValues;)V
+
+    .line 34
+    invoke-virtual {p0}, Landroidx/transition/Visibility;->getMode()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    const-string v2, "yandex:fade:alpha"
+
+    const-string v3, "transitionValues.values"
+
+    if-eq v0, v1, :cond_1
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_0
+
+    goto :goto_0
+
+    .line 39
+    :cond_0
+    iget-object v0, p1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget v1, p0, Lcom/yandex/div/core/view2/animations/Fade;->alpha:F
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    .line 36
+    :cond_1
+    iget-object v0, p1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v1, p1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getAlpha()F
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    :goto_0
+    new-instance v0, Lcom/yandex/div/core/view2/animations/Fade$captureEndValues$1;
+
+    invoke-direct {v0, p1}, Lcom/yandex/div/core/view2/animations/Fade$captureEndValues$1;-><init>(Landroidx/transition/TransitionValues;)V
+
+    invoke-static {p1, v0}, Lcom/yandex/div/core/view2/animations/UtilsKt;->capturePosition(Landroidx/transition/TransitionValues;Lkotlin/jvm/functions/Function1;)V
+
+    return-void
+.end method
+
+.method public captureStartValues(Landroidx/transition/TransitionValues;)V
+    .locals 4
+
+    const-string v0, "transitionValues"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    invoke-super {p0, p1}, Landroidx/transition/Visibility;->captureStartValues(Landroidx/transition/TransitionValues;)V
+
+    .line 17
+    invoke-virtual {p0}, Landroidx/transition/Visibility;->getMode()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    const-string v2, "yandex:fade:alpha"
+
+    const-string v3, "transitionValues.values"
+
+    if-eq v0, v1, :cond_1
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_0
+
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    iget-object v0, p1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v1, p1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getAlpha()F
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    .line 19
+    :cond_1
+    iget-object v0, p1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget v1, p0, Lcom/yandex/div/core/view2/animations/Fade;->alpha:F
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 26
+    :goto_0
+    new-instance v0, Lcom/yandex/div/core/view2/animations/Fade$captureStartValues$1;
+
+    invoke-direct {v0, p1}, Lcom/yandex/div/core/view2/animations/Fade$captureStartValues$1;-><init>(Landroidx/transition/TransitionValues;)V
+
+    invoke-static {p1, v0}, Lcom/yandex/div/core/view2/animations/UtilsKt;->capturePosition(Landroidx/transition/TransitionValues;Lkotlin/jvm/functions/Function1;)V
+
+    return-void
+.end method
+
+.method public final getAlpha()F
+    .locals 1
+
+    .line 13
+    iget v0, p0, Lcom/yandex/div/core/view2/animations/Fade;->alpha:F
+
+    return v0
+.end method
+
+.method public onAppear(Landroid/view/ViewGroup;Landroid/view/View;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
+    .locals 2
+
+    const-string v0, "sceneRoot"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "endValues"
+
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    if-nez p2, :cond_0
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    .line 56
+    :cond_0
+    iget v0, p0, Lcom/yandex/div/core/view2/animations/Fade;->alpha:F
+
+    invoke-direct {p0, p3, v0}, Lcom/yandex/div/core/view2/animations/Fade;->getCapturedAlpha(Landroidx/transition/TransitionValues;F)F
+
+    move-result p3
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 57
+    invoke-direct {p0, p4, v0}, Lcom/yandex/div/core/view2/animations/Fade;->getCapturedAlpha(Landroidx/transition/TransitionValues;F)F
+
+    move-result v0
+
+    .line 59
+    iget-object p4, p4, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    const-string v1, "yandex:fade:screenPosition"
+
+    invoke-interface {p4, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p4
+
+    const-string v1, "null cannot be cast to non-null type kotlin.IntArray"
+
+    invoke-static {p4, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p4, [I
+
+    .line 61
+    invoke-static {p2, p1, p0, p4}, Lcom/yandex/div/core/view2/animations/ViewCopiesKt;->createOrGetVisualCopy(Landroid/view/View;Landroid/view/ViewGroup;Landroidx/transition/Transition;[I)Landroid/view/View;
+
+    move-result-object p1
+
+    .line 63
+    invoke-direct {p0, p1, p3, v0}, Lcom/yandex/div/core/view2/animations/Fade;->createFadeAnimator(Landroid/view/View;FF)Landroid/animation/Animator;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public onDisappear(Landroid/view/ViewGroup;Landroid/view/View;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
+    .locals 2
+
+    const-string v0, "sceneRoot"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "startValues"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    if-nez p2, :cond_0
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    :cond_0
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 74
+    invoke-direct {p0, p3, v0}, Lcom/yandex/div/core/view2/animations/Fade;->getCapturedAlpha(Landroidx/transition/TransitionValues;F)F
+
+    move-result v0
+
+    .line 75
+    iget v1, p0, Lcom/yandex/div/core/view2/animations/Fade;->alpha:F
+
+    invoke-direct {p0, p4, v1}, Lcom/yandex/div/core/view2/animations/Fade;->getCapturedAlpha(Landroidx/transition/TransitionValues;F)F
+
+    move-result p4
+
+    const-string v1, "yandex:fade:screenPosition"
+
+    .line 77
+    invoke-static {p0, p2, p1, p3, v1}, Lcom/yandex/div/core/view2/animations/UtilsKt;->getViewForAnimate(Landroidx/transition/Transition;Landroid/view/View;Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object p1
+
+    .line 79
+    invoke-direct {p0, p1, v0, p4}, Lcom/yandex/div/core/view2/animations/Fade;->createFadeAnimator(Landroid/view/View;FF)Landroid/animation/Animator;
+
+    move-result-object p1
+
+    return-object p1
+.end method

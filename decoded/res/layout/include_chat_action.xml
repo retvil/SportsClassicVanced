@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_alignParentTop="true" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/event_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/time_and_first_player" android:layout_marginTop="8.0dip" style="@style/TextPrimary" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/second_player" android:layout_marginTop="2.0dip" style="@style/TextSecondaryGray" />
+</LinearLayout>

@@ -1,0 +1,391 @@
+.class public Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private final a:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field private b:Ljava/lang/String;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+.field private c:Ljava/util/List;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private d:Ljava/util/Map;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private e:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+.field private f:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+.field private g:Ljava/util/List;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->a:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getActualPrice()Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+    .locals 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->e:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+
+    return-object v0
+.end method
+
+.method public getCategoriesPath()Ljava/util/List;
+    .locals 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->c:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public getName()Ljava/lang/String;
+    .locals 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->b:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public getOriginalPrice()Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+    .locals 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->f:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+
+    return-object v0
+.end method
+
+.method public getPayload()Ljava/util/Map;
+    .locals 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->d:Ljava/util/Map;
+
+    return-object v0
+.end method
+
+.method public getPromocodes()Ljava/util/List;
+    .locals 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->g:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public getSku()Ljava/lang/String;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->a:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public setActualPrice(Lio/appmetrica/analytics/ecommerce/ECommercePrice;)Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+    .locals 0
+    .param p1    # Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->e:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+
+    return-object p0
+.end method
+
+.method public setCategoriesPath(Ljava/util/List;)Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+    .locals 0
+    .param p1    # Ljava/util/List;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lio/appmetrica/analytics/ecommerce/ECommerceProduct;"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->c:Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method public setName(Ljava/lang/String;)Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->b:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public setOriginalPrice(Lio/appmetrica/analytics/ecommerce/ECommercePrice;)Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+    .locals 0
+    .param p1    # Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->f:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+
+    return-object p0
+.end method
+
+.method public setPayload(Ljava/util/Map;)Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+    .locals 0
+    .param p1    # Ljava/util/Map;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lio/appmetrica/analytics/ecommerce/ECommerceProduct;"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->d:Ljava/util/Map;
+
+    return-object p0
+.end method
+
+.method public setPromocodes(Ljava/util/List;)Lio/appmetrica/analytics/ecommerce/ECommerceProduct;
+    .locals 0
+    .param p1    # Ljava/util/List;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lio/appmetrica/analytics/ecommerce/ECommerceProduct;"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->g:Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 4
+
+    const-string v0, "ECommerceProduct{sku=\'"
+
+    .line 1
+    invoke-static {v0}, Lio/appmetrica/analytics/impl/l8;->a(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    .line 184
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->a:Ljava/lang/String;
+
+    const-string v2, ", name=\'"
+
+    const/16 v3, 0x27
+
+    .line 185
+    invoke-static {v0, v1, v3, v2}, Lio/appmetrica/analytics/impl/m8;->a(Ljava/lang/StringBuilder;Ljava/lang/String;CLjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    .line 368
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->b:Ljava/lang/String;
+
+    const-string v2, ", categoriesPath="
+
+    .line 369
+    invoke-static {v0, v1, v3, v2}, Lio/appmetrica/analytics/impl/m8;->a(Ljava/lang/StringBuilder;Ljava/lang/String;CLjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    .line 552
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->c:Ljava/util/List;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", payload="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->d:Ljava/util/Map;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", actualPrice="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->e:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", originalPrice="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->f:Lio/appmetrica/analytics/ecommerce/ECommercePrice;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", promocodes="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lio/appmetrica/analytics/ecommerce/ECommerceProduct;->g:Ljava/util/List;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x7d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

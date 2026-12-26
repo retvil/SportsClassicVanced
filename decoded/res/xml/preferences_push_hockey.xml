@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/prefs_category_match_status" app:layout="@layout/view_preference_category">
+        <SwitchPreferenceCompat android:title="@string/before_match_start" android:key="hockey_before_match_start" android:defaultValue="false" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_start" android:key="hockey_match_start" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/period_start" android:key="hockey_period_start" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_break" android:key="hockey_match_break" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_end" android:key="hockey_match_end" android:defaultValue="true" app:layout="@layout/view_preference" />
+    </PreferenceCategory>
+    <Preference app:layout="@layout/view_preference_divider" />
+    <PreferenceCategory android:title="@string/prefs_category_match_events" app:layout="@layout/view_preference_category">
+        <SwitchPreferenceCompat android:title="@string/match_goal" android:key="hockey_match_goal" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <Preference android:enabled="false" android:summary="@string/prefs_subscriptions_tip" app:layout="@layout/view_preference" />
+        <Preference app:layout="@layout/view_preference_divider" />
+    </PreferenceCategory>
+</PreferenceScreen>

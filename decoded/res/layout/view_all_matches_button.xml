@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/button" android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.core.ui.view.text.RichTextView android:layout_gravity="center_vertical" android:text="Все матчи" style="@style/ActionButton" />
+    <Space android:layout_width="8.0dip" android:layout_height="wrap_content" />
+    <ImageView android:layout_gravity="center_vertical" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_match_calendar" android:scaleType="center" />
+</LinearLayout>

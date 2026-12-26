@@ -1,0 +1,223 @@
+.class final Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "WorldCupCountriesDiscoveryFragment.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/SuspendLambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        "Lkotlin/coroutines/Continuation<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "ru.sports.modules.worldcup.ui.fragments.WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1"
+    f = "WorldCupCountriesDiscoveryFragment.kt"
+    l = {}
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field private synthetic L$0:Ljava/lang/Object;
+
+.field label:I
+
+.field final synthetic this$0:Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;
+
+
+# direct methods
+.method constructor <init>(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->this$0:Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+.method public static final synthetic access$invokeSuspend$renderState(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;Lru/sports/modules/worldcup/ui/viewmodels/WorldCupCountriesDiscoveryViewModel$UiState;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+
+    .line 0
+    invoke-static {p0, p1, p2}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->invokeSuspend$renderState(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;Lru/sports/modules/worldcup/ui/viewmodels/WorldCupCountriesDiscoveryViewModel$UiState;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static final synthetic invokeSuspend$renderState(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;Lru/sports/modules/worldcup/ui/viewmodels/WorldCupCountriesDiscoveryViewModel$UiState;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+
+    .line 101
+    invoke-static {p0, p1}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;->access$renderState(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;Lru/sports/modules/worldcup/ui/viewmodels/WorldCupCountriesDiscoveryViewModel$UiState;)V
+
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lkotlin/coroutines/Continuation<",
+            "*>;)",
+            "Lkotlin/coroutines/Continuation<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    new-instance v0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;
+
+    iget-object v1, p0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->this$0:Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;
+
+    invoke-direct {v0, v1, p2}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;-><init>(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;Lkotlin/coroutines/Continuation;)V
+
+    iput-object p1, v0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->L$0:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 0
+    check-cast p1, Lkotlinx/coroutines/CoroutineScope;
+
+    check-cast p2, Lkotlin/coroutines/Continuation;
+
+    invoke-virtual {p0, p1, p2}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 0
+    invoke-virtual {p0, p1, p2}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    move-result-object p1
+
+    check-cast p1, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;
+
+    sget-object p2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    invoke-virtual {p1, p2}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    .line 99
+    iget v0, p0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->label:I
+
+    if-nez v0, :cond_0
+
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->L$0:Ljava/lang/Object;
+
+    check-cast p1, Lkotlinx/coroutines/CoroutineScope;
+
+    .line 100
+    iget-object v0, p0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->this$0:Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;
+
+    invoke-static {v0}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;->access$getViewModel(Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;)Lru/sports/modules/worldcup/ui/viewmodels/WorldCupCountriesDiscoveryViewModel;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lru/sports/modules/worldcup/ui/viewmodels/WorldCupCountriesDiscoveryViewModel;->getStateFlow()Lkotlinx/coroutines/flow/StateFlow;
+
+    move-result-object v0
+
+    .line 101
+    new-instance v1, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1$1;
+
+    iget-object v2, p0, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1;->this$0:Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment;
+
+    invoke-direct {v1, v2}, Lru/sports/modules/worldcup/ui/fragments/WorldCupCountriesDiscoveryFragment$onViewCreated$1$1$1$1;-><init>(Ljava/lang/Object;)V
+
+    invoke-static {v0, v1}, Lkotlinx/coroutines/flow/FlowKt;->onEach(Lkotlinx/coroutines/flow/Flow;Lkotlin/jvm/functions/Function2;)Lkotlinx/coroutines/flow/Flow;
+
+    move-result-object v0
+
+    .line 102
+    invoke-static {v0, p1}, Lkotlinx/coroutines/flow/FlowKt;->launchIn(Lkotlinx/coroutines/flow/Flow;Lkotlinx/coroutines/CoroutineScope;)Lkotlinx/coroutines/Job;
+
+    .line 103
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+
+    .line 99
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

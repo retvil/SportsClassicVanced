@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/primary" android:layout_width="fill_parent" android:layout_height="48.0dip" android:paddingStart="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatSpinner android:theme="@style/HeaderSpinnerTheme" android:layout_gravity="bottom" android:id="@id/spinner0" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_weight="0.4" />
+    <androidx.appcompat.widget.AppCompatSpinner android:theme="@style/HeaderSpinnerTheme" android:layout_gravity="bottom" android:id="@id/spinner1" android:layout_width="0.0dip" android:layout_height="32.0dip" android:layout_weight="0.6" />
+</LinearLayout>

@@ -1,0 +1,60 @@
+.class final Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper;
+.super Ljava/lang/Object;
+.source "AndroidFontResourceLoader.android.kt"
+
+
+# annotations
+.annotation build Landroidx/annotation/RequiresApi;
+    value = 0x1a
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 0
+    new-instance v0, Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper;
+
+    invoke-direct {v0}, Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper;-><init>()V
+
+    sput-object v0, Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper;->INSTANCE:Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 63
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Landroid/content/Context;I)Landroid/graphics/Typeface;
+    .locals 0
+    .annotation build Landroidx/annotation/DoNotInline;
+    .end annotation
+
+    .annotation build Landroidx/annotation/RequiresApi;
+        value = 0x1a
+    .end annotation
+
+    .line 68
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-static {p1, p2}, Landroidx/compose/ui/platform/AndroidFontResourceLoaderHelper$$ExternalSyntheticApiModelOutline0;->m(Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
+
+    move-result-object p1
+
+    return-object p1
+.end method

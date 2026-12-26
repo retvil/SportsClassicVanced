@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/item_list_selector" android:paddingLeft="8.0dip" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/include_item_tournament_stat_player" />
+    <Space android:layout_width="8.0dip" android:layout_height="0.0dip" />
+    <include layout="@layout/hockey_columns_tournament_stat_whitewash_short" />
+</LinearLayout>

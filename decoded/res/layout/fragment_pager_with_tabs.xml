@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ru.sports.modules.core.ui.view.ElevatedAppBar android:theme="@style/ThemeOverlay.Tabs" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.material.tabs.TabLayout android:id="@id/tabs" style="@style/TabsFixed" />
+        </ru.sports.modules.core.ui.view.ElevatedAppBar>
+        <androidx.viewpager.widget.ViewPager android:id="@id/pager" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</FrameLayout>

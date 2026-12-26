@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout style="@style/ToolbarShadowFrame">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefresh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="always" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.facebook.shimmer.ShimmerFrameLayout android:id="@id/progress" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <include layout="@layout/item_comment_placeholder" />
+                <include layout="@layout/item_comment_placeholder" />
+                <include layout="@layout/item_comment_placeholder" />
+                <include layout="@layout/item_comment_placeholder" />
+                <include layout="@layout/item_comment_placeholder" />
+                <include layout="@layout/item_comment_placeholder" />
+            </LinearLayout>
+        </com.facebook.shimmer.ShimmerFrameLayout>
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/default_margin_hor" android:paddingTop="23.0dip" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.text.SizeableTextView android:textStyle="bold" android:textColor="@color/red" android:id="@id/live_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_online_live_label" android:textAllCaps="true" android:fontFamily="sans-serif" android:layout_marginEnd="@dimen/default_margin_hor" app:textSizeFamily="body" style="@style/TextPrimary" />
+    <ru.sports.modules.core.ui.view.text.SizeableTextView android:id="@id/time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:textSizeFamily="body" />
+</LinearLayout>

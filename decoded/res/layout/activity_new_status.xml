@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" style="@style/Toolbar" />
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:id="@id/root" style="@style/ToolbarShadowFrame">
+        <androidx.core.widget.NestedScrollView android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ru.sports.modules.core.ui.view.text.SizeableEditText android:gravity="top" android:id="@id/input" android:padding="@dimen/default_margin_ver" android:layout_height="wrap_content" android:hint="@string/hint_what_you_think" android:inputType="textCapSentences|textMultiLine" app:textSizeFamily="body" style="@style/Input">
+                    <requestFocus />
+                </ru.sports.modules.core.ui.view.text.SizeableEditText>
+                <ru.sports.modules.statuses.ui.views.CreatedStatusAttachmentView android:id="@id/created_attachment" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/new_status_bottom_panel_height" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View style="@style/ListDivider" />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="@dimen/new_status_bottom_panel_height">
+                <include layout="@layout/view_status_attach_img_button" />
+                <View android:layout_gravity="center_vertical" android:layout_height="20.0dip" style="@style/VerticalDivider" />
+                <include layout="@layout/view_status_attach_tag_button" />
+            </LinearLayout>
+        </LinearLayout>
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+</LinearLayout>

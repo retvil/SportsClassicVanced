@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <HorizontalScrollView android:id="@id/ground_reserve_players_home_scroll_view" style="@style/ReservePlayersScrollView">
+        <LinearLayout android:id="@id/ground_reserve_players_home" style="@style/ReservePlayers" />
+    </HorizontalScrollView>
+    <ru.sports.modules.match.legacy.ui.view.match.MatchSetUpLayout android:id="@id/match_set_up_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <HorizontalScrollView android:id="@id/ground_reserve_players_guest_scroll_view" style="@style/ReservePlayersScrollView">
+        <LinearLayout android:id="@id/ground_reserve_players_guest" style="@style/ReservePlayers" />
+    </HorizontalScrollView>
+</merge>

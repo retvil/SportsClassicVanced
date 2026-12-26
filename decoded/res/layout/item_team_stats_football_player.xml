@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/player" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/matches_played" android:layout_alignParentLeft="true" layout="@layout/item_team_stats_player" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/matches_played" android:layout_marginLeft="12.0dip" android:layout_toLeftOf="@id/goals" android:layout_marginStart="@dimen/default_margin_hor" style="@style/TeamStatsFootballPlayerResult" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/goals" android:layout_toLeftOf="@id/passes" style="@style/TeamStatsFootballPlayerResult" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/passes" android:layout_toLeftOf="@id/goals_and_passes" style="@style/TeamStatsFootballPlayerResult" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/goals_and_passes" android:layout_alignParentRight="true" android:layout_marginEnd="12.0dip" style="@style/TeamStatsFootballPlayerResult" />
+    <View android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

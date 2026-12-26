@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/attachment_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/status_created_attachment_margin" android:layout_marginRight="@dimen/status_created_attachment_margin">
+        <FrameLayout android:id="@id/progress" android:background="@color/bg_status_attachment" android:layout_width="fill_parent" android:layout_height="78.0dip">
+            <com.wang.avi.AVLoadingIndicatorView android:layout_gravity="center" android:layout_width="36.0dip" android:layout_height="36.0dip" app:indicatorColor="#ffe0e0e0" app:indicatorName="LineScaleIndicator" />
+        </FrameLayout>
+        <ru.sports.modules.statuses.ui.views.StatusAttachmentView android:id="@id/attachment" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <FrameLayout android:layout_gravity="end|center|top" android:id="@id/cancel_attachment" android:layout_width="40.0dip" android:layout_height="40.0dip">
+            <View android:layout_gravity="end|center|top" android:background="@drawable/ic_status_cancel_attachment" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginEnd="8.0dip" />
+        </FrameLayout>
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/tags_suggestions_divider" style="@style/ListDivider" />
+        <FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/tags_suggestions" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+            <com.wang.avi.AVLoadingIndicatorView android:layout_gravity="center|top" android:id="@id/tags_suggestions_progress" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_margin="16.0dip" app:indicatorColor="#ffe0e0e0" app:indicatorName="LineScaleIndicator" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

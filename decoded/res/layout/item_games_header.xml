@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/match_calendar_area" android:background="@android:color/transparent" android:layout_width="48.0dip" android:layout_height="48.0dip">
+        <ImageView android:layout_gravity="center|top" android:id="@id/match_calendar" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/ic_calendar_small" />
+    </FrameLayout>
+    <TextView android:gravity="center|top" android:id="@id/match_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_weight="1.0" style="@style/SecondaryTextAppearance" />
+    <FrameLayout android:id="@id/match_subscribe_area" android:background="@android:color/transparent" android:layout_width="48.0dip" android:layout_height="48.0dip">
+        <ImageView android:layout_gravity="center|top" android:id="@id/match_subscribe" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/ic_star" />
+    </FrameLayout>
+</LinearLayout>

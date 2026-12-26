@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="71.0dip" android:width="29.0dip" android:viewportWidth="29.0" android:viewportHeight="71.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,70.596l-14.268,-14.921 2.523,-2.638L14.731,65.321 26.478,53.037 29,55.675l-7.134,7.46L14.73,70.596z" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,63.037l-14.268,-14.921 2.523,-2.638 11.745,12.284L26.478,45.478 29,48.116 14.731,63.037z" android:strokeAlpha="0.8" android:fillAlpha="0.8" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,55.478l-14.268,-14.921 2.523,-2.638 11.745,12.284L26.478,37.919 29,40.557l-14.269,14.921z" android:strokeAlpha="0.6" android:fillAlpha="0.6" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,47.92l-14.268,-14.922 2.523,-2.638 11.745,12.284L26.478,30.36 29,32.998l-14.269,14.921z" android:strokeAlpha="0.4" android:fillAlpha="0.4" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,40.36L0.463,25.44 2.986,22.8 14.731,35.085 26.478,22.8 29,25.44 14.731,40.36z" android:strokeAlpha="0.3" android:fillAlpha="0.3" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,32.801L0.463,17.88l2.523,-2.638 11.745,12.284L26.478,15.242 29,17.88 14.731,32.8z" android:strokeAlpha="0.3" android:fillAlpha="0.3" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,25.242l-14.268,-14.921 2.523,-2.638 11.745,12.284L26.478,7.683 29,10.321l-14.269,14.921z" android:strokeAlpha="0.2" android:fillAlpha="0.2" android:fillType="evenOdd" />
+    <path android:fillColor="#ffffffff" android:pathData="M14.731,17.683l-14.268,-14.921 2.523,-2.638 11.745,12.284L26.478,0.124 29,2.762l-14.269,14.921z" android:strokeAlpha="0.1" android:fillAlpha="0.1" android:fillType="evenOdd" />
+</vector>

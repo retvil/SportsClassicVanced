@@ -1,0 +1,61 @@
+.class public interface abstract Lcom/yandex/mobile/ads/impl/kq;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yandex/mobile/ads/impl/hq;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/yandex/mobile/ads/impl/kq$a;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Lcom/yandex/mobile/ads/impl/oq;)J
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+.end method
+
+.method public abstract a(Lcom/yandex/mobile/ads/impl/mj1;)V
+.end method
+
+.method public c()Ljava/util/Map;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;>;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public abstract close()V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+.end method
+
+.method public abstract e()Landroid/net/Uri;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end method

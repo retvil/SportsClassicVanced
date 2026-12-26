@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/chat_input_layout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <EditText android:textSize="@dimen/text_primary" android:textColor="@color/black" android:textColorHint="@color/text_gray" android:gravity="start|center" android:id="@id/chat_message_input" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip" android:hint="@string/hint_chat_message" android:maxLines="6" android:inputType="textLongMessage|textCapSentences" android:textAlignment="viewStart" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="52.0dip" />
+        <ImageView android:layout_gravity="end|bottom|center" android:id="@id/chat_message_send" android:background="?android:selectableItemBackground" android:padding="9.0dip" android:layout_width="wrap_content" android:layout_height="48.0dip" android:src="@drawable/ic_action_send" android:scaleType="center" android:layout_marginEnd="8.0dip" />
+    </FrameLayout>
+    <TextView android:gravity="center" android:id="@id/auth_label" android:background="@drawable/bg_chat_field" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="48.0dip" android:text="@string/chat_no_authorization" style="@style/PrimaryTextAppearance" />
+</merge>

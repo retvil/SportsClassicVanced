@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:id="@id/shadowFrame" android:visibility="visible" android:layout_alignParentTop="true" style="@style/ToolbarShadowFrame">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/fragmentContainer" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <androidx.viewpager.widget.ViewPager android:id="@id/pager" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.google.android.material.tabs.TabLayout android:id="@id/tabs" android:layout_width="fill_parent" android:layout_height="48.0dip" app:tabBackground="@color/white" app:tabGravity="fill" app:tabIndicatorHeight="0.0dip" app:tabMaxWidth="0.0dip" app:tabMode="fixed" app:tabSelectedTextColor="@color/black" app:tabTextColor="#ffaaa9aa" />
+            </androidx.viewpager.widget.ViewPager>
+        </FrameLayout>
+        <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:layout_centerInParent="true" style="@style/Progress" />
+        <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+</RelativeLayout>

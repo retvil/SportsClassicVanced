@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/add_to_blacklist" android:title="@string/comment_add_to_blacklist" />
+    <item android:id="@id/remove_from_blacklist" android:title="@string/comment_remove_from_blacklist" />
+    <item android:id="@id/abuse_spam" android:title="@string/abuse_spam" />
+    <item android:id="@id/abuse_insult" android:title="@string/abuse_insult" />
+    <item android:id="@id/abuse_racism" android:title="@string/abuse_racism" />
+    <item android:id="@id/abuse_bad_words" android:title="@string/abuse_bad_words" />
+    <item android:id="@id/abuse_threat" android:title="@string/abuse_threat" />
+</menu>

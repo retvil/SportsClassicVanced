@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.match.ui.views.HeaderSpinnersView android:id="@id/header_spinners" android:background="@color/primary" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_alignParentTop="true" android:elevation="4.0dip" />
+    <TextView android:textColor="@color/white" android:id="@id/custom_season_tournament_title" android:background="@color/primary" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:visibility="gone" android:layout_height="48.0dip" android:layout_below="@id/header_spinners" android:elevation="4.0dip" style="@style/HeaderSpinnersText" />
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:id="@id/shadow_frame" android:layout_below="@id/custom_season_tournament_title" style="@style/ToolbarShadowFrame">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefresh" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/header_spinners">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="always" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+    <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" android:layout_centerInParent="true" style="@style/Progress" />
+</RelativeLayout>

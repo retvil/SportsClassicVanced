@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/error_load_more" style="@style/TextPrimaryGray" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center" android:id="@id/action" android:padding="16.0dip" android:layout_width="fill_parent" android:text="@string/action_retry" style="@style/ActionButton" />
+</LinearLayout>

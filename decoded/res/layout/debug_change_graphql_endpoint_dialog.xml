@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dialog_root" android:padding="@dimen/default_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Server:" style="@style/TextPrimary" />
+    <RadioGroup android:orientation="vertical" android:id="@id/radio_buttons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_half" android:showDividers="middle">
+        <RadioButton android:id="@id/debug_button_main" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Prod" android:onClick="onButtonClick" />
+        <RadioButton android:id="@id/debug_button_staging" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Stage" android:onClick="onButtonClick" />
+    </RadioGroup>
+    <EditText android:textColor="@color/txt_selector_item" android:id="@id/username" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_half" android:hint="Username" />
+    <EditText android:textColor="@color/txt_selector_item" android:id="@id/password" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_half" android:hint="Password" />
+</LinearLayout>

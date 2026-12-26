@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="al_exo_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>@string/al_exo_controls_playback_speed_normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <integer-array name="al_exo_speed_multiplied_by_100">
+        <item>25</item>
+        <item>50</item>
+        <item>75</item>
+        <item>100</item>
+        <item>125</item>
+        <item>150</item>
+        <item>200</item>
+    </integer-array>
+    <string-array name="basketball_columns_match_lineup_player">
+        <item>@string/column_minutes</item>
+        <item>@string/column_team_points</item>
+        <item>@string/column_rebounds_avg</item>
+        <item>@string/column_passes_avg</item>
+    </string-array>
+    <string-array name="columns_team_stat_players_short">
+        <item>@string/column_games</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_assists</item>
+    </string-array>
+    <string-array name="date_picker_days_of_week">
+        <item>вс</item>
+        <item>пн</item>
+        <item>вт</item>
+        <item>ср</item>
+        <item>чт</item>
+        <item>пт</item>
+        <item>сб</item>
+    </string-array>
+    <string-array name="football_columns_match_lineup">
+        <item>@string/column_yellow_cards</item>
+        <item>@string/column_red_cards</item>
+        <item>@string/column_minutes</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_assists</item>
+    </string-array>
+    <string-array name="football_columns_team_stat_goalkeepers_full">
+        <item>@string/column_games</item>
+        <item>@string/column_minutes</item>
+        <item>@string/column_substitute_out</item>
+        <item>@string/column_substitute_in</item>
+        <item>@string/column_goals_conceded</item>
+        <item>@string/column_goals_conceded_penalty</item>
+        <item>@string/column_assists</item>
+        <item>@string/column_yellow_cards</item>
+        <item>@string/column_red_cards</item>
+    </string-array>
+    <string-array name="football_columns_team_stat_goalkeepers_short">
+        <item>@string/column_games</item>
+        <item>@string/column_goals_conceded</item>
+        <item>@string/column_goals_conceded_penalty</item>
+    </string-array>
+    <string-array name="football_columns_team_stat_players_full">
+        <item>@string/column_games</item>
+        <item>@string/column_minutes</item>
+        <item>@string/column_substitute_out</item>
+        <item>@string/column_substitute_in</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_goals_penalty</item>
+        <item>@string/column_assists</item>
+        <item>@string/column_goals_assist</item>
+        <item>@string/column_yellow_cards</item>
+        <item>@string/column_red_cards</item>
+    </string-array>
+    <string-array name="football_legend_match_lineup">
+        <item>@string/legend_minutes</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+        <item>@string/legend_yellow_cards</item>
+        <item>@string/legend_red_cards</item>
+    </string-array>
+    <string-array name="football_legend_team_stat_part1_full">
+        <item>@string/legend_games</item>
+        <item>@string/legend_minutes</item>
+        <item>@string/legend_subsitute_out</item>
+        <item>@string/legend_substitute_in</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_goals_by_penalty</item>
+    </string-array>
+    <string-array name="football_legend_team_stat_part2_full">
+        <item>@string/legend_assists</item>
+        <item>@string/legend_goals_assists</item>
+        <item>@string/legend_goals_conceded</item>
+        <item>@string/legend_goals_conceded_penalty</item>
+        <item>@string/legend_yellow_cards</item>
+        <item>@string/legend_red_cards</item>
+    </string-array>
+    <string-array name="football_legend_team_stat_part2_short">
+        <item>@string/legend_goals_conceded</item>
+        <item>@string/legend_goals_conceded_penalty</item>
+    </string-array>
+    <string-array name="football_legend_tournament_stats_assistants">
+        <item>@string/legend_games</item>
+        <item>@string/legend_assists</item>
+    </string-array>
+    <string-array name="football_table_tournament_stats_assistants">
+        <item>@string/column_games</item>
+        <item>@string/column_assists</item>
+    </string-array>
+    <string-array name="football_table_tournament_stats_scorers">
+        <item>@string/column_games</item>
+        <item>@string/column_goals_scored</item>
+    </string-array>
+    <string-array name="hockey_columns_match_lineup_goalkeeper">
+        <item>@string/column_minutes</item>
+        <item>@string/column_strikes</item>
+        <item>@string/column_saves</item>
+        <item>@string/column_strikes_percent</item>
+    </string-array>
+    <string-array name="hockey_columns_match_lineup_player">
+        <item>@string/column_minutes</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_assists</item>
+        <item>@string/column_score_old</item>
+        <item>@string/column_plus_minus</item>
+        <item>@string/column_shtraf_time</item>
+        <item>@string/column_strikes</item>
+    </string-array>
+    <string-array name="hockey_columns_team_stat_goalkeepers_full">
+        <item>@string/column_games</item>
+        <item>@string/column_strikes</item>
+        <item>@string/column_saves</item>
+        <item>@string/column_strikes_percent</item>
+        <item>@string/column_conceded_goals_avg</item>
+        <item>@string/column_whitewash_match</item>
+        <item>@string/column_minutes</item>
+    </string-array>
+    <string-array name="hockey_columns_team_stat_goalkeepers_short">
+        <item>@string/column_games</item>
+        <item>@string/column_conceded_goals_avg</item>
+        <item>@string/column_whitewash_match</item>
+    </string-array>
+    <string-array name="hockey_columns_team_stat_players_full">
+        <item>@string/column_games</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_assists</item>
+        <item>@string/column_score_old</item>
+        <item>@string/column_plus_minus</item>
+        <item>@string/column_shtraf_time</item>
+        <item>@string/column_minutes</item>
+    </string-array>
+    <string-array name="hockey_legend_match_lineup">
+        <item>@string/legend_minutes</item>
+        <item>@string/legend_strikes</item>
+        <item>@string/legend_saves</item>
+        <item>@string/legend_strikes_percent</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+        <item>@string/legend_score_old</item>
+        <item>@string/legend_plus_minus</item>
+        <item>@string/legend_shtraf_time</item>
+    </string-array>
+    <string-array name="hockey_legend_team_stat_part1_full">
+        <item>@string/legend_games</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+        <item>@string/legend_score_old</item>
+        <item>@string/legend_plus_minus</item>
+        <item>@string/legend_shtraf_time</item>
+    </string-array>
+    <string-array name="hockey_legend_team_stat_part2_full">
+        <item>@string/legend_minutes</item>
+        <item>@string/legend_strikes</item>
+        <item>@string/legend_saves</item>
+        <item>@string/legend_strikes_percent</item>
+        <item>@string/legend_conceded_goals_avg</item>
+        <item>@string/legend_whitewash_match</item>
+    </string-array>
+    <string-array name="hockey_legend_team_stat_part2_short">
+        <item>@string/legend_conceded_goals_avg</item>
+        <item>@string/legend_whitewash_match</item>
+    </string-array>
+    <string-array name="hockey_legend_tournament_stats_save">
+        <item>@string/legend_games</item>
+        <item>@string/legend_strikes_percent</item>
+    </string-array>
+    <string-array name="hockey_legend_tournament_stats_scorer">
+        <item>@string/legend_games</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+    </string-array>
+    <string-array name="hockey_legend_tournament_stats_time">
+        <item>@string/legend_games</item>
+        <item>@string/legend_avg_minutes_played</item>
+    </string-array>
+    <string-array name="hockey_legend_tournament_stats_utility">
+        <item>@string/legend_plus_minus</item>
+    </string-array>
+    <string-array name="hockey_legend_tournament_stats_violation">
+        <item>@string/legend_games</item>
+        <item>@string/legend_avg_shtraf_time</item>
+    </string-array>
+    <string-array name="hockey_legend_tournament_stats_whitewash">
+        <item>@string/legend_games</item>
+        <item>@string/legend_whitewash_match</item>
+    </string-array>
+    <string-array name="hockey_table_tournament_stats_save">
+        <item>@string/column_games</item>
+        <item>@string/column_strikes_percent</item>
+    </string-array>
+    <string-array name="hockey_table_tournament_stats_scorers">
+        <item>@string/column_games</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_assists</item>
+    </string-array>
+    <string-array name="hockey_table_tournament_stats_time">
+        <item>@string/column_games</item>
+        <item>@string/column_avg_minutes_played</item>
+    </string-array>
+    <string-array name="hockey_table_tournament_stats_utility">
+        <item>@string/column_plus_minus</item>
+    </string-array>
+    <string-array name="hockey_table_tournament_stats_violation">
+        <item>@string/column_games</item>
+        <item>@string/column_avg_shtraf_time</item>
+    </string-array>
+    <string-array name="hockey_table_tournament_stats_whitewash">
+        <item>@string/column_games</item>
+        <item>@string/column_whitewash_match</item>
+    </string-array>
+    <string-array name="legend_football_player_stats_land">
+        <item>@string/legend_time_on</item>
+        <item>@string/legend_time_off</item>
+        <item>@string/legend_minutes</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_goals_by_penalty</item>
+        <item>@string/legend_assists</item>
+        <item>@string/legend_goals_assists</item>
+        <item>@string/legend_yellow_cards</item>
+        <item>@string/legend_red_cards</item>
+    </string-array>
+    <string-array name="legend_football_player_stats_port">
+        <item>@string/legend_cards</item>
+        <item>@string/legend_minutes</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+    </string-array>
+    <string-array name="legend_football_tournament_stats">
+        <item>@string/legend_games</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+        <item>@string/legend_yellow_cards</item>
+        <item>@string/legend_red_cards</item>
+    </string-array>
+    <string-array name="legend_match_stats_basketball">
+        <item>@string/legend_team_wins</item>
+        <item>@string/legend_team_losses</item>
+        <item>@string/legend_win_percentage</item>
+    </string-array>
+    <string-array name="legend_match_stats_land">
+        <item>@string/legend_games</item>
+        <item>@string/legend_team_wins</item>
+        <item>@string/legend_team_draws</item>
+        <item>@string/legend_team_losses</item>
+        <item>@string/legend_team_goals_scored</item>
+        <item>@string/legend_goals_conceded</item>
+        <item>@string/legend_team_points</item>
+    </string-array>
+    <string-array name="legend_match_stats_port">
+        <item>@string/legend_games</item>
+        <item>@string/legend_team_wins</item>
+        <item>@string/legend_team_draws</item>
+        <item>@string/legend_team_losses</item>
+        <item>@string/legend_team_points</item>
+    </string-array>
+    <string-array name="legend_team_stat_part1_short">
+        <item>@string/legend_games</item>
+        <item>@string/legend_goals_scored</item>
+        <item>@string/legend_assists</item>
+    </string-array>
+    <array name="match_vote_button_text_sizes">
+        <item>14.0dip</item>
+        <item>12.0dip</item>
+    </array>
+    <string-array name="months">
+        <item>Весь сезон</item>
+        <item>Январь</item>
+        <item>Февраль</item>
+        <item>Март</item>
+        <item>Апрель</item>
+        <item>Май</item>
+        <item>Июнь</item>
+        <item>Июль</item>
+        <item>Август</item>
+        <item>Сентябрь</item>
+        <item>Октябрь</item>
+        <item>Ноябрь</item>
+        <item>Декабрь</item>
+    </string-array>
+    <array name="player_stat_team_text_sizes">
+        <item>14.0dip</item>
+        <item>12.0dip</item>
+    </array>
+    <array name="score_big_text_sizes">
+        <item>27.0dip</item>
+        <item>25.0dip</item>
+        <item>21.0dip</item>
+    </array>
+    <array name="score_medium_text_sizes">
+        <item>25.0dip</item>
+        <item>23.0dip</item>
+        <item>20.0dip</item>
+    </array>
+    <array name="score_penalty_text_sizes">
+        <item>12.0dip</item>
+        <item>11.0dip</item>
+        <item>10.0dip</item>
+    </array>
+    <array name="score_small_text_sizes">
+        <item>20.0dip</item>
+        <item>18.0dip</item>
+        <item>12.0dip</item>
+    </array>
+    <array name="social_button_text_sizes">
+        <item>14.0dip</item>
+        <item>12.0dip</item>
+        <item>11.0dip</item>
+        <item>10.0dip</item>
+    </array>
+    <string-array name="table_match_stats_basketball">
+        <item>@string/column_team</item>
+        <item></item>
+        <item>@string/column_matches_basketball</item>
+        <item>@string/column_team_wins</item>
+        <item>@string/column_team_losses</item>
+        <item>@string/column_win_percentage</item>
+    </string-array>
+    <string-array name="table_match_stats_land">
+        <item>@string/column_team</item>
+        <item>@string/column_games</item>
+        <item>@string/column_team_wins</item>
+        <item>@string/column_team_draws</item>
+        <item>@string/column_team_losses</item>
+        <item>@string/column_goals_scored</item>
+        <item>@string/column_goals_conceded</item>
+        <item>@string/column_team_points</item>
+    </string-array>
+    <string-array name="table_match_stats_port">
+        <item>@string/column_team</item>
+        <item>@string/column_games</item>
+        <item>@string/column_team_wins</item>
+        <item>@string/column_team_draws</item>
+        <item>@string/column_team_losses</item>
+        <item>@string/column_team_points</item>
+    </string-array>
+    <string-array name="table_summary">
+        <item>@string/column_total</item>
+    </string-array>
+    <array name="tags">
+        <item>@drawable/tag_feed_item_0</item>
+        <item>@drawable/tag_feed_item_1</item>
+        <item>@drawable/tag_feed_item_2</item>
+        <item>@drawable/tag_feed_item_3</item>
+        <item>@drawable/tag_feed_item_4</item>
+        <item>@drawable/tag_feed_item_5</item>
+        <item>@drawable/tag_feed_item_6</item>
+        <item>@drawable/tag_feed_item_7</item>
+        <item>@drawable/tag_feed_item_8</item>
+        <item>@drawable/tag_feed_item_9</item>
+        <item>@drawable/tag_feed_item_10</item>
+        <item>@drawable/tag_feed_item_11</item>
+        <item>@drawable/tag_feed_item_12</item>
+        <item>@drawable/tag_feed_item_13</item>
+        <item>@drawable/tag_feed_item_14</item>
+        <item>@drawable/tag_feed_item_15</item>
+        <item>@drawable/tag_feed_item_16</item>
+        <item>@drawable/tag_feed_item_17</item>
+        <item>@drawable/tag_feed_item_18</item>
+        <item>@drawable/tag_feed_item_19</item>
+        <item>@drawable/tag_feed_item_20</item>
+        <item>@drawable/tag_feed_item_21</item>
+        <item>@drawable/tag_feed_item_22</item>
+    </array>
+    <array name="team_big_text_sizes">
+        <item>20.0dip</item>
+        <item>16.0dip</item>
+        <item>14.0dip</item>
+    </array>
+    <array name="team_header_subtitle_text_sizes">
+        <item>12.0dip</item>
+        <item>11.0dip</item>
+    </array>
+    <array name="team_text_sizes">
+        <item>14.0dip</item>
+        <item>12.0dip</item>
+        <item>11.0dip</item>
+    </array>
+    <integer-array name="user_preferred_content_text_size">
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+    </integer-array>
+</resources>

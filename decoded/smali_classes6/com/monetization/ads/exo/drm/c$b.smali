@@ -1,0 +1,43 @@
+.class final Lcom/monetization/ads/exo/drm/c$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/monetization/ads/exo/drm/m$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/monetization/ads/exo/drm/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x2
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/monetization/ads/exo/drm/c;
+
+
+# direct methods
+.method private constructor <init>(Lcom/monetization/ads/exo/drm/c;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/monetization/ads/exo/drm/c$b;->a:Lcom/monetization/ads/exo/drm/c;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/monetization/ads/exo/drm/c;I)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1}, Lcom/monetization/ads/exo/drm/c$b;-><init>(Lcom/monetization/ads/exo/drm/c;)V
+
+    return-void
+.end method

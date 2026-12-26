@@ -1,0 +1,120 @@
+.class public final Lcom/yandex/mobile/ads/impl/pw;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yandex/mobile/ads/impl/g61;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/yandex/mobile/ads/impl/pw$b;
+    }
+.end annotation
+
+
+# instance fields
+.field private final a:Ljava/util/concurrent/Executor;
+
+
+# direct methods
+.method public constructor <init>(Landroid/os/Handler;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    new-instance v0, Lcom/yandex/mobile/ads/impl/pw$a;
+
+    invoke-direct {v0, p1}, Lcom/yandex/mobile/ads/impl/pw$a;-><init>(Landroid/os/Handler;)V
+
+    iput-object v0, p0, Lcom/yandex/mobile/ads/impl/pw;->a:Ljava/util/concurrent/Executor;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/yandex/mobile/ads/impl/a51;Lcom/yandex/mobile/ads/impl/dt1;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yandex/mobile/ads/impl/a51<",
+            "*>;",
+            "Lcom/yandex/mobile/ads/impl/dt1;",
+            ")V"
+        }
+    .end annotation
+
+    const-string v0, "post-error"
+
+    .line 6
+    invoke-virtual {p1, v0}, Lcom/yandex/mobile/ads/impl/a51;->a(Ljava/lang/String;)V
+
+    .line 7
+    invoke-static {p2}, Lcom/yandex/mobile/ads/impl/y51;->a(Lcom/yandex/mobile/ads/impl/dt1;)Lcom/yandex/mobile/ads/impl/y51;
+
+    move-result-object p2
+
+    .line 8
+    iget-object v0, p0, Lcom/yandex/mobile/ads/impl/pw;->a:Ljava/util/concurrent/Executor;
+
+    new-instance v1, Lcom/yandex/mobile/ads/impl/pw$b;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p1, p2, v2}, Lcom/yandex/mobile/ads/impl/pw$b;-><init>(Lcom/yandex/mobile/ads/impl/a51;Lcom/yandex/mobile/ads/impl/y51;Ljava/lang/Runnable;)V
+
+    check-cast v0, Lcom/yandex/mobile/ads/impl/pw$a;
+
+    .line 9
+    iget-object p1, v0, Lcom/yandex/mobile/ads/impl/pw$a;->a:Landroid/os/Handler;
+
+    .line 10
+    invoke-virtual {p1, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method public final a(Lcom/yandex/mobile/ads/impl/a51;Lcom/yandex/mobile/ads/impl/y51;Ljava/lang/Runnable;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yandex/mobile/ads/impl/a51<",
+            "*>;",
+            "Lcom/yandex/mobile/ads/impl/y51<",
+            "*>;",
+            "Ljava/lang/Runnable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Lcom/yandex/mobile/ads/impl/a51;->p()V
+
+    const-string v0, "post-response"
+
+    .line 2
+    invoke-virtual {p1, v0}, Lcom/yandex/mobile/ads/impl/a51;->a(Ljava/lang/String;)V
+
+    .line 3
+    iget-object v0, p0, Lcom/yandex/mobile/ads/impl/pw;->a:Ljava/util/concurrent/Executor;
+
+    new-instance v1, Lcom/yandex/mobile/ads/impl/pw$b;
+
+    invoke-direct {v1, p1, p2, p3}, Lcom/yandex/mobile/ads/impl/pw$b;-><init>(Lcom/yandex/mobile/ads/impl/a51;Lcom/yandex/mobile/ads/impl/y51;Ljava/lang/Runnable;)V
+
+    check-cast v0, Lcom/yandex/mobile/ads/impl/pw$a;
+
+    .line 4
+    iget-object p1, v0, Lcom/yandex/mobile/ads/impl/pw$a;->a:Landroid/os/Handler;
+
+    .line 5
+    invoke-virtual {p1, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method

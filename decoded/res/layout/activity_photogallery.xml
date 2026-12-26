@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:id="@id/web_view_container" android:layout_width="fill_parent" android:layout_height="fill_parent" app:shadowHeight="@dimen/appbar_compat_shadow_height" app:shadowVisible="@bool/compat_shadow">
+        <ru.sports.modules.core.ui.view.ElevatedToolBar android:id="@id/toolbar" android:background="@android:color/transparent" style="@style/Toolbar" />
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+</FrameLayout>

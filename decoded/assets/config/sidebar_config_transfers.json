@@ -1,0 +1,89 @@
+{
+  "config_version": "0.0.1",
+  "config_name": "first_try",
+  "header": {
+    "show_search": true,
+    "background": "drawable/bg_sidebar_header_gradient",
+    "logo": "drawable/ic_sports_logo"
+  },
+  "items": [
+    {
+      "id": "10",
+      "type": "dynamic",
+      "adapter": "profile",
+      "selectable": true
+    },
+    {
+      "id": "100",
+      "type": "static",
+      "runner": "transfers_tag",
+      "default": true,
+      "info": {
+        "icon": "drawable/ic_sidebar_main",
+        "text": "string/sidebar_transfers"
+      }
+    },
+    {
+      "id": "200",
+      "type": "static",
+      "runner": "rumors",
+      "info": {
+        "icon": "drawable/ic_sidebar_news",
+        "text": "string/sidebar_rumors"
+      }
+    },
+    {
+      "id": "250",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "295",
+      "type": "dynamic",
+      "adapter": "promobet"
+    },
+    {
+      "id": "300",
+      "type": "dynamic",
+      "adapter": "bookmaker_bonuses"
+    },
+    {
+      "id": "400",
+      "type": "dynamic",
+      "adapter": "bookmarks"
+    },
+    {
+      "id": "500",
+      "type": "dynamic",
+      "adapter": "in_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_no_ads",
+        "text": "string/sidebar_in_app"
+      },
+      "selectable": "false"
+    },
+    {
+      "id": "601",
+      "type": "dynamic",
+      "adapter": "settings",
+      "selectable": "false"
+    },
+    {
+      "id": "700",
+      "type": "static",
+      "runner": "feedback",
+      "info": {
+        "icon": "drawable/ic_sidebar_feedback",
+        "text": "string/sidebar_support"
+      }
+    },
+    {
+      "id": "800",
+      "type": "static",
+      "runner": "about_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_about",
+        "text": "string/sidebar_about_app"
+      }
+    }
+  ]
+}

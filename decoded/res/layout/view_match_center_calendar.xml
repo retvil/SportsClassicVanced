@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/calendar" android:background="@drawable/item_list_selector" android:layout_width="56.0dip" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_calendar_2" app:tint="@color/black" />
+    </FrameLayout>
+    <View android:background="@color/match_center_calendar_divider" android:layout_width="1.0px" android:layout_height="fill_parent" android:forceDarkAllowed="false" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/recycler_view" android:paddingTop="@dimen/default_margin_ver_half" android:paddingBottom="@dimen/default_margin_ver_half" android:clipToPadding="false" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</merge>

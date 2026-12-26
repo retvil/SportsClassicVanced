@@ -1,0 +1,50 @@
+.class public interface abstract Landroidx/compose/ui/draganddrop/DragAndDropTarget;
+.super Ljava/lang/Object;
+.source "DragAndDrop.kt"
+
+
+# virtual methods
+.method public onChanged(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public abstract onDrop(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)Z
+.end method
+
+.method public onEnded(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public onEntered(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public onExited(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public onMoved(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method public onStarted(Landroidx/compose/ui/draganddrop/DragAndDropEvent;)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method

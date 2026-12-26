@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ff0f754e" android:pathData="M2.219,9.001C2.434,9 3.071,8.942 3.341,9.853C3.523,10.467 3.812,11.472 4.21,12.869H4.372C4.798,11.396 5.091,10.391 5.25,9.853C5.523,8.933 6.205,9.001 6.477,9.001L8.581,9.001V15.547H6.437V11.689H6.293L5.097,15.547H3.484L2.288,11.686H2.145V15.547H0V9.001L2.219,9.001ZM11.661,9.001V12.861H11.832L13.286,9.687C13.569,9.055 14.17,9.001 14.17,9.001H16.246V15.547H14.056V11.686H13.885L12.46,14.861C12.177,15.489 11.547,15.547 11.547,15.547H9.472V9.001H11.661ZM23.813,12.112C23.508,12.977 22.549,13.597 21.487,13.597H19.191V15.547H17.109V12.112H23.813Z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$ic_mir__0" android:pathData="M21.587,9.001H17C17.109,10.458 18.364,11.706 19.663,11.706H23.958C24.206,10.495 23.353,9.001 21.587,9.001Z" android:fillType="evenOdd" />
+</vector>

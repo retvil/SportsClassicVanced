@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.NewToolbarSwitcher android:id="@id/switcher" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/default_margin_hor_half" />
+    <TextView android:textColor="@color/white" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/sidebar_match_center" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginEnd="@dimen/default_margin_hor_half" style="@style/ToolbarTitle" />
+    <ImageView android:id="@id/live" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ic_live_filled" app:tint="@color/white" />
+    <ImageView android:id="@id/more" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ic_baseline_more_vert_24" app:tint="@color/white" />
+</merge>

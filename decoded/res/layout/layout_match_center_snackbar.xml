@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/card" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/default_margin_half" android:forceDarkAllowed="false" app:cardCornerRadius="8.0dip" app:cardElevation="@dimen/cardview_default_elevation" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/default_margin_half" android:paddingStart="@dimen/default_margin_hor" android:paddingEnd="@dimen/default_margin_hor" android:elevation="3.0dip">
+        <ImageView android:id="@id/icon" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+        <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="24.0dip" style="@style/TextPrimaryMedium" />
+    </LinearLayout>
+</FrameLayout>

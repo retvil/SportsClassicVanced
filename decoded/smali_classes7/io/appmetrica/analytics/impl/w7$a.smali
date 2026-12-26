@@ -1,0 +1,27 @@
+.class public final Lio/appmetrica/analytics/impl/w7$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/appmetrica/analytics/impl/w7;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public static synthetic a(Lio/appmetrica/analytics/impl/w7;Lio/appmetrica/analytics/locationapi/internal/LocationControllerObserver;ZILjava/lang/Object;)V
+    .locals 0
+
+    const/4 p2, 0x1
+
+    .line 1
+    invoke-interface {p0, p1, p2}, Lio/appmetrica/analytics/impl/w7;->a(Lio/appmetrica/analytics/locationapi/internal/LocationControllerObserver;Z)V
+
+    return-void
+.end method

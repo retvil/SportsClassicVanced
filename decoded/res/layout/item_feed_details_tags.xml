@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.nex3z.flowlayout.FlowLayout android:paddingLeft="@dimen/default_margin_hor" android:paddingTop="@dimen/tags_container_top_padding" android:paddingRight="@dimen/default_margin_hor" android:paddingBottom="@dimen/tags_container_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:flChildSpacing="8.0dip" app:flChildSpacingForLastRow="8.0dip" app:flRowSpacing="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:motion="http://schemas.android.com/apk/res-auto">
+    <Transition android:id="@id/tag_activity_transition" motion:constraintSetEnd="@id/end" motion:constraintSetStart="@id/start" motion:duration="2500" motion:motionInterpolator="easeInOut">
+        <OnSwipe motion:dragDirection="dragUp" motion:moveWhenScrollAtTop="true" motion:touchAnchorId="@id/content" motion:touchAnchorSide="top" />
+        <KeyFrameSet>
+            <KeyAttribute android:scaleX="0.0" android:scaleY="0.0" motion:framePosition="10" motion:motionTarget="@id/fab" />
+        </KeyFrameSet>
+        <ConstraintSet android:id="@id/start">
+            <Constraint android:id="@id/header" android:layout_width="fill_parent" android:layout_height="288.0dip" />
+            <Constraint android:id="@id/content" android:layout_width="fill_parent" android:layout_height="0.0dip" motion:layout_constraintBottom_toBottomOf="parent" motion:layout_constraintEnd_toEndOf="parent" motion:layout_constraintStart_toStartOf="parent" motion:layout_constraintTop_toBottomOf="@id/header" />
+            <Constraint android:id="@id/progress" android:layout_width="0.0dip" android:layout_height="0.0dip" motion:layout_constraintBottom_toBottomOf="parent" motion:layout_constraintEnd_toEndOf="parent" motion:layout_constraintStart_toStartOf="parent" motion:layout_constraintTop_toBottomOf="@id/header" motion:visibilityMode="ignore" />
+            <Constraint android:id="@id/zeroData" android:layout_width="0.0dip" android:layout_height="0.0dip" motion:layout_constraintBottom_toBottomOf="parent" motion:layout_constraintEnd_toEndOf="parent" motion:layout_constraintStart_toStartOf="parent" motion:layout_constraintTop_toBottomOf="@id/header" motion:visibilityMode="ignore" />
+            <Constraint android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="48.0dip" android:scaleX="1.0" android:scaleY="1.0" android:layout_marginEnd="16.0dip" motion:layout_constraintBottom_toBottomOf="@id/header" motion:layout_constraintEnd_toEndOf="parent" motion:visibilityMode="ignore">
+                <CustomAttribute motion:attributeName="clickable" motion:customBoolean="true" />
+            </Constraint>
+        </ConstraintSet>
+        <ConstraintSet android:id="@id/end">
+            <Constraint android:id="@id/header" android:layout_width="fill_parent" android:layout_height="@dimen/tag_activity_header_collapsed_height" motion:motionProgress="1.0" />
+            <Constraint android:id="@id/content" android:layout_width="fill_parent" android:layout_height="0.0dip" motion:layout_constraintBottom_toBottomOf="parent" motion:layout_constraintEnd_toEndOf="parent" motion:layout_constraintStart_toStartOf="parent" motion:layout_constraintTop_toBottomOf="@id/header" />
+            <Constraint android:id="@id/progress" android:layout_width="0.0dip" android:layout_height="0.0dip" motion:layout_constraintBottom_toBottomOf="parent" motion:layout_constraintEnd_toEndOf="parent" motion:layout_constraintStart_toStartOf="parent" motion:layout_constraintTop_toBottomOf="@id/header" motion:visibilityMode="ignore" />
+            <Constraint android:id="@id/zeroData" android:layout_width="0.0dip" android:layout_height="0.0dip" motion:layout_constraintBottom_toBottomOf="parent" motion:layout_constraintEnd_toEndOf="parent" motion:layout_constraintStart_toStartOf="parent" motion:layout_constraintTop_toBottomOf="@id/header" motion:visibilityMode="ignore" />
+            <Constraint android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="48.0dip" android:scaleX="0.0" android:scaleY="0.0" android:layout_marginEnd="16.0dip" motion:layout_constraintBottom_toBottomOf="@id/header" motion:layout_constraintEnd_toEndOf="parent" motion:visibilityMode="ignore">
+                <CustomAttribute motion:attributeName="clickable" motion:customBoolean="false" />
+            </Constraint>
+        </ConstraintSet>
+    </Transition>
+</MotionScene>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ArticleImage">
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:src">@drawable/img_placeholder</item>
+        <item name="android:scaleType">centerCrop</item>
+        <item name="android:adjustViewBounds">true</item>
+        <item name="android:maxHeight">200.0dip</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="CommentUserAvatar">
+        <item name="android:layout_width">@dimen/comment_avatar_size_first_tier</item>
+        <item name="android:layout_height">@dimen/comment_avatar_size_first_tier</item>
+        <item name="android:layout_marginTop">@dimen/comment_top_margin</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.App.CornerSize50Percent</item>
+    </style>
+    <style name="FonbetCoefText.Value" parent="@style/FonbetCoefText">
+        <item name="android:textColor">@color/fonbet_color</item>
+        <item name="android:layout_marginEnd">@dimen/default_margin_hor_half</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="MainApplicationTheme" parent="@style/BaseAppTheme">
+        <item name="android:forceDarkAllowed">true</item>
+    </style>
+    <style name="MatchCenterMatchRedCard">
+        <item name="android:src">@drawable/match_center_red_card</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="layout_constraintDimensionRatio">16:24</item>
+    </style>
+    <style name="MonetizationAdsInternal.AdActivity" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

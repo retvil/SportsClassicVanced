@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/bg_feed_details_tag" android:layout_width="wrap_content" android:layout_height="32.0dip" android:paddingStart="4.0dip" android:paddingEnd="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tagImage" android:padding="4.0dip" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ru.sports.modules.core.ui.view.text.SizeableTextView android:layout_gravity="center" android:id="@id/tagName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Реал Мадрид" android:maxLines="1" android:layout_marginStart="4.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/tagImage" app:layout_constraintTop_toTopOf="parent" style="@style/TextPrimaryGray" />
+</androidx.constraintlayout.widget.ConstraintLayout>

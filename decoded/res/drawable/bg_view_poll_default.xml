@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/poll_coefficient_stroke_width" android:color="@color/poll_stroke_default" />
+    <corners android:radius="@dimen/poll_variant_corner_radius" />
+</shape>

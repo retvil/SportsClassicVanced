@@ -1,0 +1,264 @@
+.class public final Lio/appmetrica/analytics/impl/m9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final b:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final c:Ljava/util/List;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lio/appmetrica/analytics/impl/w1;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final d:Ljava/util/Map;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lio/appmetrica/analytics/ecommerce/ECommerceOrder;)V
+    .locals 3
+    .param p1    # Lio/appmetrica/analytics/ecommerce/ECommerceOrder;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2
+    invoke-virtual {p1}, Lio/appmetrica/analytics/ecommerce/ECommerceOrder;->getIdentifier()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 3
+    invoke-virtual {p1}, Lio/appmetrica/analytics/ecommerce/ECommerceOrder;->getCartItems()Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lio/appmetrica/analytics/impl/m9;->a(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object v2
+
+    .line 4
+    invoke-virtual {p1}, Lio/appmetrica/analytics/ecommerce/ECommerceOrder;->getPayload()Ljava/util/Map;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lio/appmetrica/analytics/coreutils/internal/collection/CollectionUtils;->mapCopyOfNullableMap(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object p1
+
+    .line 5
+    invoke-direct {p0, v0, v1, v2, p1}, Lio/appmetrica/analytics/impl/m9;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/Map;)V
+    .locals 0
+    .param p1    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p4    # Ljava/util/Map;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/VisibleForTesting;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Lio/appmetrica/analytics/impl/w1;",
+            ">;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 7
+    iput-object p1, p0, Lio/appmetrica/analytics/impl/m9;->a:Ljava/lang/String;
+
+    .line 8
+    iput-object p2, p0, Lio/appmetrica/analytics/impl/m9;->b:Ljava/lang/String;
+
+    .line 9
+    iput-object p3, p0, Lio/appmetrica/analytics/impl/m9;->c:Ljava/util/List;
+
+    .line 10
+    iput-object p4, p0, Lio/appmetrica/analytics/impl/m9;->d:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method private static a(Ljava/util/List;)Ljava/util/List;
+    .locals 3
+    .param p0    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lio/appmetrica/analytics/ecommerce/ECommerceCartItem;",
+            ">;)",
+            "Ljava/util/List<",
+            "Lio/appmetrica/analytics/impl/w1;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 2
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lio/appmetrica/analytics/ecommerce/ECommerceCartItem;
+
+    .line 3
+    new-instance v2, Lio/appmetrica/analytics/impl/w1;
+
+    invoke-direct {v2, v1}, Lio/appmetrica/analytics/impl/w1;-><init>(Lio/appmetrica/analytics/ecommerce/ECommerceCartItem;)V
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_0
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 4
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string v0, "OrderWrapper{uuid=\'"
+
+    .line 1
+    invoke-static {v0}, Lio/appmetrica/analytics/impl/l8;->a(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    .line 47
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/m9;->a:Ljava/lang/String;
+
+    const-string v2, ", identifier=\'"
+
+    const/16 v3, 0x27
+
+    .line 48
+    invoke-static {v0, v1, v3, v2}, Lio/appmetrica/analytics/impl/m8;->a(Ljava/lang/StringBuilder;Ljava/lang/String;CLjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    .line 94
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/m9;->b:Ljava/lang/String;
+
+    const-string v2, ", cartItems="
+
+    .line 95
+    invoke-static {v0, v1, v3, v2}, Lio/appmetrica/analytics/impl/m8;->a(Ljava/lang/StringBuilder;Ljava/lang/String;CLjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    .line 141
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/m9;->c:Ljava/util/List;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", payload="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lio/appmetrica/analytics/impl/m9;->d:Ljava/util/Map;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x7d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

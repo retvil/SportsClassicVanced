@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="40.0dip" android:paddingEnd="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="70.0dip" android:fillViewport="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/picture" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:src="@drawable/ban_img" />
+            <TextView android:textSize="24.0sp" android:textColor="@color/black" android:gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/ban_title_72" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="#ff000000" android:gravity="center_horizontal" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/ban_text_72" android:fontFamily="sans-serif" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <Button android:textSize="16.0sp" android:textStyle="normal" android:textColor="@color/ban_button_text" android:gravity="center" android:layout_gravity="bottom" android:id="@id/go_to_main_button" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/go_to_main" android:fontFamily="sans-serif-medium" app:elevation="4.0dip" style="@style/WhiteButton" />
+</FrameLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.sports.modules.match.legacy.ui.view.MonthView android:id="@id/month_view" style="@style/MainApplicationTheme.MonthViewStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

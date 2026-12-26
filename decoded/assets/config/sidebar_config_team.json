@@ -1,0 +1,148 @@
+{
+  "config_version": "0.0.1",
+  "config_name": "team_config",
+  "header": {
+    "show_search": true
+  },
+  "items": [
+    {
+      "id": "10",
+      "type": "dynamic",
+      "adapter": "profile",
+      "selectable": true
+    },
+    {
+      "id": "100",
+      "type": "static",
+      "runner": "etalon_team_index_page",
+      "default": true,
+      "info": {
+        "icon": "drawable/ic_sidebar_main",
+        "text": "string/sidebar_feed"
+      }
+    },
+    {
+      "id": "105",
+      "type": "static",
+      "runner": "etalon_team_news_feed",
+      "info": {
+        "icon": "drawable/ic_sidebar_news",
+        "text": "string/sidebar_news"
+      }
+    },
+    {
+      "id": "200",
+      "type": "static",
+      "runner": "team_right_now",
+      "info": {
+        "icon": "drawable/ic_sidebar_rightnow",
+        "text": "string/sidebar_rightnow"
+      }
+    },
+    {
+      "id": "300",
+      "type": "static",
+      "runner": "lineup",
+      "info": {
+        "icon": "drawable/ic_sidebar_lineup",
+        "text": "string/sidebar_team_lineup"
+      }
+    },
+    {
+      "id": "400",
+      "type": "static",
+      "runner": "team_matches",
+      "info": {
+        "icon": "drawable/ic_sidebar_matches",
+        "text": "string/sidebar_matches"
+      }
+    },
+    {
+      "id": "500",
+      "type": "static",
+      "runner": "team_table",
+      "info": {
+        "icon": "drawable/ic_sidebar_table",
+        "text": "string/sidebar_team_table"
+      }
+    },
+    {
+      "id": "600",
+      "type": "static",
+      "runner": "team_stats",
+      "info": {
+        "icon": "drawable/ic_sidebar_stats",
+        "text": "string/sidebar_team_stats"
+      }
+    },
+    {
+      "id": "650",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "700",
+      "type": "dynamic",
+      "adapter": "promobet"
+    },
+    {
+      "id": "720",
+      "type": "dynamic",
+      "adapter": "bookmaker_bonuses"
+    },
+    {
+      "id": "750",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "800",
+      "type": "dynamic",
+      "adapter": "bookmarks"
+    },
+    {
+      "id": "700",
+      "type": "dynamic",
+      "adapter": "in_app",
+      "selectable": "false",
+      "info": {
+        "icon": "drawable/ic_sidebar_no_ads",
+        "text": "string/sidebar_in_app"
+      }
+    },
+    {
+      "id": "800",
+      "type": "dynamic",
+      "adapter": "settings",
+      "selectable": "false"
+    },
+    {
+      "id": "1000",
+      "type": "static",
+      "runner": "feedback",
+      "info": {
+        "icon": "drawable/ic_sidebar_feedback",
+        "text": "string/sidebar_support"
+      }
+    },
+    {
+      "id": "1100",
+      "type": "static",
+      "runner": "about_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_about",
+        "text": "string/sidebar_about_app"
+      }
+    },
+    {
+      "id": "1100",
+      "type": "dynamic",
+      "adapter": "our_apps",
+      "selectable": "false"
+    },
+    {
+      "id": "1200",
+      "type": "dynamic",
+      "adapter": "apps_ads",
+      "selectable": "false"
+    }
+  ]
+}

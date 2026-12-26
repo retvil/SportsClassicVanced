@@ -1,0 +1,74 @@
+.class public final Lcom/yandex/div2/DictValue$Companion;
+.super Ljava/lang/Object;
+.source "DictValue.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yandex/div2/DictValue;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 32
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Lcom/yandex/div2/DictValue$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final fromJson(Lcom/yandex/div/json/ParsingEnvironment;Lorg/json/JSONObject;)Lcom/yandex/div2/DictValue;
+    .locals 3
+
+    const-string v0, "env"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "json"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 38
+    invoke-interface {p1}, Lcom/yandex/div/json/ParsingEnvironment;->getLogger()Lcom/yandex/div/json/ParsingErrorLogger;
+
+    move-result-object v0
+
+    .line 39
+    new-instance v1, Lcom/yandex/div2/DictValue;
+
+    const-string v2, "value"
+
+    .line 40
+    invoke-static {p2, v2, v0, p1}, Lcom/yandex/div/internal/parser/JsonParser;->read(Lorg/json/JSONObject;Ljava/lang/String;Lcom/yandex/div/json/ParsingErrorLogger;Lcom/yandex/div/json/ParsingEnvironment;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string p2, "read(json, \"value\", logger, env)"
+
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Lorg/json/JSONObject;
+
+    .line 39
+    invoke-direct {v1, p1}, Lcom/yandex/div2/DictValue;-><init>(Lorg/json/JSONObject;)V
+
+    return-object v1
+.end method

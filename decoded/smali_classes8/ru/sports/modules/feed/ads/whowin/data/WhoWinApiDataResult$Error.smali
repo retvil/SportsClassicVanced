@@ -1,0 +1,48 @@
+.class public final Lru/sports/modules/feed/ads/whowin/data/WhoWinApiDataResult$Error;
+.super Lru/sports/modules/feed/ads/whowin/data/WhoWinApiDataResult;
+.source "WhoWinApiDataResult.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lru/sports/modules/feed/ads/whowin/data/WhoWinApiDataResult;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Error"
+.end annotation
+
+
+# instance fields
+.field private final throwable:Ljava/lang/Throwable;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Throwable;)V
+    .locals 1
+
+    const-string v0, "throwable"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v0, 0x0
+
+    .line 10
+    invoke-direct {p0, v0}, Lru/sports/modules/feed/ads/whowin/data/WhoWinApiDataResult;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    iput-object p1, p0, Lru/sports/modules/feed/ads/whowin/data/WhoWinApiDataResult$Error;->throwable:Ljava/lang/Throwable;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getThrowable()Ljava/lang/Throwable;
+    .locals 1
+
+    .line 10
+    iget-object v0, p0, Lru/sports/modules/feed/ads/whowin/data/WhoWinApiDataResult$Error;->throwable:Ljava/lang/Throwable;
+
+    return-object v0
+.end method

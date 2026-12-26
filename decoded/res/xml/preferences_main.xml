@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.settings.ui.preferences.FavTeamPreference android:enabled="false" android:title="@string/prefs_favourite_team" android:key="$my_team" app:isPreferenceVisible="false" app:layout="@layout/view_team_preference" />
+    <PreferenceCategory android:title="@string/prefs_category_account" android:key="account_category" app:layout="@layout/view_preference_category">
+        <ru.sports.modules.settings.ui.preferences.ProfilePreference android:key="$account" app:layout="@layout/view_preference_profile" />
+        <Preference app:layout="@layout/view_preference_divider" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/prefs_category_notifications" app:layout="@layout/view_preference_category">
+        <SwitchPreferenceCompat android:title="@string/prefs_notifications_push" android:key="push_enabled" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <Preference android:title="@string/prefs_notifications_event_types" android:key="$push_events" android:dependency="push_enabled" app:layout="@layout/view_preference_badge" />
+        <Preference app:layout="@layout/view_preference_divider" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/prefs_category_ui" app:layout="@layout/view_preference_category">
+        <SwitchPreferenceCompat android:title="@string/prefs_dark_theme_auto" android:key="$dark_theme_auto" android:defaultValue="true" android:disableDependentsState="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/prefs_dark_theme" android:key="$dark_theme" android:dependency="$dark_theme_auto" android:defaultValue="false" app:layout="@layout/view_preference" />
+        <Preference android:title="@string/prefs_ui" android:key="$ui" app:layout="@layout/view_preference" />
+        <Preference android:title="@string/prefs_buy_subscription" android:key="$buy_ads_remove" app:layout="@layout/view_preference" />
+        <DropDownPreference android:title="@string/prefs_language" android:key="$language" app:layout="@layout/view_preference_dropdown" />
+        <Preference app:layout="@layout/view_preference_divider" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/prefs_category_other" app:layout="@layout/view_preference_category">
+        <Preference android:title="@string/prefs_rate" android:key="$rate_app" app:layout="@layout/view_preference" />
+        <Preference android:title="@string/prefs_share" android:key="$share" app:layout="@layout/view_preference" />
+        <Preference android:title="@string/prefs_our_apps" android:key="$our_apps" app:layout="@layout/view_preference" />
+        <Preference android:title="@string/privacy_policy" android:key="$privacy_policy" app:layout="@layout/view_preference" />
+    </PreferenceCategory>
+</PreferenceScreen>

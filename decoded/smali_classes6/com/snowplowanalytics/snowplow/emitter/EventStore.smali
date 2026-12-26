@@ -1,0 +1,70 @@
+.class public interface abstract Lcom/snowplowanalytics/snowplow/emitter/EventStore;
+.super Ljava/lang/Object;
+.source "EventStore.java"
+
+
+# virtual methods
+.method public abstract add(Lcom/snowplowanalytics/snowplow/payload/Payload;)V
+    .param p1    # Lcom/snowplowanalytics/snowplow/payload/Payload;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "payload"
+        }
+    .end annotation
+.end method
+
+.method public abstract getEmittableEvents(I)Ljava/util/List;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "queryLimit"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)",
+            "Ljava/util/List<",
+            "Lcom/snowplowanalytics/snowplow/emitter/EmitterEvent;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract getSize()J
+.end method
+
+.method public abstract removeEvents(Ljava/util/List;)Z
+    .param p1    # Ljava/util/List;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "ids"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/Long;",
+            ">;)Z"
+        }
+    .end annotation
+.end method

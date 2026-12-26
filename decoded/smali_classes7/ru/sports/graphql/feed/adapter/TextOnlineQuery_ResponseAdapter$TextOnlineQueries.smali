@@ -1,0 +1,186 @@
+.class public final Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;
+.super Ljava/lang/Object;
+.source "TextOnlineQuery_ResponseAdapter.kt"
+
+# interfaces
+.implements Lcom/apollographql/apollo3/api/Adapter;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/apollographql/apollo3/api/Adapter<",
+        "Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;
+
+.field private static final RESPONSE_NAMES:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;
+
+    invoke-direct {v0}, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;-><init>()V
+
+    sput-object v0, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;->INSTANCE:Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;
+
+    const-string v0, "online"
+
+    .line 54
+    invoke-static {v0}, Lkotlin/collections/CollectionsKt;->listOf(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;->RESPONSE_NAMES:Ljava/util/List;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 53
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Ljava/lang/Object;
+    .locals 0
+
+    .line 53
+    invoke-virtual {p0, p1, p2}, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;->fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;
+    .locals 4
+
+    const-string v0, "reader"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "customScalarAdapters"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v0, 0x0
+
+    move-object v1, v0
+
+    .line 61
+    :goto_0
+    sget-object v2, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;->RESPONSE_NAMES:Ljava/util/List;
+
+    invoke-interface {p1, v2}, Lcom/apollographql/apollo3/api/json/JsonReader;->selectName(Ljava/util/List;)I
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    .line 62
+    sget-object v1, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$Online;->INSTANCE:Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$Online;
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    invoke-static {v1, v2, v3, v0}, Lcom/apollographql/apollo3/api/Adapters;->-obj$default(Lcom/apollographql/apollo3/api/Adapter;ZILjava/lang/Object;)Lcom/apollographql/apollo3/api/ObjectAdapter;
+
+    move-result-object v1
+
+    invoke-virtual {v1, p1, p2}, Lcom/apollographql/apollo3/api/ObjectAdapter;->fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lru/sports/graphql/feed/TextOnlineQuery$Online;
+
+    goto :goto_0
+
+    .line 67
+    :cond_0
+    new-instance p1, Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;
+
+    .line 68
+    invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 67
+    invoke-direct {p1, v1}, Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;-><init>(Lru/sports/graphql/feed/TextOnlineQuery$Online;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 53
+    check-cast p3, Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;
+
+    invoke-virtual {p0, p1, p2, p3}, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$TextOnlineQueries;->toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;)V
+
+    return-void
+.end method
+
+.method public toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;)V
+    .locals 4
+
+    const-string v0, "writer"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "customScalarAdapters"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "value"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "online"
+
+    .line 77
+    invoke-interface {p1, v0}, Lcom/apollographql/apollo3/api/json/JsonWriter;->name(Ljava/lang/String;)Lcom/apollographql/apollo3/api/json/JsonWriter;
+
+    .line 78
+    sget-object v0, Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$Online;->INSTANCE:Lru/sports/graphql/feed/adapter/TextOnlineQuery_ResponseAdapter$Online;
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    invoke-static {v0, v3, v1, v2}, Lcom/apollographql/apollo3/api/Adapters;->-obj$default(Lcom/apollographql/apollo3/api/Adapter;ZILjava/lang/Object;)Lcom/apollographql/apollo3/api/ObjectAdapter;
+
+    move-result-object v0
+
+    invoke-virtual {p3}, Lru/sports/graphql/feed/TextOnlineQuery$TextOnlineQueries;->getOnline()Lru/sports/graphql/feed/TextOnlineQuery$Online;
+
+    move-result-object p3
+
+    invoke-virtual {v0, p1, p2, p3}, Lcom/apollographql/apollo3/api/ObjectAdapter;->toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Ljava/lang/Object;)V
+
+    return-void
+.end method

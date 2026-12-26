@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="216.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/share_text" android:background="?android:selectableItemBackground" android:layout_height="24.0dip" android:text="@string/share_friends" android:textAlignment="viewStart" android:paddingEnd="8.0dip" style="@style/TextSecondaryGray" />
+    <Space android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/share" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_chat_share" android:scaleType="center" />
+    <View android:id="@id/share_video_divider" android:layout_height="24.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/ListDividerVertical" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/video" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_play_video_blue" android:scaleType="center" />
+</LinearLayout>

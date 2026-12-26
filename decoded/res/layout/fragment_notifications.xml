@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.sports.modules.core.ui.view.ShadowFrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/ToolbarShadowFrame"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefresh" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/listRecycler" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="always" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="bottom|center" android:id="@id/newNotificationTv" android:background="@drawable/bg_chat_new_messages" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="@string/new_notification" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" app:elevation="4.0dip" />
+</ru.sports.modules.core.ui.view.ShadowFrameLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_home" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MatchCenterMatchCoefLayout">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookmaker_win1_label" style="@style/MatchCenterMatchCoefLabel" />
+        <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/coef_home" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MatchCenterMatchCoefValue" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_draw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip" android:layout_marginEnd="4.0dip" style="@style/MatchCenterMatchCoefLayout">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookmaker_draw_label" style="@style/MatchCenterMatchCoefLabel" />
+        <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/coef_draw" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MatchCenterMatchCoefValue" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_guest" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MatchCenterMatchCoefLayout">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookmaker_win2_label" style="@style/MatchCenterMatchCoefLabel" />
+        <ru.sports.modules.core.ui.view.text.RichTextView android:id="@id/coef_guest" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MatchCenterMatchCoefValue" />
+    </LinearLayout>
+</LinearLayout>

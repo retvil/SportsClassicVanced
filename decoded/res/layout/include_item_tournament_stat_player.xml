@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/player_number" android:layout_width="32.0dip" android:layout_height="fill_parent" style="@style/PrimaryTextAppearance" />
+    <ImageView android:id="@id/player_logo" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_toRightOf="@id/player_number" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/player_flags" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="26.0dip" android:layout_height="wrap_content" android:divider="@drawable/divider_player_flags" android:layout_toRightOf="@id/player_logo" android:layout_centerVertical="true" android:showDividers="middle" />
+    <TextView android:textSize="10.0dip" android:textColor="@color/text_secondary_sv" android:ellipsize="end" android:id="@id/player_team" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:maxLines="1" android:layout_toRightOf="@id/player_flags" android:layout_alignParentBottom="true" />
+    <TextView android:ellipsize="end" android:id="@id/player_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_toRightOf="@id/player_flags" android:layout_above="@id/player_team" style="@style/PrimaryTextAppearance" />
+</RelativeLayout>

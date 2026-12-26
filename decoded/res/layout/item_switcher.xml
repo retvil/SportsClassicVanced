@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheckedTextView android:textSize="18.0sp" android:textColor="@color/txt_category" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/category" android:background="@drawable/bg_category" android:paddingLeft="@dimen/appbar_popup_padding" android:paddingRight="@dimen/appbar_popup_padding" android:layout_width="fill_parent" android:layout_height="@dimen/appbar_popup_item_height" android:text="@string/dummy_category" android:maxLines="1"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

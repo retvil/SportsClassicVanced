@@ -1,0 +1,100 @@
+{
+  "config_version": "0.0.1",
+  "config_name": "first_try",
+  "header": {
+    "show_search": true,
+    "background": "drawable/bg_sidebar_header_gradient",
+    "logo": "drawable/ic_sports_logo"
+  },
+  "items": [
+    {
+      "id": "10",
+      "type": "dynamic",
+      "adapter": "profile",
+      "selectable": true
+    },
+    {
+      "id": "100",
+      "type": "static",
+      "runner": "etalon_sport_index_page",
+      "default": true,
+      "info": {
+        "icon": "drawable/ic_sidebar_main",
+        "text": "string/sidebar_feed"
+      }
+    },
+    {
+      "id": "300",
+      "type": "dynamic",
+      "adapter": "match_center"
+    },
+    {
+      "id": "400",
+      "type": "static",
+      "runner": "statistics",
+      "info": {
+        "icon": "drawable/ic_sidebar_stat",
+        "text": "string/sidebar_statistics"
+      }
+    },
+    {
+      "id": "550",
+      "type": "dynamic",
+      "adapter": "extra_sidebar_tags",
+      "selectable": "false"
+    },
+    {
+      "id": "625",
+      "type": "dynamic",
+      "adapter": "sidebar_tournaments",
+      "selectable": "false"
+    },
+    {
+      "id": "630",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "640",
+      "type": "dynamic",
+      "adapter": "promobet"
+    },
+    {
+      "id": "642",
+      "type": "dynamic",
+      "adapter": "bookmaker_bonuses"
+    },
+    {
+      "id": "650",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "700",
+      "type": "dynamic",
+      "adapter": "bookmarks"
+    },
+    {
+      "id": "800",
+      "type": "dynamic",
+      "adapter": "settings",
+      "selectable": "false"
+    },
+    {
+      "id": "1000",
+      "type": "static",
+      "runner": "feedback",
+      "info": {
+        "icon": "drawable/ic_sidebar_feedback",
+        "text": "string/sidebar_support"
+      }
+    },
+    {
+      "id": "1100",
+      "type": "static",
+      "runner": "about_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_about",
+        "text": "string/sidebar_about_app"
+      }
+    }
+  ]
+}

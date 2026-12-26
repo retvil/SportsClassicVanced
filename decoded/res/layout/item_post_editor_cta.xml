@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/text_black" android:layout_width="5.0dip" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/default_margin">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/post_editor_cta_title" />
+        <TextView android:textColor="#ff5e5e5e" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/post_editor_cta_text" style="@style/TextPrimary" />
+        <Button android:id="@id/button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_ver" android:text="@string/post_editor_cta_button" android:textAllCaps="true" android:layout_marginStart="0.0dip" android:layout_marginEnd="0.0dip" style="@style/GreenButton" />
+    </LinearLayout>
+</FrameLayout>

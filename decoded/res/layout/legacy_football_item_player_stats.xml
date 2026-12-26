@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/item_list_selector" android:clickable="true" android:layout_width="fill_parent" android:layout_height="64.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/include_item_player_stat" />
+    <include layout="@layout/football_columns_player_stats" />
+</LinearLayout>

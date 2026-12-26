@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="14.0sp" android:textColor="#ff797979" android:paddingTop="@dimen/default_margin_ver" android:paddingBottom="@dimen/default_margin_ver_half" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tour_favorites_search_result" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen/default_margin_hor" android:paddingEnd="@dimen/default_margin_hor"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

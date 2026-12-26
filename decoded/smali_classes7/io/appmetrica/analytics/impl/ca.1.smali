@@ -1,0 +1,64 @@
+.class public final Lio/appmetrica/analytics/impl/ca;
+.super Lio/appmetrica/analytics/impl/k6;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lio/appmetrica/analytics/impl/k6<",
+        "Lio/appmetrica/analytics/impl/lb;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lio/appmetrica/analytics/impl/Wb;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lio/appmetrica/analytics/impl/k6;-><init>(Lio/appmetrica/analytics/impl/Wb;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/util/List;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lio/appmetrica/analytics/impl/lb;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lio/appmetrica/analytics/impl/k6;->a()Lio/appmetrica/analytics/impl/Wb;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lio/appmetrica/analytics/impl/Wb;->k()Lio/appmetrica/analytics/impl/vb;
+
+    move-result-object v0
+
+    check-cast p1, Ljava/util/LinkedList;
+
+    invoke-virtual {p1, v0}, Ljava/util/LinkedList;->add(Ljava/lang/Object;)Z
+
+    .line 2
+    invoke-virtual {p0}, Lio/appmetrica/analytics/impl/k6;->a()Lio/appmetrica/analytics/impl/Wb;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lio/appmetrica/analytics/impl/Wb;->l()Lio/appmetrica/analytics/impl/xb;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/util/LinkedList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

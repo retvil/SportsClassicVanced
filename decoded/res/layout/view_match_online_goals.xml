@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.sports.modules.match.legacy.ui.view.match.GoalsBoard android:orientation="vertical" android:paddingLeft="@dimen/default_margin_hor" android:paddingRight="@dimen/default_margin_hor" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/view_match_online_goals_divider" android:showDividers="middle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

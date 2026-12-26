@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:state_checked="true">
+        <set>
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="0" android:valueType="floatType" android:propertyName="emojiBrightness" />
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="1" android:valueType="floatType" android:propertyName="checkedProgress" />
+        </set>
+    </item>
+    <item android:state_checked="true">
+        <set>
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="1" android:valueType="floatType" android:propertyName="emojiBrightness" />
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="1" android:valueType="floatType" android:propertyName="checkedProgress" />
+        </set>
+    </item>
+    <item android:state_focused="true" android:state_checked="false">
+        <set>
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="1" android:valueType="floatType" android:propertyName="emojiBrightness" />
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="0" android:valueType="floatType" android:propertyName="checkedProgress" />
+        </set>
+    </item>
+    <item android:state_checked="false">
+        <set>
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="0" android:valueType="floatType" android:propertyName="emojiBrightness" />
+            <objectAnimator android:duration="@integer/birthday_switch_anim_duration" android:valueTo="0" android:valueType="floatType" android:propertyName="checkedProgress" />
+        </set>
+    </item>
+</selector>

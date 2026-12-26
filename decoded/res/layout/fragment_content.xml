@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/videoLayout" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ru.sports.modules.core.ui.view.ShadowFrameLayout android:id="@id/nonVideoLayout" style="@style/ToolbarShadowFrame">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipeRefresh" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:scrollbars="vertical" android:clipToPadding="false" android:layoutAnimation="@anim/layout_animation_fall_down" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="always" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <ViewStub android:layout_gravity="top" android:id="@id/changeFontViewStub" android:layout="@layout/item_font_settings" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <ru.sports.modules.core.ui.view.ZeroDataView android:id="@id/zeroData" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ru.sports.modules.core.ui.view.ProgressView android:id="@id/progress" style="@style/Progress" />
+        <ViewStub android:layout_gravity="bottom" android:id="@id/text_online_new_note_message" android:layout="@layout/view_text_online_fresh_note_available" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="@dimen/default_margin_hor" />
+    </ru.sports.modules.core.ui.view.ShadowFrameLayout>
+    <View android:layout_gravity="end|center|top" android:id="@id/report_popup_anchor" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingLeft="16.0dip" android:paddingRight="@dimen/view_pager_gallery_margin" android:layout_width="fill_parent" android:layout_height="184.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/thumbnail" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <View android:background="@color/black54" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:layout_gravity="center" android:layout_width="@dimen/play_icon_size" android:layout_height="@dimen/play_icon_size" android:src="@drawable/ic_play" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:layout_gravity="start|center|top" android:id="@id/title" android:layout_margin="16.0dip" android:maxLines="2" style="@style/TextPrimaryWhite" />
+        <TextView android:gravity="end" android:layout_gravity="end|bottom|center" android:id="@id/position" android:layout_margin="16.0dip" style="@style/TextPrimaryWhite" />
+    </FrameLayout>
+</FrameLayout>

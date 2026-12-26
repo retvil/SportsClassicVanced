@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:id="@id/title" android:paddingBottom="@dimen/default_margin_ver" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tour_push_title" android:paddingStart="@dimen/tour_push_title_hor_margin" android:paddingEnd="@dimen/tour_push_title_hor_margin" style="@style/NewTourTitle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

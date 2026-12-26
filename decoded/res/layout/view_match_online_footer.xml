@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/button_subscription" android:padding="@dimen/clickable_padding" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dip" android:layout_marginBottom="2.0dip" android:src="@drawable/ic_star_big" android:cropToPadding="true" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:textSize="@dimen/text_primary" android:textColor="@color/match_subscription_text" android:gravity="center_horizontal" android:id="@id/text_subscription" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" />
+    <View style="@style/ListDivider" />
+    <TextView android:textSize="@dimen/text_primary" android:textColor="@color/match_subscription_text" android:gravity="center_vertical" android:id="@id/button_calendar" android:padding="@dimen/clickable_padding" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="8.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48.0dip" android:drawablePadding="10.0dip" app:drawableLeftCompat="@drawable/ic_calendar" />
+    <View style="@style/ListDivider" />
+</LinearLayout>

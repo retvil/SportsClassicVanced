@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="mvp_button_container_margin_right">30.0dip</dimen>
+</resources>

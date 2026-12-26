@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/match_snippet_event_cell_stroke_width" android:color="@color/match_snippet_cell_goal_color" />
+    <corners android:radius="@dimen/match_snippet_event_bg_corner_radius" />
+</shape>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.match.legacy.ui.view.IconView android:id="@id/chat_message_send" android:background="@drawable/ic_action_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <EditText android:textColorHint="@color/black26" android:gravity="center|left|top" android:id="@id/chat_message_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_hor" android:layout_marginTop="4.0dip" android:layout_marginRight="34.0dip" android:layout_marginBottom="4.0dip" android:hint="@string/hint_chat_message" android:maxLines="4" android:layout_toLeftOf="@id/chat_message_send" android:inputType="textLongMessage|textCapSentences|textMultiLine" />
+    <TextView android:gravity="center" android:id="@id/chat_message_auth" android:background="@drawable/bg_chat_field" android:layout_width="fill_parent" android:layout_height="52.0dip" android:text="@string/chat_no_authorization" style="@style/PrimaryTextAppearance" />
+</merge>

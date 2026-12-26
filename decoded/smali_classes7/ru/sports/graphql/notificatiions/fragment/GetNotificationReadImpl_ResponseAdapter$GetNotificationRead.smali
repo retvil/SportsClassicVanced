@@ -1,0 +1,217 @@
+.class public final Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;
+.super Ljava/lang/Object;
+.source "GetNotificationReadImpl_ResponseAdapter.kt"
+
+# interfaces
+.implements Lcom/apollographql/apollo3/api/Adapter;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/apollographql/apollo3/api/Adapter<",
+        "Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;
+
+.field private static final RESPONSE_NAMES:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;
+
+    invoke-direct {v0}, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;-><init>()V
+
+    sput-object v0, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;->INSTANCE:Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;
+
+    const-string v0, "ids"
+
+    const-string v1, "serviceCommentIds"
+
+    .line 21
+    filled-new-array {v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/collections/CollectionsKt;->listOf([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;->RESPONSE_NAMES:Ljava/util/List;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 19
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Ljava/lang/Object;
+    .locals 0
+
+    .line 19
+    invoke-virtual {p0, p1, p2}, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;->fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;
+    .locals 4
+
+    const-string v0, "reader"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "customScalarAdapters"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v0, 0x0
+
+    move-object v1, v0
+
+    .line 29
+    :goto_0
+    sget-object v2, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;->RESPONSE_NAMES:Ljava/util/List;
+
+    invoke-interface {p1, v2}, Lcom/apollographql/apollo3/api/json/JsonReader;->selectName(Ljava/util/List;)I
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    const/4 v3, 0x1
+
+    if-eq v2, v3, :cond_0
+
+    .line 36
+    new-instance p1, Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;
+
+    .line 37
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 38
+    invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 36
+    invoke-direct {p1, v0, v1}, Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;-><init>(Ljava/util/List;Ljava/util/List;)V
+
+    return-object p1
+
+    .line 31
+    :cond_0
+    sget-object v1, Lcom/apollographql/apollo3/api/Adapters;->StringAdapter:Lcom/apollographql/apollo3/api/Adapter;
+
+    invoke-static {v1}, Lcom/apollographql/apollo3/api/Adapters;->-list(Lcom/apollographql/apollo3/api/Adapter;)Lcom/apollographql/apollo3/api/ListAdapter;
+
+    move-result-object v1
+
+    invoke-virtual {v1, p1, p2}, Lcom/apollographql/apollo3/api/ListAdapter;->fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Ljava/util/List;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    .line 30
+    :cond_1
+    sget-object v0, Lcom/apollographql/apollo3/api/Adapters;->StringAdapter:Lcom/apollographql/apollo3/api/Adapter;
+
+    invoke-static {v0}, Lcom/apollographql/apollo3/api/Adapters;->-list(Lcom/apollographql/apollo3/api/Adapter;)Lcom/apollographql/apollo3/api/ListAdapter;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, Lcom/apollographql/apollo3/api/ListAdapter;->fromJson(Lcom/apollographql/apollo3/api/json/JsonReader;Lcom/apollographql/apollo3/api/CustomScalarAdapters;)Ljava/util/List;
+
+    move-result-object v0
+
+    goto :goto_0
+.end method
+
+.method public bridge synthetic toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 19
+    check-cast p3, Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;
+
+    invoke-virtual {p0, p1, p2, p3}, Lru/sports/graphql/notificatiions/fragment/GetNotificationReadImpl_ResponseAdapter$GetNotificationRead;->toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;)V
+
+    return-void
+.end method
+
+.method public toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;)V
+    .locals 3
+
+    const-string v0, "writer"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "customScalarAdapters"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "value"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "ids"
+
+    .line 47
+    invoke-interface {p1, v0}, Lcom/apollographql/apollo3/api/json/JsonWriter;->name(Ljava/lang/String;)Lcom/apollographql/apollo3/api/json/JsonWriter;
+
+    .line 48
+    sget-object v0, Lcom/apollographql/apollo3/api/Adapters;->StringAdapter:Lcom/apollographql/apollo3/api/Adapter;
+
+    invoke-static {v0}, Lcom/apollographql/apollo3/api/Adapters;->-list(Lcom/apollographql/apollo3/api/Adapter;)Lcom/apollographql/apollo3/api/ListAdapter;
+
+    move-result-object v1
+
+    invoke-virtual {p3}, Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;->getIds()Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-virtual {v1, p1, p2, v2}, Lcom/apollographql/apollo3/api/ListAdapter;->toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Ljava/util/List;)V
+
+    const-string v1, "serviceCommentIds"
+
+    .line 50
+    invoke-interface {p1, v1}, Lcom/apollographql/apollo3/api/json/JsonWriter;->name(Ljava/lang/String;)Lcom/apollographql/apollo3/api/json/JsonWriter;
+
+    .line 51
+    invoke-static {v0}, Lcom/apollographql/apollo3/api/Adapters;->-list(Lcom/apollographql/apollo3/api/Adapter;)Lcom/apollographql/apollo3/api/ListAdapter;
+
+    move-result-object v0
+
+    invoke-virtual {p3}, Lru/sports/graphql/notificatiions/fragment/GetNotificationRead;->getServiceCommentIds()Ljava/util/List;
+
+    move-result-object p3
+
+    invoke-virtual {v0, p1, p2, p3}, Lcom/apollographql/apollo3/api/ListAdapter;->toJson(Lcom/apollographql/apollo3/api/json/JsonWriter;Lcom/apollographql/apollo3/api/CustomScalarAdapters;Ljava/util/List;)V
+
+    return-void
+.end method

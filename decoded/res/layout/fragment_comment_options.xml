@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        <ru.sports.modules.core.ui.view.RateView android:id="@id/rate_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:customLayout="@layout/view_rate_comment_options" app:useRedForBad="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/comment_option_blue" android:gravity="center_vertical" android:id="@id/cancel_button" android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="@dimen/options_dialog_item_height" android:text="@string/action_cancel" android:paddingStart="@dimen/default_margin_hor" android:paddingEnd="@dimen/default_margin_hor" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

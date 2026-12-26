@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <layer-list>
+            <item android:height="40.0dip" android:top="38.0dip">
+                <shape>
+                    <size android:height="2.0dip" />
+                    <solid android:color="@color/accent" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:height="40.0dip" android:top="39.0dip">
+                <shape>
+                    <size android:height="1.0dip" />
+                    <solid android:color="@color/barely_visible" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

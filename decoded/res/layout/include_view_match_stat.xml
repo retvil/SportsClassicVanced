@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center_horizontal" android:id="@id/stat_value_left" android:layout_width="44.0dip" android:layout_height="wrap_content" style="@style/PrimaryTextAppearance.Medium" />
+    <TextView android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/stat_value_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+    <ru.sports.modules.core.ui.view.text.RichTextView android:gravity="center_horizontal" android:id="@id/stat_value_right" android:layout_width="44.0dip" android:layout_height="wrap_content" android:layout_centerVertical="true" style="@style/PrimaryTextAppearance.Medium" />
+</merge>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/default_margin_hor" android:paddingTop="@dimen/default_margin_ver" android:paddingRight="@dimen/default_margin_hor" android:paddingBottom="@dimen/default_margin_ver" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip">
+                    <ImageView android:id="@id/app_logo" android:layout_width="170.0dip" android:layout_height="wrap_content" android:src="@drawable/img_logo" android:adjustViewBounds="true" android:forceDarkAllowed="false" />
+                    <TextView android:id="@id/version" android:layout_marginLeft="17.0dip" android:text="@string/app_version" android:layout_marginStart="17.0dip" style="@style/TextPrimaryGray" />
+                </LinearLayout>
+                <TextView android:id="@id/about" android:layout_marginTop="48.0dip" android:text="@string/app_info" style="@style/TextPrimary" />
+            </LinearLayout>
+        </ScrollView>
+        <TextView android:gravity="fill_horizontal" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:text="@string/app_copyright_holder" android:paddingHorizontal="16.0dip" android:paddingVertical="8.0dip" style="@style/TextPrimaryGray" />
+        <View style="@style/ListDivider" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="90.0dip">
+            <TextView android:id="@id/copyright" android:text="@string/app_copyright" style="@style/TextPrimaryGray" />
+            <TextView android:text="@string/developed_with_love" style="@style/TextPrimaryGray" />
+            <ImageView android:id="@id/clever_logo" android:layout_width="174.0dip" android:layout_height="wrap_content" android:src="@drawable/img_clever_logo" android:adjustViewBounds="true" android:forceDarkAllowed="false" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/bg_borderless_ripple_selector" android:paddingLeft="@dimen/default_margin_hor" android:paddingTop="@dimen/default_margin_ver" android:paddingRight="@dimen/default_margin_hor" android:paddingBottom="@dimen/default_margin_ver" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/default_margin_hor" android:paddingEnd="@dimen/default_margin_hor"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/icon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:forceDarkAllowed="false" app:tint="@color/icon_on_surface_tint" />
+    <TextView android:id="@id/text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" style="@style/TextPrimaryMedium" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/checkbox" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <androidx.appcompat.widget.AppCompatRadioButton android:id="@id/radio_button" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

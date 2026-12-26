@@ -1,0 +1,101 @@
+.class public final Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "viewModel.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lru/sports/modules/core/ui/activities/MainActivity;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Landroidx/lifecycle/ViewModelProvider$Factory;",
+        ">;"
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nviewModel.kt\nKotlin\n*S Kotlin\n*F\n+ 1 viewModel.kt\nru/sports/modules/core/util/extensions/ViewModelKt$savedStateViewModels$4\n+ 2 viewModel.kt\nru/sports/modules/core/util/extensions/ViewModelKt\n*L\n1#1,51:1\n43#2:52\n*S KotlinDebug\n*F\n+ 1 viewModel.kt\nru/sports/modules/core/util/extensions/ViewModelKt$savedStateViewModels$4\n*L\n32#1:52\n*E\n"
+.end annotation
+
+
+# instance fields
+.field final synthetic $this_savedStateViewModels:Landroidx/activity/ComponentActivity;
+
+.field final synthetic this$0:Lru/sports/modules/core/ui/activities/MainActivity;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/activity/ComponentActivity;Lru/sports/modules/core/ui/activities/MainActivity;)V
+    .locals 0
+
+    .line 0
+    iput-object p1, p0, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1;->$this_savedStateViewModels:Landroidx/activity/ComponentActivity;
+
+    iput-object p2, p0, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1;->this$0:Lru/sports/modules/core/ui/activities/MainActivity;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Landroidx/lifecycle/ViewModelProvider$Factory;
+    .locals 4
+
+    .line 32
+    iget-object v0, p0, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1;->$this_savedStateViewModels:Landroidx/activity/ComponentActivity;
+
+    .line 33
+    invoke-virtual {v0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
+
+    move-result-object v1
+
+    if-nez v1, :cond_1
+
+    :cond_0
+    new-instance v1, Landroid/os/Bundle;
+
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
+
+    .line 43
+    :cond_1
+    new-instance v2, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1$1;
+
+    iget-object v3, p0, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1;->this$0:Lru/sports/modules/core/ui/activities/MainActivity;
+
+    invoke-direct {v2, v0, v1, v3}, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1$1;-><init>(Landroidx/savedstate/SavedStateRegistryOwner;Landroid/os/Bundle;Lru/sports/modules/core/ui/activities/MainActivity;)V
+
+    return-object v2
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 30
+    invoke-virtual {p0}, Lru/sports/modules/core/ui/activities/MainActivity$special$$inlined$savedStateViewModels$1;->invoke()Landroidx/lifecycle/ViewModelProvider$Factory;
+
+    move-result-object v0
+
+    return-object v0
+.end method

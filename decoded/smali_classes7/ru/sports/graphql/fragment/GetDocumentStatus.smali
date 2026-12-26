@@ -1,0 +1,459 @@
+.class public final Lru/sports/graphql/fragment/GetDocumentStatus;
+.super Ljava/lang/Object;
+.source "GetDocumentStatus.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;,
+        Lru/sports/graphql/fragment/GetDocumentStatus$Published;,
+        Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+    }
+.end annotation
+
+
+# instance fields
+.field private final commentsCount:I
+
+.field private final id:Ljava/lang/String;
+
+.field private final pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+.field private final published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+.field private final rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+.field private final text:Ljava/lang/String;
+
+.field private final title:Ljava/lang/String;
+
+.field private final type:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lru/sports/graphql/fragment/GetDocumentStatus$Published;Ljava/lang/String;Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;ILru/sports/graphql/fragment/GetDocumentStatus$Rating;)V
+    .locals 1
+
+    const-string v0, "id"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "type"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "title"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "published"
+
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "text"
+
+    invoke-static {p5, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "pageInfo"
+
+    invoke-static {p6, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "rating"
+
+    invoke-static {p8, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 12
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 13
+    iput-object p1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->id:Ljava/lang/String;
+
+    .line 14
+    iput-object p2, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->type:Ljava/lang/String;
+
+    .line 15
+    iput-object p3, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->title:Ljava/lang/String;
+
+    .line 16
+    iput-object p4, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+    .line 17
+    iput-object p5, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->text:Ljava/lang/String;
+
+    .line 18
+    iput-object p6, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+    .line 19
+    iput p7, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->commentsCount:I
+
+    .line 20
+    iput-object p8, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 0
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lru/sports/graphql/fragment/GetDocumentStatus;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lru/sports/graphql/fragment/GetDocumentStatus;
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->id:Ljava/lang/String;
+
+    iget-object v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->id:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->type:Ljava/lang/String;
+
+    iget-object v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->type:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    return v2
+
+    :cond_3
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->title:Ljava/lang/String;
+
+    iget-object v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->title:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    return v2
+
+    :cond_4
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+    iget-object v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    return v2
+
+    :cond_5
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->text:Ljava/lang/String;
+
+    iget-object v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->text:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_6
+
+    return v2
+
+    :cond_6
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+    iget-object v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_7
+
+    return v2
+
+    :cond_7
+    iget v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->commentsCount:I
+
+    iget v3, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->commentsCount:I
+
+    if-eq v1, v3, :cond_8
+
+    return v2
+
+    :cond_8
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+    iget-object p1, p1, Lru/sports/graphql/fragment/GetDocumentStatus;->rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+    invoke-static {v1, p1}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_9
+
+    return v2
+
+    :cond_9
+    return v0
+.end method
+
+.method public final getCommentsCount()I
+    .locals 1
+
+    .line 19
+    iget v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->commentsCount:I
+
+    return v0
+.end method
+
+.method public final getId()Ljava/lang/String;
+    .locals 1
+
+    .line 13
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->id:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getPageInfo()Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+    .locals 1
+
+    .line 18
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+    return-object v0
+.end method
+
+.method public final getPublished()Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+    .locals 1
+
+    .line 16
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+    return-object v0
+.end method
+
+.method public final getRating()Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+    .locals 1
+
+    .line 20
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+    return-object v0
+.end method
+
+.method public final getText()Ljava/lang/String;
+    .locals 1
+
+    .line 17
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->text:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getTitle()Ljava/lang/String;
+    .locals 1
+
+    .line 15
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->title:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final getType()Ljava/lang/String;
+    .locals 1
+
+    .line 14
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->type:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->id:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->type:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->title:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+    invoke-virtual {v1}, Lru/sports/graphql/fragment/GetDocumentStatus$Published;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->text:Ljava/lang/String;
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+    invoke-virtual {v1}, Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->commentsCount:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->hashCode(I)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+    invoke-virtual {v1}, Lru/sports/graphql/fragment/GetDocumentStatus$Rating;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 10
+
+    .line 0
+    iget-object v0, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->id:Ljava/lang/String;
+
+    iget-object v1, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->type:Ljava/lang/String;
+
+    iget-object v2, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->title:Ljava/lang/String;
+
+    iget-object v3, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->published:Lru/sports/graphql/fragment/GetDocumentStatus$Published;
+
+    iget-object v4, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->text:Ljava/lang/String;
+
+    iget-object v5, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->pageInfo:Lru/sports/graphql/fragment/GetDocumentStatus$PageInfo;
+
+    iget v6, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->commentsCount:I
+
+    iget-object v7, p0, Lru/sports/graphql/fragment/GetDocumentStatus;->rating:Lru/sports/graphql/fragment/GetDocumentStatus$Rating;
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v9, "GetDocumentStatus(id="
+
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", type="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", title="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", published="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", text="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", pageInfo="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", commentsCount="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ", rating="
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v0, ")"
+
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

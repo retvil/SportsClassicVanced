@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="football_columns_player_career">@layout/football_columns_player_career_full</item>
+    <item type="layout" name="football_columns_team_stat_goalkeeper">@layout/football_columns_team_stat_goalkeeper_full</item>
+    <item type="layout" name="football_columns_team_stat_player">@layout/football_columns_team_stat_player_full</item>
+    <item type="layout" name="hockey_columns_player_career">@layout/hockey_columns_player_career_full</item>
+    <item type="layout" name="hockey_columns_player_stats">@layout/hockey_columns_player_stats_full</item>
+    <item type="layout" name="hockey_columns_team_stat_goalkeeper">@layout/hockey_columns_team_stat_goalkeeper_full</item>
+    <item type="layout" name="hockey_columns_team_stat_player">@layout/hockey_columns_team_stat_player_full</item>
+    <item type="layout" name="include_zero_view">@layout/include_stub_view_default</item>
+    <item type="layout" name="item_legend_team_stat_player">@layout/item_legend_team_stat_player_full</item>
+    <item type="layout" name="item_tournament_header">@layout/item_tournament_header_full</item>
+    <item type="layout" name="item_tournament_row">@layout/item_tournament_row_full</item>
+</resources>

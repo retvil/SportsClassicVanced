@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/anchor_center" android:visibility="invisible" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_centerHorizontal="true" />
+    <TextView android:id="@id/goal_view_minute" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/anchor_center" style="@style/MatchOnlineGoalMinute" />
+    <TextView android:gravity="right" android:id="@id/goal_view_player" android:layout_toLeftOf="@id/goal_view_minute" android:layout_alignBaseline="@id/goal_view_minute" style="@style/MatchOnlineGoalPlayer" />
+    <LinearLayout android:gravity="right" android:orientation="vertical" android:id="@id/goal_view_assistants" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/goal_view_minute" android:layout_below="@id/goal_view_player" />
+</merge>

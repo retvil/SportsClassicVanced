@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.appnext.nativeads.designed_native_ads.views.AppnextDesignedNativeAdView android:id="@id/designed_native_ads" android:layout_width="wrap_content" android:layout_height="wrap_content" appnext:amountOfApps="5" appnext:appTitletColor="@color/text_black" appnext:backgroundColor="@color/background" appnext:localDirection="true" appnext:presentAppTitles="true" appnext:title="@string/ad_suggested_apps_title" appnext:titleColor="@color/text_gray" appnext:transparency="80"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:appnext="http://schemas.android.com/apk/res-auto" />

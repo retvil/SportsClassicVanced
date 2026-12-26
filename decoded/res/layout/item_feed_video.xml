@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/item_list_selector" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginTop="@dimen/default_margin_hor" android:layout_marginStart="@dimen/default_margin_hor" android:layout_marginEnd="@dimen/default_margin_hor">
+        <ImageView android:id="@id/thumbnail" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:forceDarkAllowed="false" />
+        <View android:background="@color/black54" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="center" android:layout_width="@dimen/play_icon_size" android:layout_height="@dimen/play_icon_size" android:src="@drawable/ic_play" />
+    </FrameLayout>
+    <include android:id="@id/footer" layout="@layout/item_news" />
+</LinearLayout>

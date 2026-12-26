@@ -1,0 +1,86 @@
+{
+  "config_version": "0.0.1",
+  "config_name": "first_try",
+  "header": {
+    "show_search": true,
+    "background": "drawable/bg_sidebar_header_gradient",
+    "logo": "drawable/ic_sports_logo"
+  },
+  "items": [
+    {
+      "id": "10",
+      "type": "dynamic",
+      "adapter": "profile",
+      "selectable": true
+    },
+    {
+      "id": "100",
+      "type": "dynamic",
+      "adapter": "match_center",
+      "default": true
+    },
+    {
+      "id": "200",
+      "type": "static",
+      "runner": "statistics",
+      "info": {
+        "icon": "drawable/ic_sidebar_stat",
+        "text": "string/sidebar_statistics"
+      }
+    },
+    {
+      "id": "230",
+      "type": "dynamic",
+      "adapter": "extra_sidebar_tags",
+      "selectable": "false"
+    },
+    {
+      "id": "150",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "200",
+      "type": "dynamic",
+      "adapter": "favourite_tags",
+      "selectable": "true"
+    },
+    {
+      "id": "250",
+      "type": "decoration/divider"
+    },
+    {
+      "id": "300",
+      "type": "dynamic",
+      "adapter": "in_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_no_ads",
+        "text": "string/sidebar_in_app"
+      },
+      "selectable": "false"
+    },
+    {
+      "id": "400",
+      "type": "dynamic",
+      "adapter": "settings",
+      "selectable": "false"
+    },
+    {
+      "id": "500",
+      "type": "static",
+      "runner": "feedback",
+      "info": {
+        "icon": "drawable/ic_sidebar_feedback",
+        "text": "string/sidebar_support"
+      }
+    },
+    {
+      "id": "1100",
+      "type": "static",
+      "runner": "about_app",
+      "info": {
+        "icon": "drawable/ic_sidebar_about",
+        "text": "string/sidebar_about_app"
+      }
+    }
+  ]
+}

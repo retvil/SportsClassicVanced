@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/prefs_category_match_status" app:layout="@layout/view_preference_category">
+        <SwitchPreferenceCompat android:title="@string/before_match_start" android:key="before_match_start" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_start" android:key="match_start" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_break" android:key="match_break" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_end" android:key="match_end" android:defaultValue="true" app:layout="@layout/view_preference" />
+    </PreferenceCategory>
+    <Preference app:layout="@layout/view_preference_divider" />
+    <PreferenceCategory android:title="@string/prefs_category_match_events" app:layout="@layout/view_preference_category">
+        <SwitchPreferenceCompat android:title="@string/match_goal" android:key="match_goal" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_yellow_card" android:key="match_yellow_card" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_red_card" android:key="match_red_card" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_video" android:key="match_video" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <SwitchPreferenceCompat android:title="@string/match_team_player" android:key="match_team_player" android:defaultValue="true" app:layout="@layout/view_preference" />
+        <Preference android:enabled="false" android:summary="@string/prefs_subscriptions_tip" app:layout="@layout/view_preference" />
+        <Preference app:layout="@layout/view_preference_divider" />
+    </PreferenceCategory>
+</PreferenceScreen>

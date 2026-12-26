@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/event_message_minutes" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/SecondaryTextAppearance" />
+    <ru.sports.modules.match.legacy.ui.view.IconView android:id="@id/event_message_action_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false" />
+    <TextView android:textSize="@dimen/text_secondary" android:textColor="@color/text_black" android:ellipsize="end" android:id="@id/event_message_player1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    <TextView android:textSize="@dimen/text_secondary" android:textColor="@color/text_gray" android:ellipsize="end" android:id="@id/event_message_player2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    <ImageView android:id="@id/event_message_play_icon" android:padding="@dimen/clickable_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_video_play_small" />
+    <TextView android:textSize="@dimen/text_secondary" android:textColor="@color/accent" android:ellipsize="end" android:id="@id/event_message_play_text" android:padding="@dimen/clickable_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/match_event_message_play_video" android:maxLines="1" />
+</merge>

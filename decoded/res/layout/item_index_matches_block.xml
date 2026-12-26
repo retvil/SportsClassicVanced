@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ru.sports.modules.feed.extended.ui.adapters.IndexMatchesViewPager android:id="@id/matches_pager" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/index_page_match_section_full" android:layout_marginTop="8.0dip" />
+    <View android:id="@id/divider" android:background="@color/teaser_list_divider" android:layout_marginStart="17.0dip" style="@style/ListDivider" />
+    <include android:id="@id/match_teaser" layout="@layout/include_match_teaser_footer" />
+</LinearLayout>

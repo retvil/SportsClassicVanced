@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/notification_empty" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff8e8e93" android:gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dip" android:text="@string/no_notifications" android:fontFamily="sans-serif" />
+        <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="#ff9e9e9e" android:gravity="center_horizontal" android:id="@id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="20.0dip" android:text="@string/notification_empty" android:lineSpacingExtra="6.0sp" android:fontFamily="sans-serif" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" />
+        <Button android:id="@id/action" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginBottom="16.0dip" android:text="@string/set_notifications" android:textAllCaps="true" android:paddingStart="40.0dip" android:paddingEnd="40.0dip" style="@style/GreenButton" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/ic_match_center_live_broadcast"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="right_ripple_1" android:animation="@animator/live_broadcast_ripple_1_animator" />
+    <target android:name="left_ripple_1" android:animation="@animator/live_broadcast_ripple_1_animator" />
+    <target android:name="left_ripple_2" android:animation="@animator/live_broadcast_ripple_2_animator" />
+    <target android:name="right_ripple_2" android:animation="@animator/live_broadcast_ripple_2_animator" />
+</animated-vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/item_list_selector_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ru.sports.modules.core.ui.view.text.SizeableTextView android:textSize="12.0sp" android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/more_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip" android:text="@string/show_more_no_count" app:textAllCaps="true" app:textSizeFamily="body2" style="@style/TextPrimaryMedium" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/progress" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" />
+</FrameLayout>
