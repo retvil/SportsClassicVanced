@@ -17,8 +17,10 @@
 - [ ] git commit final state
 
 ## Superdev optimization phase
-- [ ] PNG -> WebP conversion (cwebp, lossless for icons)
-- [ ] oxipng/optipng remaining PNGs
-- [ ] Duplicate resource dedup scan
-- [ ] Rebuild + resign + verify
-- [ ] Final size report vs original 38.6 MB
+- [x] PNG -> WebP conversion (cwebp 1.5.0 lossless; 690 converted, -348 KB)
+- [x] 18 abc_* 9-patch webp restored to .9.png (aapt2 only detects 9-patch by .9.png ext)
+- [x] oxipng 9.1.5 -o6 on remaining PNGs (429 files, -64 KB)
+- [x] Rebuild + resign + verify (39.1 MB, v1+v2+v3 verifies)
+- [x] Duplicate resource dedup scan (33 groups, 27.9 KB - not worth ref surgery)
+- [x] Final size report vs original 38.6 MB (res -1.3 MB, DEX +1.5 MB smali-recode)
+- [ ] git commit superdev

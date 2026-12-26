@@ -42,3 +42,17 @@
   init-провайдеры (VK/FB/Firebase/AndroidX Startup). Восстановлены скриптом
   .scratch/restore-manifest-components.ps1 (24/24, баг self-closing fix: closeIdx=-1).
   Итог: билд + zipalign -p 4 + apksigner v1+v2+v3 в одном фоновом прогоне.
+2026-12-26: ROUND 3 (superdev) — git root-commit fee70218a (87987 files).
+  PNG->WebP: cwebp 1.5.0 -lossless (725->690 converted, 35 no-gain, -348 KB);
+  oxipng 9.1.5 -o6 on 429 remaining PNGs (-64 KB). Footgun: aapt2 определяет
+  9-patch ТОЛЬКО по .9.png расширению -> 18 abc_* 9-patch уехали в .9.webp и
+  потеряли stretch-маркеры (билд упал на public.xml no-definition) -> восстановлены
+  из tmp_orig + oxipng. Итого images: -412 KB. Финальный билд+подпись в фоне.
+  Инструменты: tools/webp/{cwebp.exe, oxipng.exe} (BSD/MIT), скрипт .scratch/png2webp.ps1.
+2026-12-26: ROUND 3 DONE — финал 39.1 MB (verify v1+v2+v3 OK).
+  Breakdown: orig 38.6 (DEX 79.8 / res 9.9 / assets 1.2, 5261 entries) ->
+  patched 39.1 (DEX 81.3 / res 8.6 / assets 1.2, 4600 entries).
+  res -1.3 MB + 661 файлов; DEX +1.5 MB = apktool smali-recode overhead (tradeoff
+  neutrality-стратегии: патчи вместо удаления классов — Dagger graph цел).
+  Остаточные ad-ресурсы (<100 KB): $applovin_ AVD, admob_close_button, 5 stub-шэпов —
+  удалены by-name референсы не чистятся без public.xml-хирургии, оставлены осознанно.
