@@ -173,7 +173,7 @@
 
     const/4 v2, -0x1
 
-    const-string v4, "ru.sports.modules.compose.theme.SportsTheme (Themes.kt:11)"
+    const-string v4, "com.sportsvanced.modules.compose.theme.SportsTheme (Themes.kt:11)"
 
     .line 12
     invoke-static {v0, v1, v2, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

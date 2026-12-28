@@ -117,7 +117,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.comments.ui.compose.ComposableSingletons$DonationFailureBottomSheetKt.lambda-2.<anonymous> (DonationFailureBottomSheet.kt:93)"
+    const-string v1, "com.sportsvanced.modules.comments.ui.compose.ComposableSingletons$DonationFailureBottomSheetKt.lambda-2.<anonymous> (DonationFailureBottomSheet.kt:93)"
 
     const v2, -0x18927ebb
 

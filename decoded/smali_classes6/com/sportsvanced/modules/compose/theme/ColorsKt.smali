@@ -60,7 +60,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.theme.createColors (Colors.kt:67)"
+    const-string v3, "com.sportsvanced.modules.compose.theme.createColors (Colors.kt:67)"
 
     move/from16 v4, p10
 
@@ -202,7 +202,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.theme.getDarkColors (Colors.kt:49)"
+    const-string v2, "com.sportsvanced.modules.compose.theme.getDarkColors (Colors.kt:49)"
 
     .line 50
     invoke-static {v0, p1, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -288,7 +288,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.theme.getLightColors (Colors.kt:37)"
+    const-string v2, "com.sportsvanced.modules.compose.theme.getLightColors (Colors.kt:37)"
 
     .line 38
     invoke-static {v0, p1, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

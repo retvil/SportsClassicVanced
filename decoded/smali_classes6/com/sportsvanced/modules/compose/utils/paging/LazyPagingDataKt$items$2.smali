@@ -202,7 +202,7 @@
 
     const/4 p4, -0x1
 
-    const-string v1, "ru.sports.modules.compose.utils.paging.items.<anonymous> (LazyPagingData.kt:108)"
+    const-string v1, "com.sportsvanced.modules.compose.utils.paging.items.<anonymous> (LazyPagingData.kt:108)"
 
     const v2, -0x26b4e525
 

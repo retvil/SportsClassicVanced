@@ -127,7 +127,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.donations.ui.compose.DonationInput.<anonymous> (DonationInput.kt:92)"
+    const-string v2, "com.sportsvanced.modules.donations.ui.compose.DonationInput.<anonymous> (DonationInput.kt:92)"
 
     const v3, 0x68ff086b
 

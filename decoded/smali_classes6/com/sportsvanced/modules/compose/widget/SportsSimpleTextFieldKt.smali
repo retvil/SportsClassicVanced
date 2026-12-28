@@ -1067,7 +1067,7 @@
 
     if-eqz v0, :cond_40
 
-    const-string v0, "ru.sports.modules.compose.widget.SportsSimpleTextField (SportsSimpleTextField.kt:79)"
+    const-string v0, "com.sportsvanced.modules.compose.widget.SportsSimpleTextField (SportsSimpleTextField.kt:79)"
 
     const v2, -0x5ee070a
 

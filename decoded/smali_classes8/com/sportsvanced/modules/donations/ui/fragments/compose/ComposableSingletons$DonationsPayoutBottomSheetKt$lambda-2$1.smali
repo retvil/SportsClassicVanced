@@ -124,7 +124,7 @@
 
     const/4 p1, -0x1
 
-    const-string v0, "ru.sports.modules.donations.ui.fragments.compose.ComposableSingletons$DonationsPayoutBottomSheetKt.lambda-2.<anonymous> (DonationsPayoutBottomSheet.kt:96)"
+    const-string v0, "com.sportsvanced.modules.donations.ui.fragments.compose.ComposableSingletons$DonationsPayoutBottomSheetKt.lambda-2.<anonymous> (DonationsPayoutBottomSheet.kt:96)"
 
     const v1, -0x70e6c3c0
 

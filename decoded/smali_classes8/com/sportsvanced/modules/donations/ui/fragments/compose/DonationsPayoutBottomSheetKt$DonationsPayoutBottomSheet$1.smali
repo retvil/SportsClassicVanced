@@ -191,7 +191,7 @@
 
     const/4 v4, -0x1
 
-    const-string v5, "ru.sports.modules.donations.ui.fragments.compose.DonationsPayoutBottomSheet.<anonymous> (DonationsPayoutBottomSheet.kt:43)"
+    const-string v5, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsPayoutBottomSheet.<anonymous> (DonationsPayoutBottomSheet.kt:43)"
 
     const v6, 0x4bed84b0    # 3.1132E7f
 

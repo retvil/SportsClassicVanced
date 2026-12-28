@@ -172,7 +172,7 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v1, "ru.sports.RoundedBitmapTransformation.1"
+    const-string v1, "com.sportsvanced.RoundedBitmapTransformation.1"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 

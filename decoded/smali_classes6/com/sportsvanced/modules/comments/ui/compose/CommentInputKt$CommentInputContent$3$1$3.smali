@@ -160,7 +160,7 @@
 
     const/4 v0, -0x1
 
-    const-string v2, "ru.sports.modules.comments.ui.compose.CommentInputContent.<anonymous>.<anonymous>.<anonymous> (CommentInput.kt:343)"
+    const-string v2, "com.sportsvanced.modules.comments.ui.compose.CommentInputContent.<anonymous>.<anonymous>.<anonymous> (CommentInput.kt:343)"
 
     const v3, -0x58dbe78f
 

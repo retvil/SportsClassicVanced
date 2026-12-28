@@ -110,7 +110,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.dev.ui.fragments.AdsLogFragment.onCreateView.<anonymous>.<anonymous>.<anonymous> (AdsLogFragment.kt:28)"
+    const-string v1, "com.sportsvanced.modules.dev.ui.fragments.AdsLogFragment.onCreateView.<anonymous>.<anonymous>.<anonymous> (AdsLogFragment.kt:28)"
 
     const v2, -0x7aeacc79
 

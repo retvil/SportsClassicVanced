@@ -123,7 +123,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.comments.ui.compose.ComposableSingletons$CommentInputKt.lambda-2.<anonymous> (CommentInput.kt:377)"
+    const-string v1, "com.sportsvanced.modules.comments.ui.compose.ComposableSingletons$CommentInputKt.lambda-2.<anonymous> (CommentInput.kt:377)"
 
     const v2, -0x3e863a9e
 

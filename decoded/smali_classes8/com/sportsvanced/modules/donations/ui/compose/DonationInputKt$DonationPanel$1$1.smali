@@ -130,7 +130,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.donations.ui.compose.DonationPanel.<anonymous>.<anonymous> (DonationInput.kt:54)"
+    const-string v1, "com.sportsvanced.modules.donations.ui.compose.DonationPanel.<anonymous>.<anonymous> (DonationInput.kt:54)"
 
     const v2, -0x40d51518
 

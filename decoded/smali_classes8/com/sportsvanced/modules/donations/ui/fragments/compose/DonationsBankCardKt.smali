@@ -240,7 +240,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.fragments.compose.DonationsBankCard (DonationsBankCard.kt:36)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsBankCard (DonationsBankCard.kt:36)"
 
     .line 37
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -576,7 +576,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.fragments.compose.DonationsEmptyCard (DonationsBankCard.kt:95)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsEmptyCard (DonationsBankCard.kt:95)"
 
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -1051,7 +1051,7 @@
 
     const/4 v2, -0x1
 
-    const-string v4, "ru.sports.modules.donations.ui.fragments.compose.DonationsLinkedCard (DonationsBankCard.kt:57)"
+    const-string v4, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsLinkedCard (DonationsBankCard.kt:57)"
 
     invoke-static {v1, v12, v2, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

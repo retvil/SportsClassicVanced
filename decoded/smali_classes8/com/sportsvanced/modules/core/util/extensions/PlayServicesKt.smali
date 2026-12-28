@@ -1,4 +1,4 @@
-.class public final Lru/sports/modules/core/util/extensions/PlayServicesKt;
+.class public final Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt;
 .super Ljava/lang/Object;
 .source "playServices.kt"
 
@@ -42,9 +42,9 @@
     invoke-virtual {v0}, Lkotlinx/coroutines/CancellableContinuationImpl;->initCancellability()V
 
     .line 9
-    new-instance v1, Lru/sports/modules/core/util/extensions/PlayServicesKt$await$2$1;
+    new-instance v1, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$await$2$1;
 
-    invoke-direct {v1, v0}, Lru/sports/modules/core/util/extensions/PlayServicesKt$await$2$1;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
+    invoke-direct {v1, v0}, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$await$2$1;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/tasks/Task;->addOnCompleteListener(Lcom/google/android/gms/tasks/OnCompleteListener;)Lcom/google/android/gms/tasks/Task;
 
@@ -96,20 +96,20 @@
     invoke-virtual {v0}, Lkotlinx/coroutines/CancellableContinuationImpl;->initCancellability()V
 
     .line 15
-    new-instance v1, Lru/sports/modules/core/util/extensions/PlayServicesKt$awaitResult$2$1;
+    new-instance v1, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$awaitResult$2$1;
 
-    invoke-direct {v1, v0}, Lru/sports/modules/core/util/extensions/PlayServicesKt$awaitResult$2$1;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
+    invoke-direct {v1, v0}, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$awaitResult$2$1;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
 
-    new-instance v2, Lru/sports/modules/core/util/extensions/PlayServicesKt$sam$com_google_android_gms_tasks_OnSuccessListener$0;
+    new-instance v2, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$sam$com_google_android_gms_tasks_OnSuccessListener$0;
 
-    invoke-direct {v2, v1}, Lru/sports/modules/core/util/extensions/PlayServicesKt$sam$com_google_android_gms_tasks_OnSuccessListener$0;-><init>(Lkotlin/jvm/functions/Function1;)V
+    invoke-direct {v2, v1}, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$sam$com_google_android_gms_tasks_OnSuccessListener$0;-><init>(Lkotlin/jvm/functions/Function1;)V
 
     invoke-virtual {p0, v2}, Lcom/google/android/gms/tasks/Task;->addOnSuccessListener(Lcom/google/android/gms/tasks/OnSuccessListener;)Lcom/google/android/gms/tasks/Task;
 
     .line 18
-    new-instance v1, Lru/sports/modules/core/util/extensions/PlayServicesKt$awaitResult$2$2;
+    new-instance v1, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$awaitResult$2$2;
 
-    invoke-direct {v1, v0}, Lru/sports/modules/core/util/extensions/PlayServicesKt$awaitResult$2$2;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
+    invoke-direct {v1, v0}, Lcom/sportsvanced/modules/core/util/extensions/PlayServicesKt$awaitResult$2$2;-><init>(Lkotlinx/coroutines/CancellableContinuation;)V
 
     invoke-virtual {p0, v1}, Lcom/google/android/gms/tasks/Task;->addOnFailureListener(Lcom/google/android/gms/tasks/OnFailureListener;)Lcom/google/android/gms/tasks/Task;
 

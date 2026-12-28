@@ -61,7 +61,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.theme.SportsTheme.<get-colors> (Themes.kt:33)"
+    const-string v2, "com.sportsvanced.modules.compose.theme.SportsTheme.<get-colors> (Themes.kt:33)"
 
     .line 34
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -110,7 +110,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.theme.SportsTheme.<get-shapes> (Themes.kt:41)"
+    const-string v2, "com.sportsvanced.modules.compose.theme.SportsTheme.<get-shapes> (Themes.kt:41)"
 
     .line 42
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -159,7 +159,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.theme.SportsTheme.<get-typography> (Themes.kt:37)"
+    const-string v2, "com.sportsvanced.modules.compose.theme.SportsTheme.<get-typography> (Themes.kt:37)"
 
     .line 38
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

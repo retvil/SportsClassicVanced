@@ -661,7 +661,7 @@
 
     move-result-object v0
 
-    const-string v1, "ru.sports"
+    const-string v1, "com.sportsvanced"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
 

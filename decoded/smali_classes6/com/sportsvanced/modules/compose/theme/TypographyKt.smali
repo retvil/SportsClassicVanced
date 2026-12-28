@@ -565,7 +565,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.theme.getTypography (Typography.kt:35)"
+    const-string v2, "com.sportsvanced.modules.compose.theme.getTypography (Typography.kt:35)"
 
     .line 36
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

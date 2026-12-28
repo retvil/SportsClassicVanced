@@ -303,7 +303,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.SportsToolbar (SportsToolbar.kt:19)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.SportsToolbar (SportsToolbar.kt:19)"
 
     .line 20
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -669,7 +669,7 @@
 
     const/4 v6, -0x1
 
-    const-string v7, "ru.sports.modules.compose.widget.SportsToolbar (SportsToolbar.kt:38)"
+    const-string v7, "com.sportsvanced.modules.compose.widget.SportsToolbar (SportsToolbar.kt:38)"
 
     .line 39
     invoke-static {v0, v3, v6, v7}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

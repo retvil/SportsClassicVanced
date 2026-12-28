@@ -39,7 +39,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.utils.extensions.rememberLastNonNullValue (state.kt:5)"
+    const-string v2, "com.sportsvanced.modules.compose.utils.extensions.rememberLastNonNullValue (state.kt:5)"
 
     .line 6
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

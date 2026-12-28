@@ -43,7 +43,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.donations.ui.compose.rememberDonationInputState (DonationInputState.kt:10)"
+    const-string v2, "com.sportsvanced.modules.donations.ui.compose.rememberDonationInputState (DonationInputState.kt:10)"
 
     .line 11
     invoke-static {v0, p3, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

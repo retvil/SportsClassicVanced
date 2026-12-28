@@ -126,7 +126,7 @@
 
     const/4 p1, -0x1
 
-    const-string v0, "ru.sports.modules.donations.ui.fragments.compose.ComposableSingletons$DonationsBankCardKt.lambda-1.<anonymous> (DonationsBankCard.kt:84)"
+    const-string v0, "com.sportsvanced.modules.donations.ui.fragments.compose.ComposableSingletons$DonationsBankCardKt.lambda-1.<anonymous> (DonationsBankCard.kt:84)"
 
     const v1, -0x1f1e3153
 

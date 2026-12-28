@@ -91,7 +91,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.widget.SportsProgress (SportsProgress.kt:8)"
+    const-string v2, "com.sportsvanced.modules.compose.widget.SportsProgress (SportsProgress.kt:8)"
 
     invoke-static {v0, v3, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

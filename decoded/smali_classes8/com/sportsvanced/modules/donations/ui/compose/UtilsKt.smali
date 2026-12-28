@@ -31,7 +31,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.donations.ui.compose.<get-payoutBorderColor> (utils.kt:12)"
+    const-string v2, "com.sportsvanced.modules.donations.ui.compose.<get-payoutBorderColor> (utils.kt:12)"
 
     .line 13
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -88,7 +88,7 @@
 
     const/4 p4, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.compose.payoutBorder (utils.kt:15)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.compose.payoutBorder (utils.kt:15)"
 
     invoke-static {v0, p3, p4, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

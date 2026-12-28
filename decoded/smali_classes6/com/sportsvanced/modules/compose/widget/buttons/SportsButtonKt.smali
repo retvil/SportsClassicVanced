@@ -908,7 +908,7 @@
 
     if-eqz v1, :cond_32
 
-    const-string v1, "ru.sports.modules.compose.widget.buttons.SportsButton (SportsButton.kt:34)"
+    const-string v1, "com.sportsvanced.modules.compose.widget.buttons.SportsButton (SportsButton.kt:34)"
 
     move/from16 v2, v32
 

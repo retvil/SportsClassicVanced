@@ -72,3 +72,19 @@
     Play Services crash is expected on emulator without GMS; real device would proceed.
 
   Size: 39.1 MB (unchanged from pre-rebrand).
+
+2026-12-26: FINAL - commit 97265c859.
+  App label: 'Спорт ТМ Classic' in values/strings.xml.
+  Manifest: removed Yandex AdActivity, MobileAdsInitProvider, AdMobIntegrityCheckProvider,
+  AppLovinInitProvider, MyTargetContentProvider, MBridge activities, ad meta-data.
+  PlayServicesKt restored to original - emulator GMS limitation confirmed.
+  APK: 39.1 MB, package com.sportsvanced, signed v1+v2+v3.
+  Git: 5 commits total.
+
+2026-12-28: CRASH FIXED - app runs on WSA-Next (Android 15 + GMS) through onboarding.
+  Root causes (all rebrand side-effects):
+  1) SportsApplication.isMainProcess() compared process name to literal 'ru.sports' -> after rebrand false -> main-process init skipped -> CrashlyticsLogger adapter null -> NPE. Fixed 122 smali files with 'ru.sports string literals -> 'com.sportsvanced.
+  2) GeneratedDatabaseHolder (DBFlow) -> modules/core/storage/IntegerArrayConverter (wrong) -> NoClassDefFoundError in SportsApplication.onCreate -> FlowManager.init failed. Fixed to modules/storage/.
+  3) SportsDatabaseSportsDatabase_Database refs com/sportsvanced/storage/... (missing 'modules') -> fixed to modules/storage/...
+  Verified on WSA-Next (Android 15): Splash2Activity -> NewTourActivity onboarding -> click ДАЛЕЕ -> second screen. No crash, no class errors.
+  Screenshots: wsa-screen-3.png, wsa-screen-4.png. Memory: apktool needs -Xmx3g; stop WSA and stale rg before build.

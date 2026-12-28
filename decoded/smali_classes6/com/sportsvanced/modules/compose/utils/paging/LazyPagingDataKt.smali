@@ -211,7 +211,7 @@
 
     const/4 p1, -0x1
 
-    const-string p4, "ru.sports.modules.compose.utils.paging.observe (LazyPagingData.kt:77)"
+    const-string p4, "com.sportsvanced.modules.compose.utils.paging.observe (LazyPagingData.kt:77)"
 
     invoke-static {v0, p3, p1, p4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

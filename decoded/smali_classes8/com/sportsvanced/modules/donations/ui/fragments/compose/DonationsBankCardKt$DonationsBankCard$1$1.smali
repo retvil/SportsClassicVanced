@@ -163,7 +163,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.donations.ui.fragments.compose.DonationsBankCard.<anonymous>.<anonymous> (DonationsBankCard.kt:44)"
+    const-string v1, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsBankCard.<anonymous>.<anonymous> (DonationsBankCard.kt:44)"
 
     const v2, -0x7ff8fcf7
 

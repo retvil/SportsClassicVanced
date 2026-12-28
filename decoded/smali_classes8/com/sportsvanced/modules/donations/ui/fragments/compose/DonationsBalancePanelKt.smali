@@ -198,7 +198,7 @@
 
     const/4 v6, -0x1
 
-    const-string v7, "ru.sports.modules.donations.ui.fragments.compose.DonationsBalancePanel (DonationsBalancePanel.kt:30)"
+    const-string v7, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsBalancePanel (DonationsBalancePanel.kt:30)"
 
     .line 31
     invoke-static {v0, v5, v6, v7}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

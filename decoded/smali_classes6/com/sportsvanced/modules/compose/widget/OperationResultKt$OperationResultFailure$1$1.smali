@@ -113,7 +113,7 @@
 
     const/4 p1, -0x1
 
-    const-string v0, "ru.sports.modules.compose.widget.OperationResultFailure.<anonymous>.<anonymous> (OperationResult.kt:65)"
+    const-string v0, "com.sportsvanced.modules.compose.widget.OperationResultFailure.<anonymous>.<anonymous> (OperationResult.kt:65)"
 
     const v1, 0x385a9d90
 

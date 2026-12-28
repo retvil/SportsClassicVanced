@@ -75,7 +75,7 @@
 
     const/16 v16, 0x0
 
-    const-string v17, "ru.sports"
+    const-string v17, "com.sportsvanced"
 
     const-string v18, "sports-app"
 
@@ -139,7 +139,7 @@
 
     const-string v48, "7612cabf0907accd0514"
 
-    const-string v49, "ru.sports.NOTIFICATION_DELETE"
+    const-string v49, "com.sportsvanced.NOTIFICATION_DELETE"
 
     const/4 v1, 0x2
 

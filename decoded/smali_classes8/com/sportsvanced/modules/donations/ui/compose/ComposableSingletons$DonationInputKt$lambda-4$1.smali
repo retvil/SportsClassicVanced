@@ -119,7 +119,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.donations.ui.compose.ComposableSingletons$DonationInputKt.lambda-4.<anonymous> (DonationInput.kt:282)"
+    const-string v1, "com.sportsvanced.modules.donations.ui.compose.ComposableSingletons$DonationInputKt.lambda-4.<anonymous> (DonationInput.kt:282)"
 
     const v2, -0x69a9dac7
 

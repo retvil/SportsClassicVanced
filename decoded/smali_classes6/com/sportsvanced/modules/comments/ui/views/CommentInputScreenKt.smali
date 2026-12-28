@@ -80,7 +80,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.comments.ui.views.CommentInputScreen (CommentInputScreen.kt:33)"
+    const-string v3, "com.sportsvanced.modules.comments.ui.views.CommentInputScreen (CommentInputScreen.kt:33)"
 
     invoke-static {v0, v15, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -628,7 +628,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.comments.ui.views.CommentInputScreenContent (CommentInputScreen.kt:75)"
+    const-string v3, "com.sportsvanced.modules.comments.ui.views.CommentInputScreenContent (CommentInputScreen.kt:75)"
 
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

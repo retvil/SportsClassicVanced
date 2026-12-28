@@ -192,7 +192,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.buttons.SportsButton.<anonymous> (SportsButton.kt:37)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.buttons.SportsButton.<anonymous> (SportsButton.kt:37)"
 
     const v4, -0x50954ae2
 

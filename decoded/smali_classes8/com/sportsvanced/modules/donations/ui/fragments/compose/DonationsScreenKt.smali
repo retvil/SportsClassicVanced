@@ -124,7 +124,7 @@
 
     const/4 v4, -0x1
 
-    const-string v5, "ru.sports.modules.donations.ui.fragments.compose.DonationsReadyContent (DonationsScreen.kt:210)"
+    const-string v5, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsReadyContent (DonationsScreen.kt:210)"
 
     invoke-static {v3, v12, v4, v5}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -884,7 +884,7 @@
 
     const/4 v6, -0x1
 
-    const-string v7, "ru.sports.modules.donations.ui.fragments.compose.DonationsScaffoldContent (DonationsScreen.kt:174)"
+    const-string v7, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsScaffoldContent (DonationsScreen.kt:174)"
 
     .line 175
     invoke-static {v0, v5, v6, v7}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1070,7 +1070,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.fragments.compose.DonationsScreen (DonationsScreen.kt:69)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsScreen (DonationsScreen.kt:69)"
 
     move/from16 v9, p7
 
@@ -1450,7 +1450,7 @@
 
     const/4 v6, -0x1
 
-    const-string v8, "ru.sports.modules.donations.ui.fragments.compose.DonationsScreenContent (DonationsScreen.kt:97)"
+    const-string v8, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsScreenContent (DonationsScreen.kt:97)"
 
     invoke-static {v4, v5, v6, v8}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -1810,7 +1810,7 @@
 
     const/4 v2, -0x1
 
-    const-string v4, "ru.sports.modules.donations.ui.fragments.compose.SectionTitle (DonationsScreen.kt:268)"
+    const-string v4, "com.sportsvanced.modules.donations.ui.fragments.compose.SectionTitle (DonationsScreen.kt:268)"
 
     invoke-static {v1, v14, v2, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

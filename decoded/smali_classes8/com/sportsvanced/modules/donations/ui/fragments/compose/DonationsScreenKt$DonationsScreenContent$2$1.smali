@@ -108,7 +108,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.donations.ui.fragments.compose.DonationsScreenContent.<anonymous>.<anonymous> (DonationsScreen.kt:126)"
+    const-string v1, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsScreenContent.<anonymous>.<anonymous> (DonationsScreen.kt:126)"
 
     const v2, -0x2b849976
 

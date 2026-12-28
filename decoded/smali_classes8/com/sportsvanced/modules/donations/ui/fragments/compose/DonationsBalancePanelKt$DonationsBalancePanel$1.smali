@@ -144,7 +144,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.fragments.compose.DonationsBalancePanel.<anonymous> (DonationsBalancePanel.kt:32)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsBalancePanel.<anonymous> (DonationsBalancePanel.kt:32)"
 
     const v4, 0x4ce6a42b    # 1.20922456E8f
 

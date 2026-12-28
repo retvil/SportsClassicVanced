@@ -202,7 +202,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.fragments.compose.DonationsPayoutBottomSheet (DonationsPayoutBottomSheet.kt:41)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsPayoutBottomSheet (DonationsPayoutBottomSheet.kt:41)"
 
     .line 42
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -473,7 +473,7 @@
 
     const/4 v6, -0x1
 
-    const-string v7, "ru.sports.modules.donations.ui.fragments.compose.DonationsPayoutDetailsBlock (DonationsPayoutBottomSheet.kt:131)"
+    const-string v7, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsPayoutDetailsBlock (DonationsPayoutBottomSheet.kt:131)"
 
     .line 132
     invoke-static {v0, v5, v6, v7}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -881,7 +881,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.donations.ui.fragments.compose.DonationsPayoutDetailsDivider (DonationsPayoutBottomSheet.kt:197)"
+    const-string v2, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsPayoutDetailsDivider (DonationsPayoutBottomSheet.kt:197)"
 
     invoke-static {v0, p1, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -1244,7 +1244,7 @@
 
     const/4 v7, -0x1
 
-    const-string v8, "ru.sports.modules.donations.ui.fragments.compose.DonationsPayoutDetailsRow (DonationsPayoutBottomSheet.kt:173)"
+    const-string v8, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsPayoutDetailsRow (DonationsPayoutBottomSheet.kt:173)"
 
     .line 174
     invoke-static {v0, v15, v7, v8}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

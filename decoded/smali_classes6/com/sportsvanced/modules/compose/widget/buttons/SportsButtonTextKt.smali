@@ -364,7 +364,7 @@
 
     const/4 v8, -0x1
 
-    const-string v10, "ru.sports.modules.compose.widget.buttons.SportsButtonText (SportsButtonText.kt:17)"
+    const-string v10, "com.sportsvanced.modules.compose.widget.buttons.SportsButtonText (SportsButtonText.kt:17)"
 
     .line 18
     invoke-static {v0, v9, v8, v10}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

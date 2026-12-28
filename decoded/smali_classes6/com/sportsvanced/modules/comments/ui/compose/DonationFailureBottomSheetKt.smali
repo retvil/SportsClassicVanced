@@ -282,7 +282,7 @@
 
     const/4 v8, -0x1
 
-    const-string v9, "ru.sports.modules.comments.ui.compose.DonationErrorBottomSheetContent (DonationFailureBottomSheet.kt:30)"
+    const-string v9, "com.sportsvanced.modules.comments.ui.compose.DonationErrorBottomSheetContent (DonationFailureBottomSheet.kt:30)"
 
     .line 31
     invoke-static {v0, v7, v8, v9}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

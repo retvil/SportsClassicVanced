@@ -486,7 +486,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "ru.sports.CircleTransformation.3"
+    const-string v6, "com.sportsvanced.CircleTransformation.3"
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

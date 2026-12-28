@@ -312,7 +312,7 @@
 
     const/4 v7, -0x1
 
-    const-string v8, "ru.sports.modules.compose.widget.SportsBottomSheetContainer (SportsBottomSheetContent.kt:26)"
+    const-string v8, "com.sportsvanced.modules.compose.widget.SportsBottomSheetContainer (SportsBottomSheetContent.kt:26)"
 
     .line 27
     invoke-static {v0, v6, v7, v8}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

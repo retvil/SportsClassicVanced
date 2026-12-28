@@ -150,7 +150,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.compose.widget.SportsBottomSheetContainer.<anonymous> (SportsBottomSheetContent.kt:28)"
+    const-string v1, "com.sportsvanced.modules.compose.widget.SportsBottomSheetContainer.<anonymous> (SportsBottomSheetContent.kt:28)"
 
     const v2, -0x44cbd6f
 

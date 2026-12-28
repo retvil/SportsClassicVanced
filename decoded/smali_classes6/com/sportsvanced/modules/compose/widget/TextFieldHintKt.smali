@@ -163,7 +163,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.TextFieldHint (TextFieldHint.kt:14)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.TextFieldHint (TextFieldHint.kt:14)"
 
     .line 15
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

@@ -120,7 +120,7 @@
 
     const/4 p1, -0x1
 
-    const-string p2, "ru.sports.modules.compose.widget.ComposableSingletons$SportsToolbarKt.lambda-1.<anonymous> (SportsToolbar.kt:18)"
+    const-string p2, "com.sportsvanced.modules.compose.widget.ComposableSingletons$SportsToolbarKt.lambda-1.<anonymous> (SportsToolbar.kt:18)"
 
     const v0, -0x278c6499
 

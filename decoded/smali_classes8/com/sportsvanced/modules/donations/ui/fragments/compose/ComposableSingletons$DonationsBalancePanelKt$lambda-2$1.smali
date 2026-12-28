@@ -119,7 +119,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.donations.ui.fragments.compose.ComposableSingletons$DonationsBalancePanelKt.lambda-2.<anonymous> (DonationsBalancePanel.kt:75)"
+    const-string v1, "com.sportsvanced.modules.donations.ui.fragments.compose.ComposableSingletons$DonationsBalancePanelKt.lambda-2.<anonymous> (DonationsBalancePanel.kt:75)"
 
     const v2, 0x4b9a85b1    # 2.0253538E7f
 

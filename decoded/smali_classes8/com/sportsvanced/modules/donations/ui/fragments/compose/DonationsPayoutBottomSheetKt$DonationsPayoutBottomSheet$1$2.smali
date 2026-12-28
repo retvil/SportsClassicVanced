@@ -146,7 +146,7 @@
 
     const v0, 0x240bd200
 
-    const-string v3, "ru.sports.modules.donations.ui.fragments.compose.DonationsPayoutBottomSheet.<anonymous>.<anonymous> (DonationsPayoutBottomSheet.kt:104)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationsPayoutBottomSheet.<anonymous>.<anonymous> (DonationsPayoutBottomSheet.kt:104)"
 
     invoke-static {v0, p3, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

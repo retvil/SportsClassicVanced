@@ -124,7 +124,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.compose.theme.SportsTheme.<anonymous>.<anonymous> (Themes.kt:25)"
+    const-string v1, "com.sportsvanced.modules.compose.theme.SportsTheme.<anonymous>.<anonymous> (Themes.kt:25)"
 
     const v2, -0x325fd918    # -3.3586304E8f
 

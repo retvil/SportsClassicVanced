@@ -338,7 +338,7 @@
 
     const/4 v4, -0x1
 
-    const-string v5, "ru.sports.modules.compose.widget.Crossfade (Crossfade.kt:22)"
+    const-string v5, "com.sportsvanced.modules.compose.widget.Crossfade (Crossfade.kt:22)"
 
     .line 23
     invoke-static {v0, v2, v4, v5}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

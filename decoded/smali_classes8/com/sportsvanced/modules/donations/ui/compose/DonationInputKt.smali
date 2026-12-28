@@ -221,7 +221,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.compose.DonationAttachment (DonationInput.kt:125)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.compose.DonationAttachment (DonationInput.kt:125)"
 
     .line 126
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -581,7 +581,7 @@
 
     const/4 v8, -0x1
 
-    const-string v9, "ru.sports.modules.donations.ui.compose.DonationChangeButton (DonationInput.kt:255)"
+    const-string v9, "com.sportsvanced.modules.donations.ui.compose.DonationChangeButton (DonationInput.kt:255)"
 
     .line 256
     invoke-static {v0, v4, v8, v9}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -892,7 +892,7 @@
 
     const/4 v8, -0x1
 
-    const-string v12, "ru.sports.modules.donations.ui.compose.DonationContainer (DonationInput.kt:148)"
+    const-string v12, "com.sportsvanced.modules.donations.ui.compose.DonationContainer (DonationInput.kt:148)"
 
     .line 149
     invoke-static {v0, v7, v8, v12}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1398,7 +1398,7 @@
 
     const/4 v3, -0x1
 
-    const-string v4, "ru.sports.modules.donations.ui.compose.DonationInput (DonationInput.kt:86)"
+    const-string v4, "com.sportsvanced.modules.donations.ui.compose.DonationInput (DonationInput.kt:86)"
 
     .line 87
     invoke-static {v0, v1, v3, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1720,7 +1720,7 @@
 
     const/4 v3, -0x1
 
-    const-string v5, "ru.sports.modules.donations.ui.compose.DonationPanel (DonationInput.kt:45)"
+    const-string v5, "com.sportsvanced.modules.donations.ui.compose.DonationPanel (DonationInput.kt:45)"
 
     .line 46
     invoke-static {v0, v14, v3, v5}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -2207,7 +2207,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.donations.ui.compose.DonationText (DonationInput.kt:173)"
+    const-string v3, "com.sportsvanced.modules.donations.ui.compose.DonationText (DonationInput.kt:173)"
 
     .line 174
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -2430,7 +2430,7 @@
 
     const/4 v8, -0x1
 
-    const-string v9, "ru.sports.modules.donations.ui.compose.DonationTextField (DonationInput.kt:208)"
+    const-string v9, "com.sportsvanced.modules.donations.ui.compose.DonationTextField (DonationInput.kt:208)"
 
     .line 209
     invoke-static {v3, v5, v8, v9}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

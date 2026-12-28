@@ -221,7 +221,7 @@
 
     const/4 v3, -0x1
 
-    const-string v4, "ru.sports.modules.comments.ui.compose.DonationErrorBottomSheetContent.<anonymous> (DonationFailureBottomSheet.kt:32)"
+    const-string v4, "com.sportsvanced.modules.comments.ui.compose.DonationErrorBottomSheetContent.<anonymous> (DonationFailureBottomSheet.kt:32)"
 
     const v5, -0x78da2011
 

@@ -37,7 +37,7 @@
 
     const/4 p3, -0x1
 
-    const-string v2, "ru.sports.modules.comments.ui.compose.rememberCommentInputState (CommentInputState.kt:16)"
+    const-string v2, "com.sportsvanced.modules.comments.ui.compose.rememberCommentInputState (CommentInputState.kt:16)"
 
     .line 17
     invoke-static {v0, p2, p3, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

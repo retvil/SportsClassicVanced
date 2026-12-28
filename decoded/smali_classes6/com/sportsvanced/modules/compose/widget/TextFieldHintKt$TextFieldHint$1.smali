@@ -116,7 +116,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.TextFieldHint.<anonymous> (TextFieldHint.kt:16)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.TextFieldHint.<anonymous> (TextFieldHint.kt:16)"
 
     const v4, 0x4841671e
 

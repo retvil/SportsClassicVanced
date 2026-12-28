@@ -193,7 +193,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.comments.ui.views.CommentInputScreenLayout.Content.<anonymous>.<anonymous> (CommentInputScreenLayout.kt:40)"
+    const-string v1, "com.sportsvanced.modules.comments.ui.views.CommentInputScreenLayout.Content.<anonymous>.<anonymous> (CommentInputScreenLayout.kt:40)"
 
     const v2, -0x4b0aac22
 

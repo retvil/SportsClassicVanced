@@ -80,7 +80,7 @@
 
     const/4 v3, -0x1
 
-    const-string v4, "ru.sports.modules.donations.ui.fragments.compose.DonationEntry (DonationEntry.kt:27)"
+    const-string v4, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationEntry (DonationEntry.kt:27)"
 
     move/from16 v13, p4
 
@@ -414,7 +414,7 @@
 
     const/4 v6, -0x1
 
-    const-string v8, "ru.sports.modules.donations.ui.fragments.compose.DonationValue (DonationEntry.kt:68)"
+    const-string v8, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationValue (DonationEntry.kt:68)"
 
     .line 69
     invoke-static {v0, v5, v6, v8}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

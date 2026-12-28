@@ -116,7 +116,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.donations.ui.fragments.compose.DonationEntry.<anonymous> (DonationEntry.kt:35)"
+    const-string v2, "com.sportsvanced.modules.donations.ui.fragments.compose.DonationEntry.<anonymous> (DonationEntry.kt:35)"
 
     const v3, 0x5edbd018
 

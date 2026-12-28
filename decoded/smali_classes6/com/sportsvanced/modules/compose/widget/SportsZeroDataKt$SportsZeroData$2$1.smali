@@ -106,7 +106,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.compose.widget.SportsZeroData.<anonymous>.<anonymous> (SportsZeroData.kt:28)"
+    const-string v1, "com.sportsvanced.modules.compose.widget.SportsZeroData.<anonymous>.<anonymous> (SportsZeroData.kt:28)"
 
     const v2, 0x11471cc8
 

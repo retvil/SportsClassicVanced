@@ -421,7 +421,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.comments.ui.compose.CommentInput (CommentInput.kt:63)"
+    const-string v3, "com.sportsvanced.modules.comments.ui.compose.CommentInput (CommentInput.kt:63)"
 
     .line 64
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -735,7 +735,7 @@
 
     const/4 v5, -0x1
 
-    const-string v6, "ru.sports.modules.comments.ui.compose.CommentInputContent (CommentInput.kt:302)"
+    const-string v6, "com.sportsvanced.modules.comments.ui.compose.CommentInputContent (CommentInput.kt:302)"
 
     .line 303
     invoke-static {v0, v14, v5, v6}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1761,7 +1761,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.comments.ui.compose.CommentInputMainPanel (CommentInput.kt:225)"
+    const-string v3, "com.sportsvanced.modules.comments.ui.compose.CommentInputMainPanel (CommentInput.kt:225)"
 
     .line 226
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -2172,7 +2172,7 @@
 
     const/4 v3, -0x1
 
-    const-string v4, "ru.sports.modules.comments.ui.compose.CommentInputSendButton (CommentInput.kt:372)"
+    const-string v4, "com.sportsvanced.modules.comments.ui.compose.CommentInputSendButton (CommentInput.kt:372)"
 
     .line 373
     invoke-static {v0, v1, v3, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -2359,7 +2359,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.comments.ui.compose.CommentOption (CommentInput.kt:271)"
+    const-string v3, "com.sportsvanced.modules.comments.ui.compose.CommentOption (CommentInput.kt:271)"
 
     .line 272
     invoke-static {v0, v7, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -2582,7 +2582,7 @@
 
     const/4 v3, -0x1
 
-    const-string v4, "ru.sports.modules.comments.ui.compose.CommentOptions (CommentInput.kt:248)"
+    const-string v4, "com.sportsvanced.modules.comments.ui.compose.CommentOptions (CommentInput.kt:248)"
 
     .line 249
     invoke-static {v0, v1, v3, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -3009,7 +3009,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.comments.ui.compose.RelatedCommentPanel (CommentInput.kt:140)"
+    const-string v3, "com.sportsvanced.modules.comments.ui.compose.RelatedCommentPanel (CommentInput.kt:140)"
 
     .line 141
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

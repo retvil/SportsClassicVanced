@@ -110,7 +110,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.compose.widget.SportsToolbar.<anonymous> (SportsToolbar.kt:40)"
+    const-string v2, "com.sportsvanced.modules.compose.widget.SportsToolbar.<anonymous> (SportsToolbar.kt:40)"
 
     const v3, 0x19c43718
 

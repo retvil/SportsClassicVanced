@@ -264,7 +264,7 @@
 
     if-eqz v3, :cond_a
 
-    const-string v3, "ru.sports.modules.compose.widget.buttons.SportsTextButton (SportsTextButton.kt:36)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.buttons.SportsTextButton (SportsTextButton.kt:36)"
 
     move/from16 v4, p12
 

@@ -131,7 +131,7 @@
 
     const/4 v5, -0x1
 
-    const-string v6, "ru.sports.modules.dev.ui.fragments.AdsLogEntryCell (AdsLogScreen.kt:58)"
+    const-string v6, "com.sportsvanced.modules.dev.ui.fragments.AdsLogEntryCell (AdsLogScreen.kt:58)"
 
     invoke-static {v2, v3, v5, v6}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -761,7 +761,7 @@
 
     const/4 v1, -0x1
 
-    const-string v2, "ru.sports.modules.dev.ui.fragments.AdsLogScreen (AdsLogScreen.kt:24)"
+    const-string v2, "com.sportsvanced.modules.dev.ui.fragments.AdsLogScreen (AdsLogScreen.kt:24)"
 
     invoke-static {v0, p2, v1, v2}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -901,7 +901,7 @@
 
     const/4 v4, -0x1
 
-    const-string v5, "ru.sports.modules.dev.ui.fragments.AdsLogScreenContent (AdsLogScreen.kt:36)"
+    const-string v5, "com.sportsvanced.modules.dev.ui.fragments.AdsLogScreenContent (AdsLogScreen.kt:36)"
 
     invoke-static {v3, v2, v4, v5}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

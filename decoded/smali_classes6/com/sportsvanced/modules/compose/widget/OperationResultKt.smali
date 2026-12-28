@@ -73,7 +73,7 @@
 
     const/4 v2, -0x1
 
-    const-string v4, "ru.sports.modules.compose.widget.OperationResult (OperationResult.kt:85)"
+    const-string v4, "com.sportsvanced.modules.compose.widget.OperationResult (OperationResult.kt:85)"
 
     .line 86
     invoke-static {v0, v5, v2, v4}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1170,7 +1170,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.OperationResultFailure (OperationResult.kt:55)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.OperationResultFailure (OperationResult.kt:55)"
 
     .line 56
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1514,7 +1514,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.OperationResultSuccess (OperationResult.kt:31)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.OperationResultSuccess (OperationResult.kt:31)"
 
     .line 32
     invoke-static {v0, v1, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V

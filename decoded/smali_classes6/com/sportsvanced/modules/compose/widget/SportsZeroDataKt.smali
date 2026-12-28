@@ -360,7 +360,7 @@
 
     const/4 v8, -0x1
 
-    const-string v9, "ru.sports.modules.compose.widget.SportsZeroData (SportsZeroData.kt:26)"
+    const-string v9, "com.sportsvanced.modules.compose.widget.SportsZeroData (SportsZeroData.kt:26)"
 
     .line 27
     invoke-static {v0, v4, v8, v9}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -819,7 +819,7 @@
 
     const/4 v10, -0x1
 
-    const-string v12, "ru.sports.modules.compose.widget.SportsZeroData (SportsZeroData.kt:49)"
+    const-string v12, "com.sportsvanced.modules.compose.widget.SportsZeroData (SportsZeroData.kt:49)"
 
     .line 50
     invoke-static {v0, v5, v10, v12}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
@@ -1272,7 +1272,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.SportsZeroDataMesage (SportsZeroData.kt:89)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.SportsZeroDataMesage (SportsZeroData.kt:89)"
 
     invoke-static {v1, v14, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 
@@ -1541,7 +1541,7 @@
 
     const/4 v2, -0x1
 
-    const-string v3, "ru.sports.modules.compose.widget.SportsZeroDataTitle (SportsZeroData.kt:79)"
+    const-string v3, "com.sportsvanced.modules.compose.widget.SportsZeroDataTitle (SportsZeroData.kt:79)"
 
     invoke-static {v1, v14, v2, v3}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
 

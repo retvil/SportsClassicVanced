@@ -13,9 +13,9 @@
     .line 25
     iget-object v0, p0, Lcom/raizlabs/android/dbflow/config/DatabaseHolder;->typeConverters:Ljava/util/Map;
 
-    new-instance v1, Lcom/sportsvanced/modules/core/storage/IntegerArrayConverter;
+    new-instance v1, Lcom/sportsvanced/modules/storage/IntegerArrayConverter;
 
-    invoke-direct {v1}, Lcom/sportsvanced/modules/core/storage/IntegerArrayConverter;-><init>()V
+    invoke-direct {v1}, Lcom/sportsvanced/modules/storage/IntegerArrayConverter;-><init>()V
 
     const-class v2, [I
 

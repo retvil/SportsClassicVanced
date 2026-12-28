@@ -167,7 +167,7 @@
 
     const/4 v0, -0x1
 
-    const-string v1, "ru.sports.modules.compose.widget.ComposableSingletons$SportsSimpleTextFieldKt.lambda-2.<anonymous> (SportsSimpleTextField.kt:78)"
+    const-string v1, "com.sportsvanced.modules.compose.widget.ComposableSingletons$SportsSimpleTextFieldKt.lambda-2.<anonymous> (SportsSimpleTextField.kt:78)"
 
     const v2, -0x217e5afd
 
