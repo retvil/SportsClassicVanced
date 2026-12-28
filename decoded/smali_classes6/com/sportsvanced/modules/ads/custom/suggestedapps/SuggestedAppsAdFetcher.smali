@@ -87,43 +87,9 @@
 
 # virtual methods
 .method public fetch(I)Z
-    .locals 3
+    .locals 1
 
-    .line 27
-    iget-object v0, p0, Lcom/sportsvanced/modules/ads/custom/suggestedapps/SuggestedAppsAdFetcher;->context:Landroid/content/Context;
-
-    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/sportsvanced/modules/ads/databinding/AdSuggestedAppsBinding;->inflate(Landroid/view/LayoutInflater;)Lcom/sportsvanced/modules/ads/databinding/AdSuggestedAppsBinding;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/ads/databinding/AdSuggestedAppsBinding;->getRoot()Lcom/appnext/nativeads/designed_native_ads/views/AppnextDesignedNativeAdView;
-
-    move-result-object v0
-
-    const-string v1, "getRoot(...)"
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 29
-    iget-object v1, p0, Lcom/sportsvanced/modules/ads/custom/suggestedapps/SuggestedAppsAdFetcher;->appConfig:Lcom/sportsvanced/modules/core/config/app/ApplicationConfig;
-
-    invoke-virtual {v1}, Lcom/sportsvanced/modules/core/config/app/ApplicationConfig;->getAppnextSuggestedAppsPlacementId()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 30
-    new-instance v2, Lcom/sportsvanced/modules/ads/custom/suggestedapps/SuggestedAppsAdFetcher$fetch$1;
-
-    invoke-direct {v2, v0, p0, p1}, Lcom/sportsvanced/modules/ads/custom/suggestedapps/SuggestedAppsAdFetcher$fetch$1;-><init>(Lcom/appnext/nativeads/designed_native_ads/views/AppnextDesignedNativeAdView;Lcom/sportsvanced/modules/ads/custom/suggestedapps/SuggestedAppsAdFetcher;I)V
-
-    .line 28
-    invoke-virtual {v0, v1, v2}, Lcom/appnext/nativeads/designed_native_ads/views/AppnextDesignedNativeAdView;->load(Ljava/lang/String;Lcom/appnext/nativeads/designed_native_ads/interfaces/AppnextDesignedNativeAdViewCallbacks;)V
-
-    const/4 p1, 0x1
+    const/4 p1, 0x0
 
     return p1
 .end method

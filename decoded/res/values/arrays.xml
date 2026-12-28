@@ -409,4 +409,28 @@
         <item>21</item>
         <item>22</item>
     </integer-array>
+    <string-array name="fork_font_entries">
+        <item>Как в оригинале</item>
+        <item>Системный sans-serif</item>
+        <item>Serif</item>
+        <item>Monospace</item>
+        <item>Сжатый sans-serif</item>
+    </string-array>
+    <string-array name="fork_font_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="fork_image_quality_entries">
+        <item>Высокое</item>
+        <item>Баланс</item>
+        <item>Экономия</item>
+    </string-array>
+    <string-array name="fork_image_quality_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
 </resources>

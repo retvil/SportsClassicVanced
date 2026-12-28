@@ -371,11 +371,43 @@
     .line 129
     invoke-direct {p0, p1, p4}, Lcom/sportsvanced/navigator/ContentNavigatorImpl;->openVideo(Lcom/sportsvanced/modules/feed/ui/items/FeedItem;Lcom/sportsvanced/modules/core/config/IRouter;)V
 
-    :goto_0
-    move v1, v2
+    goto :goto_0
 
     :cond_4
+    invoke-direct {p0, p1, p4}, Lcom/sportsvanced/navigator/ContentNavigatorImpl;->openFeedWebPage(Lcom/sportsvanced/modules/feed/ui/items/FeedItem;Lcom/sportsvanced/modules/core/config/IRouter;)V
+
+    move v1, v2
+
+    :goto_0
     return v1
+.end method
+
+.method private final openFeedWebPage(Lcom/sportsvanced/modules/feed/ui/items/FeedItem;Lcom/sportsvanced/modules/core/config/IRouter;)V
+    .locals 3
+
+    invoke-interface {p2}, Lcom/sportsvanced/modules/core/config/IRouter;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/sportsvanced/navigator/ContentNavigatorImpl;->appConfig:Lcom/sportsvanced/modules/core/config/app/ApplicationConfig;
+
+    invoke-static {v1, p1}, Lcom/sportsvanced/modules/feed/util/FeedHelper;->getVideoUrl(Lcom/sportsvanced/modules/core/config/app/ApplicationConfig;Lcom/sportsvanced/modules/feed/ui/items/FeedItem;)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance v1, Landroid/content/Intent;
+
+    const-class v2, Lcom/sportsvanced/modules/core/ui/activities/WebPageActivity;
+
+    invoke-direct {v1, v0, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v2, "extra_url"
+
+    invoke-virtual {v1, v2, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-interface {p2, v1}, Lcom/sportsvanced/modules/core/config/IRouter;->startActivity(Landroid/content/Intent;)V
+
+    return-void
 .end method
 
 .method private final openVideo(Lcom/sportsvanced/modules/feed/ui/items/FeedItem;Lcom/sportsvanced/modules/core/config/IRouter;)V
@@ -750,6 +782,10 @@
 
     .line 89
     invoke-direct {p0, p2}, Lcom/sportsvanced/navigator/ContentNavigatorImpl;->logOpenError(Lcom/sportsvanced/modules/core/ui/items/Item;)V
+
+    invoke-direct {p0, v0, p1}, Lcom/sportsvanced/navigator/ContentNavigatorImpl;->openFeedWebPage(Lcom/sportsvanced/modules/feed/ui/items/FeedItem;Lcom/sportsvanced/modules/core/config/IRouter;)V
+
+    move v1, v3
 
     goto :goto_0
 

@@ -290,53 +290,7 @@
 .end method
 
 .method private final bindCatfishAd(Lcom/sportsvanced/modules/ads/custom/catfish/CatfishStickerAdModel$CatfishItem;)V
-    .locals 3
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    .line 173
-    :cond_0
-    iget-object v0, p0, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->stickerAdView:Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;
-
-    if-eqz v0, :cond_1
-
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->getBinding()Lcom/sportsvanced/modules/core/databinding/FragmentPagerWithTabsBinding;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/core/databinding/FragmentPagerWithTabsBinding;->getRoot()Landroid/widget/FrameLayout;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->stickerAdView:Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;
-
-    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-
-    .line 174
-    :cond_1
-    iget-object v0, p0, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->catfishAdView:Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;
-
-    if-nez v0, :cond_2
-
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->initCatfishAdView()Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;
-
-    move-result-object v0
-
-    .line 176
-    :cond_2
-    invoke-virtual {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->getImageLoader$sports_feed_release()Lcom/sportsvanced/modules/core/ui/util/ImageLoader;
-
-    move-result-object v1
-
-    .line 177
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/NewsFragment;->getAppLink()Lcom/sportsvanced/modules/core/applinks/core/AppLink;
-
-    move-result-object v2
-
-    .line 174
-    invoke-virtual {v0, p1, v1, v2}, Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;->bind(Lcom/sportsvanced/modules/ads/custom/catfish/CatfishStickerAdModel;Lcom/sportsvanced/modules/core/ui/util/ImageLoader;Lcom/sportsvanced/modules/core/applinks/core/AppLink;)V
+    .locals 0
 
     return-void
 .end method

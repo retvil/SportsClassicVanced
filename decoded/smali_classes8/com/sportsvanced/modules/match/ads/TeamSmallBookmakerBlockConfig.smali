@@ -40,38 +40,7 @@
 .method public final isNeedToShow()Z
     .locals 1
 
-    .line 13
-    iget-object v0, p0, Lcom/sportsvanced/modules/match/ads/TeamSmallBookmakerBlockConfig;->showAd:Lcom/sportsvanced/modules/core/ads/ShowAdHolder;
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/core/ads/ShowAdHolder;->get()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/sportsvanced/modules/match/ads/TeamSmallBookmakerBlockConfig;->funcConfig:Lcom/sportsvanced/modules/core/config/app/FunctionsConfig;
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/core/config/app/FunctionsConfig;->getShowSmallBookmakerBlockInTeamFeed()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/sportsvanced/modules/match/ads/TeamSmallBookmakerBlockConfig;->showAd:Lcom/sportsvanced/modules/core/ads/ShowAdHolder;
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/core/ads/ShowAdHolder;->areBettingAdsAllowed()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method

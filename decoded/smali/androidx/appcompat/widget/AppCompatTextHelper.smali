@@ -377,6 +377,21 @@
     iput v0, p0, Landroidx/appcompat/widget/AppCompatTextHelper;->mStyle:I
 
     .line 361
+    invoke-static {p1, v0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->getTypeface(Landroid/content/Context;I)Landroid/graphics/Typeface;
+
+    move-result-object v0
+
+    if-eqz v0, :fork_original_typeface
+
+    iput-object v0, p0, Landroidx/appcompat/widget/AppCompatTextHelper;->mFontTypeface:Landroid/graphics/Typeface;
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Landroidx/appcompat/widget/AppCompatTextHelper;->mAsyncFontPending:Z
+
+    return-void
+
+    :fork_original_typeface
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/4 v1, 0x2

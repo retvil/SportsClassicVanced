@@ -432,33 +432,9 @@
 
 # virtual methods
 .method public fetch(I)Z
-    .locals 7
+    .locals 1
 
-    .line 44
-    sget-object v0, Lkotlinx/coroutines/CoroutineExceptionHandler;->Key:Lkotlinx/coroutines/CoroutineExceptionHandler$Key;
-
-    new-instance v2, Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher$fetch$$inlined$CoroutineExceptionHandler$1;
-
-    invoke-direct {v2, v0, p0, p1}, Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher$fetch$$inlined$CoroutineExceptionHandler$1;-><init>(Lkotlinx/coroutines/CoroutineExceptionHandler$Key;Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher;I)V
-
-    .line 39
-    iget-object v1, p0, Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher;->coroutineScope:Lkotlinx/coroutines/CoroutineScope;
-
-    const/4 v3, 0x0
-
-    new-instance v4, Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher$fetch$1;
-
-    const/4 v0, 0x0
-
-    invoke-direct {v4, p0, p1, v0}, Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher$fetch$1;-><init>(Lcom/sportsvanced/modules/ads/custom/freecasts/FreeCastsAdFetcher;ILkotlin/coroutines/Continuation;)V
-
-    const/4 v5, 0x2
-
-    const/4 v6, 0x0
-
-    invoke-static/range {v1 .. v6}, Lkotlinx/coroutines/BuildersKt;->launch$default(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/Job;
-
-    const/4 p1, 0x1
+    const/4 p1, 0x0
 
     return p1
 .end method

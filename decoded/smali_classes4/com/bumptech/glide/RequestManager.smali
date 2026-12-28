@@ -679,6 +679,12 @@
 
     move-result-object p1
 
+    iget-object v0, p0, Lcom/bumptech/glide/RequestManager;->context:Landroid/content/Context;
+
+    invoke-static {v0, p1}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->applyImageQuality(Landroid/content/Context;Lcom/bumptech/glide/RequestBuilder;)Lcom/bumptech/glide/RequestBuilder;
+
+    move-result-object p1
+
     return-object p1
 .end method
 

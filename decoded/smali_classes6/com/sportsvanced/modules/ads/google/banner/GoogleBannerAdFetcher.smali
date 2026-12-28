@@ -280,89 +280,17 @@
 
 # virtual methods
 .method public loadBanner(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/banner/AdaptiveData;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerLoaded;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerFailedToLoaded;)Lcom/sportsvanced/modules/ads/framework/banner/BannerAd;
-    .locals 3
+    .locals 2
 
-    const-string v0, "adUnit"
+    new-instance v0, Lcom/google/android/gms/ads/admanager/AdManagerAdView;
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v1, p0, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher;->context:Landroid/content/Context;
 
-    const-string v0, "successCallback"
+    invoke-direct {v0, v1}, Lcom/google/android/gms/ads/admanager/AdManagerAdView;-><init>(Landroid/content/Context;)V
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v1, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAd;
 
-    const-string v0, "failureCallback"
+    invoke-direct {v1, v0, p1}, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAd;-><init>(Lcom/google/android/gms/ads/admanager/AdManagerAdView;Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;)V
 
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 39
-    iget-object v0, p0, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher;->adsConfig:Lcom/sportsvanced/modules/ads/config/AdsConfig;
-
-    sget-object v1, Lcom/sportsvanced/modules/ads/framework/unite/AdNetwork;->GOOGLE:Lcom/sportsvanced/modules/ads/framework/unite/AdNetwork;
-
-    invoke-virtual {v0, p1, v1}, Lcom/sportsvanced/modules/ads/config/AdsConfig;->getUnitId(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/unite/AdNetwork;)Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 40
-    sget-object v1, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher;->Companion:Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher$Companion;
-
-    iget-object v2, p0, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher;->context:Landroid/content/Context;
-
-    invoke-virtual {v1, v2, p1, p2}, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher$Companion;->getSizes(Landroid/content/Context;Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/banner/AdaptiveData;)Ljava/util/List;
-
-    move-result-object p2
-
-    .line 41
-    new-instance v1, Lcom/google/android/gms/ads/admanager/AdManagerAdView;
-
-    iget-object v2, p0, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher;->context:Landroid/content/Context;
-
-    invoke-direct {v1, v2}, Lcom/google/android/gms/ads/admanager/AdManagerAdView;-><init>(Landroid/content/Context;)V
-
-    .line 42
-    invoke-virtual {v1, v0}, Lcom/google/android/gms/ads/BaseAdView;->setAdUnitId(Ljava/lang/String;)V
-
-    .line 43
-    check-cast p2, Ljava/util/Collection;
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Lcom/google/android/gms/ads/AdSize;
-
-    .line 38
-    invoke-interface {p2, v0}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-
-    move-result-object p2
-
-    .line 43
-    check-cast p2, [Lcom/google/android/gms/ads/AdSize;
-
-    array-length v0, p2
-
-    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, [Lcom/google/android/gms/ads/AdSize;
-
-    invoke-virtual {v1, p2}, Lcom/google/android/gms/ads/admanager/AdManagerAdView;->setAdSizes([Lcom/google/android/gms/ads/AdSize;)V
-
-    .line 45
-    new-instance p2, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAd;
-
-    invoke-direct {p2, v1, p1}, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAd;-><init>(Lcom/google/android/gms/ads/admanager/AdManagerAdView;Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;)V
-
-    .line 46
-    new-instance p1, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher$loadBanner$1;
-
-    invoke-direct {p1, p4, p3, p2}, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher$loadBanner$1;-><init>(Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerFailedToLoaded;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerLoaded;Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAd;)V
-
-    invoke-virtual {v1, p1}, Lcom/google/android/gms/ads/BaseAdView;->setAdListener(Lcom/google/android/gms/ads/AdListener;)V
-
-    .line 55
-    iget-object p1, p0, Lcom/sportsvanced/modules/ads/google/banner/GoogleBannerAdFetcher;->request:Lcom/google/android/gms/ads/admanager/AdManagerAdRequest;
-
-    invoke-virtual {v1, p1}, Lcom/google/android/gms/ads/admanager/AdManagerAdView;->loadAd(Lcom/google/android/gms/ads/admanager/AdManagerAdRequest;)V
-
-    return-object p2
+    return-object v1
 .end method

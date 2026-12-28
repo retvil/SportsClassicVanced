@@ -180,100 +180,23 @@
 .end method
 
 .method public loadBanner(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/banner/AdaptiveData;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerLoaded;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerFailedToLoaded;)Lcom/sportsvanced/modules/ads/framework/banner/BannerAd;
-    .locals 3
+    .locals 2
 
-    const-string v0, "adUnit"
+    iget-object v0, p0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->context:Landroid/content/Context;
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "successCallback"
+    new-instance v0, Lcom/yandex/mobile/ads/banner/BannerAdView;
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v1, p0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->context:Landroid/content/Context;
 
-    const-string v0, "failureCallback"
+    invoke-direct {v0, v1}, Lcom/yandex/mobile/ads/banner/BannerAdView;-><init>(Landroid/content/Context;)V
 
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v1, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAd;
 
-    .line 39
-    iget-object v0, p0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->adsConfig:Lcom/sportsvanced/modules/ads/config/AdsConfig;
+    const/4 v2, 0x0
 
-    sget-object v1, Lcom/sportsvanced/modules/ads/framework/unite/AdNetwork;->ADFOX:Lcom/sportsvanced/modules/ads/framework/unite/AdNetwork;
+    invoke-direct {v1, v0, p1, v2}, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAd;-><init>(Lcom/yandex/mobile/ads/banner/BannerAdView;Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Z)V
 
-    invoke-virtual {v0, p1, v1}, Lcom/sportsvanced/modules/ads/config/AdsConfig;->getUnitId(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/unite/AdNetwork;)Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 40
-    new-instance v1, Lcom/yandex/mobile/ads/banner/BannerAdView;
-
-    iget-object v2, p0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->context:Landroid/content/Context;
-
-    invoke-direct {v1, v2}, Lcom/yandex/mobile/ads/banner/BannerAdView;-><init>(Landroid/content/Context;)V
-
-    .line 41
-    invoke-virtual {v1, v0}, Lcom/yandex/mobile/ads/banner/BannerAdView;->setAdUnitId(Ljava/lang/String;)V
-
-    .line 42
-    invoke-direct {p0, p1, p2}, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->getAdSize(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/banner/AdaptiveData;)Lcom/yandex/mobile/ads/banner/BannerAdSize;
-
-    move-result-object p2
-
-    invoke-virtual {v1, p2}, Lcom/yandex/mobile/ads/banner/BannerAdView;->setAdSize(Lcom/yandex/mobile/ads/banner/BannerAdSize;)V
-
-    .line 44
-    new-instance p2, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAd;
-
-    sget-object v0, Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;->BRANDING:Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;
-
-    if-ne p1, v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    invoke-direct {p2, v1, p1, v0}, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAd;-><init>(Lcom/yandex/mobile/ads/banner/BannerAdView;Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Z)V
-
-    .line 46
-    new-instance v0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher$BannerEventListener;
-
-    invoke-direct {v0, p0, p2, p3, p4}, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher$BannerEventListener;-><init>(Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAd;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerLoaded;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerFailedToLoaded;)V
-
-    .line 45
-    invoke-virtual {v1, v0}, Lcom/yandex/mobile/ads/banner/BannerAdView;->setBannerAdEventListener(Lcom/yandex/mobile/ads/banner/BannerAdEventListener;)V
-
-    .line 48
-    new-instance p3, Lcom/yandex/mobile/ads/common/AdRequest$Builder;
-
-    invoke-direct {p3}, Lcom/yandex/mobile/ads/common/AdRequest$Builder;-><init>()V
-
-    .line 49
-    sget-object p4, Lcom/sportsvanced/modules/ads/util/AdFoxUtils;->INSTANCE:Lcom/sportsvanced/modules/ads/util/AdFoxUtils;
-
-    iget-object v0, p0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->specialTargeting:Lcom/sportsvanced/modules/ads/framework/unite/special/SpecialTargeting;
-
-    invoke-virtual {p4, p1, v0}, Lcom/sportsvanced/modules/ads/util/AdFoxUtils;->createParameters(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/unite/special/SpecialTargeting;)Ljava/util/Map;
-
-    move-result-object p1
-
-    invoke-virtual {p3, p1}, Lcom/yandex/mobile/ads/common/AdRequest$Builder;->setParameters(Ljava/util/Map;)Lcom/yandex/mobile/ads/common/AdRequest$Builder;
-
-    move-result-object p1
-
-    .line 50
-    invoke-virtual {p1}, Lcom/yandex/mobile/ads/common/AdRequest$Builder;->build()Lcom/yandex/mobile/ads/common/AdRequest;
-
-    move-result-object p1
-
-    const-string p3, "build(...)"
-
-    invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 51
-    invoke-virtual {v1, p1}, Lcom/yandex/mobile/ads/banner/BannerAdView;->loadAd(Lcom/yandex/mobile/ads/common/AdRequest;)V
-
-    return-object p2
+    return-object v1
 .end method

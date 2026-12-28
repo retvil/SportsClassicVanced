@@ -634,35 +634,9 @@
 .end method
 
 .method public final loadAd(Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;ILkotlin/coroutines/Continuation;)Ljava/lang/Object;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;",
-            "I",
-            "Lkotlin/coroutines/Continuation<",
-            "-",
-            "Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdItem;",
-            ">;)",
-            "Ljava/lang/Object;"
-        }
-    .end annotation
+    .locals 1
 
-    .line 67
-    new-instance v0, Lcom/sportsvanced/modules/ads/framework/unite/UniteAdLoader$loadAd$2;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p0, p1, p2, v1}, Lcom/sportsvanced/modules/ads/framework/unite/UniteAdLoader$loadAd$2;-><init>(Lcom/sportsvanced/modules/ads/framework/unite/UniteAdLoader;Lcom/sportsvanced/modules/ads/framework/unite/item/UniteAdRequestItem;ILkotlin/coroutines/Continuation;)V
-
-    invoke-static {v0}, Lkotlinx/coroutines/flow/FlowKt;->callbackFlow(Lkotlin/jvm/functions/Function2;)Lkotlinx/coroutines/flow/Flow;
-
-    move-result-object p1
-
-    .line 92
-    invoke-static {p1, p3}, Lkotlinx/coroutines/flow/FlowKt;->first(Lkotlinx/coroutines/flow/Flow;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-
-    move-result-object p1
+    const/4 p1, 0x0
 
     return-object p1
 .end method

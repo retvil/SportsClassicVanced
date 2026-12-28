@@ -88,3 +88,12 @@
   3) SportsDatabaseSportsDatabase_Database refs com/sportsvanced/storage/... (missing 'modules') -> fixed to modules/storage/...
   Verified on WSA-Next (Android 15): Splash2Activity -> NewTourActivity onboarding -> click ДАЛЕЕ -> second screen. No crash, no class errors.
   Screenshots: wsa-screen-3.png, wsa-screen-4.png. Memory: apktool needs -Xmx3g; stop WSA and stale rg before build.
+
+2026-12-28: VERIFIED ACCEPTANCE FLOW (WSA-Next Android 15 + GMS, single package com.sportsvanced):
+  - Full scenario: pm clear -> Splash2 -> ПОВТОРИТЬ -> onboarding (hello -> topics -> push -> ПРОПУСТИТЬ)
+    -> notification permission DENY -> MainActivity (topResumedActivity=MainActivity, pid alive).
+  - Drawer navigation works: Ещё (menu config) -> Настройки (MainPreferencesActivity).
+  - About screen: VerifyError in AboutAppFragment.onViewCreated fixed (v0 binding clobbered by
+    const-string ' · форк' at [0x2A]). Used v3 for fork suffix instead.
+  - Crash buffer empty at all acceptance steps. No AndroidRuntime exceptions.
+  - APK rebuilt + signed + verified: 39.2 MB, version 6.12.8F, versionCode 312.

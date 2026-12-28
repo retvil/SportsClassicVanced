@@ -173,6 +173,10 @@
     <public type="array" name="team_header_subtitle_text_sizes" id="0x7f03003a" />
     <public type="array" name="team_text_sizes" id="0x7f03003b" />
     <public type="array" name="user_preferred_content_text_size" id="0x7f03003c" />
+    <public type="array" name="fork_font_entries" id="0x7f03003d" />
+    <public type="array" name="fork_font_values" id="0x7f03003e" />
+    <public type="array" name="fork_image_quality_entries" id="0x7f03003f" />
+    <public type="array" name="fork_image_quality_values" id="0x7f030040" />
     <public type="attr" name="SharedValue" id="0x7f040000" />
     <public type="attr" name="SharedValueId" id="0x7f040001" />
     <public type="attr" name="actionBarDivider" id="0x7f040002" />
@@ -8755,6 +8759,7 @@
     <public type="layout" name="item_mvp" id="0x7f0d01de" />
     <public type="layout" name="item_mvp_full" id="0x7f0d01df" />
     <public type="layout" name="item_news" id="0x7f0d01e0" />
+    <public type="layout" name="item_next_page_progress" id="0x7f0d01e1" />
     <public type="layout" name="item_notification" id="0x7f0d01e2" />
     <public type="layout" name="item_option_custom" id="0x7f0d01e3" />
     <public type="layout" name="item_parent_comment" id="0x7f0d01e4" />
@@ -11225,6 +11230,10 @@
     <public type="string" name="you_authorized_through_social_network" id="0x7f13080b" />
     <public type="string" name="zero" id="0x7f13080c" />
     <public type="string" name="zero_view_title" id="0x7f13080d" />
+    <public type="string" name="copyright_holder_toggle" id="0x7f13080e" />
+    <public type="string" name="prefs_font_family" id="0x7f13080f" />
+    <public type="string" name="prefs_image_quality" id="0x7f130810" />
+    <public type="string" name="prefs_image_quality_summary" id="0x7f130811" />
     <public type="style" name="AVLoadingIndicatorView" id="0x7f140000" />
     <public type="style" name="AVLoadingIndicatorView.Large" id="0x7f140001" />
     <public type="style" name="AVLoadingIndicatorView.Small" id="0x7f140002" />
@@ -12802,4 +12811,9 @@
     <public type="xml" name="preferences_push_hockey" id="0x7f170009" />
     <public type="xml" name="preferences_ui" id="0x7f17000a" />
     <public type="xml" name="ru_locales_config" id="0x7f17000b" />
+    <public type="id" name="copyright_holder_spoiler" id="0x7f0a2000" />
+    <public type="id" name="copyright_holder_toggle" id="0x7f0a2001" />
+    <public type="id" name="fork_notice" id="0x7f0a2002" />
+    <public type="id" name="fork_original_link" id="0x7f0a2003" />
+    <public type="id" name="fork_source_code_link" id="0x7f0a2004" />
 </resources>

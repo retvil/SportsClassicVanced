@@ -395,51 +395,7 @@
 
 # virtual methods
 .method public launch(Landroidx/activity/ComponentActivity;)V
-    .locals 13
-
-    const-string v0, "activity"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 77
-    invoke-static {p1}, Landroidx/lifecycle/LifecycleOwnerKt;->getLifecycleScope(Landroidx/lifecycle/LifecycleOwner;)Landroidx/lifecycle/LifecycleCoroutineScope;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    new-instance v4, Lcom/sportsvanced/modules/ads/util/FullscreenAdsManagerImpl$launch$1;
-
-    const/4 v0, 0x0
-
-    invoke-direct {v4, p0, p1, v0}, Lcom/sportsvanced/modules/ads/util/FullscreenAdsManagerImpl$launch$1;-><init>(Lcom/sportsvanced/modules/ads/util/FullscreenAdsManagerImpl;Landroidx/activity/ComponentActivity;Lkotlin/coroutines/Continuation;)V
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    invoke-static/range {v1 .. v6}, Lkotlinx/coroutines/BuildersKt;->launch$default(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/Job;
-
-    .line 104
-    invoke-static {p1}, Landroidx/lifecycle/LifecycleOwnerKt;->getLifecycleScope(Landroidx/lifecycle/LifecycleOwner;)Landroidx/lifecycle/LifecycleCoroutineScope;
-
-    move-result-object v7
-
-    const/4 v8, 0x0
-
-    const/4 v9, 0x0
-
-    new-instance v10, Lcom/sportsvanced/modules/ads/util/FullscreenAdsManagerImpl$launch$2;
-
-    invoke-direct {v10, p1, p0, v0}, Lcom/sportsvanced/modules/ads/util/FullscreenAdsManagerImpl$launch$2;-><init>(Landroidx/activity/ComponentActivity;Lcom/sportsvanced/modules/ads/util/FullscreenAdsManagerImpl;Lkotlin/coroutines/Continuation;)V
-
-    const/4 v11, 0x3
-
-    const/4 v12, 0x0
-
-    invoke-static/range {v7 .. v12}, Lkotlinx/coroutines/BuildersKt;->launch$default(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/Job;
+    .locals 0
 
     return-void
 .end method

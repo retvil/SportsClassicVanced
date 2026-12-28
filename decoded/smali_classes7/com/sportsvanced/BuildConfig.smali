@@ -79,9 +79,9 @@
 
     const-string v18, "sports-app"
 
-    const/16 v19, 0x133
+    const/16 v19, 0x138
 
-    const-string v20, "6.12.7"
+    const-string v20, "6.12.8F"
 
     const/16 v21, 0x0
 
@@ -99,7 +99,7 @@
 
     const-string v28, "https://www.sports.ru/docs/confidential"
 
-    const-string v29, "Sports.ru"
+    const-string v29, "Sport TM Classic"
 
     const-string v30, "https://r.sprts.ru"
 

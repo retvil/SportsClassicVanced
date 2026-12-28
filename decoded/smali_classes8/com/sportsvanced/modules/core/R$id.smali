@@ -367,6 +367,16 @@
 
 .field public static final zero_data:I = 0x7f0a08b5
 
+    .field public static final copyright_holder_spoiler:I = 0x7f0a2000
+
+    .field public static final copyright_holder_toggle:I = 0x7f0a2001
+
+    .field public static final fork_notice:I = 0x7f0a2002
+
+    .field public static final fork_original_link:I = 0x7f0a2003
+
+    .field public static final fork_source_code_link:I = 0x7f0a2004
+
 
 # direct methods
 .method private constructor <init>()V

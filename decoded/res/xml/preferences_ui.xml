@@ -4,11 +4,13 @@
     <PreferenceCategory android:title="@string/prefs_category_images" app:layout="@layout/view_preference_category">
         <androidx.preference.CheckBoxPreference android:title="@string/prefs_show_images" android:key="show_images" android:defaultValue="true" app:layout="@layout/view_preference_checkbox" />
         <androidx.preference.CheckBoxPreference android:title="@string/prefs_show_images_only_wifi" android:key="show_images_only_wifi" android:dependency="show_images" android:defaultValue="false" app:layout="@layout/view_preference_checkbox" />
+        <androidx.preference.ListPreference android:title="@string/prefs_image_quality" android:summary="@string/prefs_image_quality_summary" android:key="fork_image_quality" android:defaultValue="0" android:entries="@array/fork_image_quality_entries" android:entryValues="@array/fork_image_quality_values" app:useSimpleSummaryProvider="true" app:layout="@layout/view_preference" />
         <Preference android:enabled="false" android:summary="@string/prefs_show_images_tip" app:layout="@layout/view_preference_padded_tip" />
         <Preference android:enabled="false" android:summary="@string/prefs_show_images_tip_2" app:layout="@layout/view_preference_padded_tip" />
         <Preference app:layout="@layout/view_preference_divider" />
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/prefs_category_fonts" app:layout="@layout/view_preference_category">
+        <androidx.preference.ListPreference android:title="@string/prefs_font_family" android:key="fork_font" android:defaultValue="0" android:entries="@array/fork_font_entries" android:entryValues="@array/fork_font_values" app:useSimpleSummaryProvider="true" app:layout="@layout/view_preference" />
         <Preference android:layout="@layout/view_preference" android:title="@string/prefs_fonts_content" android:key="$content_size" />
         <Preference android:layout="@layout/view_preference" android:title="@string/prefs_fonts_title" android:key="$titles_size" />
         <Preference android:layout="@layout/view_preference" android:title="@string/prefs_fonts_comments" android:key="$comments_size" />

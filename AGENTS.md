@@ -56,3 +56,75 @@ Copy-Item aligned.apk SportsClassicNoAds.apk -Force
 - venv/python: `.venv\Scripts\python.exe` (Windows)
 - Пути с пробелами — в кавычках
 - `git --no-pager` для всех git-команд
+
+## Проверка APK — обязательный контракт (обновлено 2026-12-28)
+- Сборка, подпись, установка и появление splash НЕ означают рабочее приложение.
+- Каждый кандидат проверять на WSA-Next (Android 15 + GMS) с `pm clear`:
+  запуск -> первичная настройка -> выбор тем -> push-экран -> экран авторизации
+  -> главный экран. Снимать скриншот каждого шага.
+- Считать `OK` только если процесс жив, crash buffer пуст, а `topResumedActivity`
+  принадлежит приложению на финальном шаге.
+- Проверять полный `logcat -b crash`, а не только первые строки или `AndroidRuntime`.
+- Не тапать вслепую по координатам без проверки UI: использовать `uiautomator dump`,
+  искать кнопки по тексту/ресурсному ID, учитывать анимации и системные диалоги.
+- TAP-координаты в WSA: использовать реальные bounds из `uiautomator dump`, не
+  заучивать координаты из прошлых запусков. Экраны настраиваемы: позиция ДАЛЕЕ/СОХРАНИТЬ
+  зависит от количества тем и разрешения.
+- WSA display sleep: `dumpsys activity activities` может возвращать пустой вывод и
+  `topResumedActivity` не виден, если display уснул. Проверять `pidof` + `logcat`,
+  не только `dumpsys`. Для скриншотов: `KEYCODE_WAKEUP` перед `screencap`.
+- Тестировать именно пользовательский сценарий «после первичной настройки»: инициализация
+  Facebook/VK/Firebase и создание `LoginManager` происходит позже старта.
+- После изменения базового APK пересоздавать ВСЕ варианты заново. Не оставлять старые
+  package/signature/version-варианты с прежним кодом.
+- Удалять нерабочие варианты, если пользователь просит; не выдавать их за кандидатов.
+
+## Rebrand/package/API compatibility — грабли
+- При ребренде заменять не только `Lru/sports/` и XML-классы, но и строковые литералы
+  `const-string "ru.sports..."`: package/process names, `BuildConfig`, notification actions.
+- Не ломать сигнатуры методов «нейтрализацией». Если `$Params`/`$cont` попадает в
+  PowerShell interpolated string, знак `$` теряется -> `NoSuchMethodError`/VerifyError.
+- После ребренда проверять DBFlow/Glide/Dagger generated classes по фактическому пути
+  классов: `modules/storage/...`, а не выдуманный `modules/core/storage/...`.
+- Не удалять `FacebookInitProvider` как «ad SDK»: он нужен `LoginManager` на экране
+  авторизации. Если Facebook SDK не должен инициализироваться, лечить причину в
+  `FBSocialNetwork`, а не ломать всю социальную авторизацию.
+- Не удалять компоненты манифеста без проверки сценариев использования: соц-логин,
+  WorkManager, Billing, FCM, init providers. Dagger/динамические вызовы не видны
+  по простому grep.
+
+## Варианты APK
+- Разные package names + разные keystores + versionCode/versionName.
+- При быстром DEX/XML patch сохранять длину UTF-8/UTF-16LE строк; иначе меняются
+  string-pool offsets и DEX перестаёт загружаться. Пересчитывать DEX SHA-1/adler32.
+- После быстрого патча проверить `aapt2 dump badging`, `apksigner verify --print-certs`,
+  отсутствие старого package в ZIP entries и запуск на устройстве.
+
+## Центральные ad-гаты (патчи 2026-12-28, rev 313/6.13.3)
+- `ShowAdHolder.get()` + `areBettingAdsAllowed()` → false: все feed wrapper-фабрики
+  (`FeedListAdAdapterWrapperFactory`, `TagFeedAdAdapterWrapperFactory`) возвращают null,
+  `CommentsSourceAdsDecorator` не вставляет рекламу.
+- `FullscreenAdHolder.getCanShow()`/`getCanShowAtLaunch()` → false +
+  `FullscreenAdsManagerImpl.launch()` no-op: нет полноэкранной рекламы при старте
+  (yandex `AdActivity` убран из манифеста).
+- `SuggestedAppsAdFetcher.fetch()`, `FreeCastsAdFetcher.fetch()` → false:
+  Appnext/FreeCasts не запрашиваются.
+- `UniteAdLoader.loadAd()` возвращает null вместо `callbackFlow().first()`:
+  все fetchers отвалились -> flow не emit'ит и suspend-вызовы не зависают.
+- `BookmakerBonusWidgetAdConfig.getNeedToShowWidget()`/`isNeedToShowWidgetInTagFeed` → false,
+  `TeamSmallBookmakerBlockConfig.isNeedToShow()` → false.
+- RESTORE LAYOUT: `item_next_page_progress` (`0x7f0d01e1`) было удалено при чистке
+  res; `ProgressNextPageAdapterDelegate.onCreateViewHolder` инflate'ит его ->
+  `Resources$NotFoundException` при подгрузке фидов (crash E-варианта).
+  Восстановлен `res/layout/item_next_page_progress.xml` (ProgressView, как `item_progress.xml`)
+  + запись в `public.xml` с тем же ID.
+
+## Тест-харнес `.scratch/test-variant-flow.py`
+- `wait_for_main` обязан принимать только `topResumedActivity`, содержащее СВОЙ
+  package И `MainActivity`, плюс живой PID. Иначе false-positive: чужой
+  `MainActivity` (другой вариант) засчитывается как успех.
+- После restart: `logcat -b all -c` и проверка, что crash buffer пуст ПЕРЕД
+  force-stop; permission-диалоги (`GrantPermissionsActivity`) — тапать DENY,
+  не считать фэйл.
+- Второй шанс: если `wait_for_main` не дошёл до main — deny диалог, подождать,
+  повторить ещё раз. Только потом `FAIL`.

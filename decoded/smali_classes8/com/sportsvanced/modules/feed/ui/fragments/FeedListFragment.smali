@@ -312,113 +312,13 @@
 .end method
 
 .method private final bindCatfishAd(Lcom/sportsvanced/modules/ads/custom/catfish/CatfishStickerAdModel$CatfishItem;)V
-    .locals 3
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    .line 207
-    :cond_0
-    iget-object v0, p0, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->stickerAdView:Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;
-
-    if-eqz v0, :cond_1
-
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->getBinding()Lcom/sportsvanced/modules/core/databinding/FragmentListParallaxBinding;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/core/databinding/FragmentListParallaxBinding;->getRoot()Landroid/widget/FrameLayout;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->stickerAdView:Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;
-
-    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-
-    .line 208
-    :cond_1
-    iget-object v0, p0, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->catfishAdView:Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;
-
-    if-nez v0, :cond_2
-
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->initCatfishAdView()Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;
-
-    move-result-object v0
-
-    .line 210
-    :cond_2
-    invoke-virtual {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->getImageLoader$sports_feed_release()Lcom/sportsvanced/modules/core/ui/util/ImageLoader;
-
-    move-result-object v1
-
-    .line 211
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->getViewModel()Lcom/sportsvanced/modules/feed/ui/viewmodels/FeedListViewModel;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Lcom/sportsvanced/modules/feed/ui/viewmodels/FeedListViewModel;->getAppLink()Lcom/sportsvanced/modules/core/applinks/core/AppLink;
-
-    move-result-object v2
-
-    .line 208
-    invoke-virtual {v0, p1, v1, v2}, Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;->bind(Lcom/sportsvanced/modules/ads/custom/catfish/CatfishStickerAdModel;Lcom/sportsvanced/modules/core/ui/util/ImageLoader;Lcom/sportsvanced/modules/core/applinks/core/AppLink;)V
+    .locals 0
 
     return-void
 .end method
 
 .method private final bindStickerAd(Lcom/sportsvanced/modules/ads/custom/catfish/CatfishStickerAdModel$StickerItem;)V
-    .locals 3
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    .line 197
-    :cond_0
-    iget-object v0, p0, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->catfishAdView:Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;
-
-    if-eqz v0, :cond_1
-
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->getBinding()Lcom/sportsvanced/modules/core/databinding/FragmentListParallaxBinding;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lcom/sportsvanced/modules/core/databinding/FragmentListParallaxBinding;->getRoot()Landroid/widget/FrameLayout;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->catfishAdView:Lcom/sportsvanced/modules/ads/custom/catfish/CatfishAdView;
-
-    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
-
-    .line 198
-    :cond_1
-    iget-object v0, p0, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->stickerAdView:Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;
-
-    if-nez v0, :cond_2
-
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->initStickerAdView()Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;
-
-    move-result-object v0
-
-    .line 200
-    :cond_2
-    invoke-virtual {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->getImageLoader$sports_feed_release()Lcom/sportsvanced/modules/core/ui/util/ImageLoader;
-
-    move-result-object v1
-
-    .line 201
-    invoke-direct {p0}, Lcom/sportsvanced/modules/feed/ui/fragments/FeedListFragment;->getViewModel()Lcom/sportsvanced/modules/feed/ui/viewmodels/FeedListViewModel;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Lcom/sportsvanced/modules/feed/ui/viewmodels/FeedListViewModel;->getAppLink()Lcom/sportsvanced/modules/core/applinks/core/AppLink;
-
-    move-result-object v2
-
-    .line 198
-    invoke-virtual {v0, p1, v1, v2}, Lcom/sportsvanced/modules/ads/custom/catfish/StickerAdView;->bind(Lcom/sportsvanced/modules/ads/custom/catfish/CatfishStickerAdModel$StickerItem;Lcom/sportsvanced/modules/core/ui/util/ImageLoader;Lcom/sportsvanced/modules/core/applinks/core/AppLink;)V
+    .locals 0
 
     return-void
 .end method
