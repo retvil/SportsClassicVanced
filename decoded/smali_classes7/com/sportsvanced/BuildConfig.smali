@@ -79,9 +79,9 @@
 
     const-string v18, "sports-app"
 
-    const/16 v19, 0x138
+    const/16 v19, 0x139
 
-    const-string v20, "6.12.8F"
+    const-string v20, "6.13.0F"
 
     const/16 v21, 0x0
 

@@ -1,5 +1,5 @@
 version: 2.9.3
-apkFileName: SportsClassicNoAds_v6.12.8F.apk
+apkFileName: SportsClassicNoAds_v6.13.0F.apk
 isFrameworkApk: false
 usesFramework:
   ids:
@@ -12,8 +12,8 @@ packageInfo:
   forcedPackageId: 127
   renameManifestPackage: null
 versionInfo:
-  versionCode: 312
-  versionName: 6.12.8F
+  versionCode: 313
+  versionName: 6.13.0F
 resourcesAreCompressed: false
 sharedLibrary: false
 sparseResources: false
