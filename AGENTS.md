@@ -1,7 +1,22 @@
 # AGENTS.md — SportsClassicVanced
 
-Патч decompiled APK `ru.sports` v6.12.7 (sports streaming, 8 DEX, 38.6 MB):
-ad SDK strip + internal optimization при 100% сохранении функциональности.
+Патч decompiled APK `ru.sports` v6.12.7 (sports streaming, 8 DEX, 38.6 MB) →
+форк `com.sportsvanced` v6.12.8F (versionCode 312): ad SDK strip + internal
+optimization при 100% сохранении функциональности.
+
+## Текущее состояние (2026-12-28, rev e61ed527a)
+- Единственный пакет: `com.sportsvanced`. Все прочие варианты
+  (`com.sportsvancea`–`e`, `com.sportsvancaa`–`eee`) удалены из APK и WSA —
+  НЕ СОЗДАВАТЬ МНОЖЕСТВЕННЫЕ ВЕРИАНТЫ, только одна сборка.
+- APK: `SportsClassicNoAds.apk` (39.2 MB), собираем `scripts\build.py`
+  (apktool -Xmx3g background → inject `decoded/unknown/` → zipalign -p 4 →
+  apksigner → verify → атомарная замена). Билд-лог в `build.log`/`build-run.log`.
+- Проверка: полный acceptance на WSA-Next Android 15 + GMS (`pm clear`,
+  запуск → онбординг → main → About → settings) пройден, crash buffer пуст.
+  Тест-скрипты: `.scratch/test-full-flow.py` (main flow), `.scratch/test-about.py`
+  (About screen). Скриншоты в `.scratch/screenshots/`.
+- Документация: `README.md` (общее + сборка), `PATCHES.md` (свод патчей),
+  `GRAPHICS_OPTIONS.md` (варианты улучшения графики, не реализованы).
 
 ## Стратегия (принятые решения)
 - Рекламу режем **smali method-патчами**, НЕ удалением классов/модулей:
@@ -16,21 +31,24 @@ ad SDK strip + internal optimization при 100% сохранении функц
   `android:` namespace-attrs).
 
 ## Build/sign pipeline
+Сборка теперь единым скриптом (reproducible):
+
 ```powershell
-$env:JAVA_HOME = "D:\Project\SportsClassicVanced\tools\jdk\jdk-21.0.5+11"
-# ВСЕГДА background (8 DEX, минуты; 600s foreground timeout падал)
-java -jar tools\apktool.jar b decoded -o patched-unsigned.apk -f --no-crunch
-# 16KB page alignment (Android 15+ / Play Store requirement Nov 2025)
-tools\bt\android-14\zipalign.exe -v -c -P 16 -p 4 patched-unsigned.apk aligned.apk
-java -cp tools\bt\android-14\lib\apksigner.jar com.android.apksigner.ApkSignerTool `
-  sign --ks .agents\debug.keystore --ks-pass pass:android `
-  --ks-key-alias androiddebugkey --key-pass pass:android aligned.apk  # in-place!
-Copy-Item aligned.apk SportsClassicNoAds.apk -Force
+.\.venv\Scripts\python.exe scripts\build.py
 ```
-- zipalign: `-P 16` (16KB page alignment), `-v -c` (verify), `-p 4` (page size 4KB for APK)
-- apksigner: `--ks` (не `-k`), один positional arg (in-place), потом copy.
-- Ошибки билда: grep `error:` в build-log.txt (не `W:` warnings).
-- Keystore: `.agents/debug.keystore` (android/androiddebugkey).
+
+Пайплайн `build.py`:
+1. `java -Xmx3g -jar tools\apktool.jar b decoded -o patched-unsigned-new.apk -f --no-crunch`
+   (ВСЕГДА background — 8 DEX, несколько минут; `-Xmx1g`/`-Xmx2g` дают OOM native
+   memory crash в apktool, см. hs_err_pid*.log)
+2. inject `decoded/unknown/` (77 файлов, в т.ч. `okhttp3/internal/publicsuffix/publicsuffixes.gz`)
+   в APK через zipfile
+3. `tools\bt\android-14\zipalign.exe -f -p 4` (page size 4KB для APK)
+4. apksigner sign `--ks .agents\debug.keystore` (androiddebugkey/android, PKCS12)
+5. apksigner verify → атомарная замена `SportsClassicNoAds.apk`
+6. Лог в `build.log` + `build-run.log`
+
+Ошибки билда: grep `error:` в build.log (не `W:` warnings).
 
 ## Ключевые пути
 - `decoded/` — рабочее decode-дерево (все патчи)

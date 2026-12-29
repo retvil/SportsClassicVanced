@@ -50,60 +50,42 @@
 - Новые строки `fork_notice` / `fork_original_link` / `fork_source_code_link` (Google Play, RuStore, GitHub) — добавлены в layout и strings
 - Новая версия `6.12.8F` отображается в About через `ApplicationConfig.getVersionName()` → `BuildConfig.VERSION_NAME`
 
-## 5. Твики настроек (добавлены / требуют добавления)
+## 5. Твики настроек (добавлены)
 
 - **Размер шрифта**: уже есть в оригинале (`UiPreferencesFragment` → `openFontSizePreferences`, `TextScale` по `TextFamilyGroup`)
-- **Качество изображений**: в оригинале нет — нужно добавить в `UIPreferences` (поле `imageQuality` + flow) и в `UiPreferencesFragment` (RadioGroup: Высокое / Баланс / Низкое), плюс `Glide` `RequestOptions` override в main feed / content / comments
-- **Выбор шрифта**: как отдельная фича — пока нет; в оригинале только размер. Для добавления нужен новый `PreferenceScreen` + `UIPreferences.fontFamily`
+- **Качество изображений** (добавлено, ключ `fork_image_quality`, `res/xml/preferences_ui.xml` + `res/values/arrays.xml`):
+  - 0=Высокое (исходное поведение Glide), 1=Баланс (меньше памяти на пиксели), 2=Экономия (RGB_565 + downsampling)
+  - Применение: `Glide RequestManager.load(String)` → `ForkUiPreferences.applyImageQuality(context, builder)` (smali_classes4)
+  - `ForkUiPreferences.smali` (smali_classes8) — чтение `SharedPreferences` + выбор `Typeface` / `DecodeFormat`
+- **Выбор шрифта** (добавлено, ключ `fork_font`, `res/xml/preferences_ui.xml`):
+  - 0=System (по умолчанию), 1=Sans-serif, 2=Serif, 3=Monospace, 4=Condensed
+  - Применение: `androidx.appcompat.widget.AppCompatTextHelper.updateTypefaceAndStyle` → `ForkUiPreferences.getTypeface(context, style)`
 
 ## 6. Build / Sign pipeline
 
+Единый reproducible-скрипт (используется в текущей сборке):
+
 ```powershell
-$env:JAVA_HOME = "D:\Project\SportsClassicVanced\tools\jdk\jdk-21.0.5+11"
-# 1. apktool build (8 DEX, ~3-5 мин, ОБЯЗАТЕЛЬНО background)
-java -Xmx3g -jar tools\apktool.jar b decoded -o patched-unsigned.apk -f --no-crunch
-
-# 2. Вставить publicsuffixes.gz обратно в APK
-Add-Type -AssemblyName System.IO.Compression; Add-Type -AssemblyName System.IO.Compression.FileSystem
-$z=[System.IO.Compression.ZipFile]::Open("$PWD\patched-unsigned.apk",'Update')
-$old=$z.GetEntry("okhttp3/internal/publicsuffix/publicsuffixes.gz"); if($old){$old.Delete()}
-$b=[System.IO.File]::ReadAllBytes("$PWD\decoded\unknown\okhttp3\internal\publicsuffix\publicsuffixes.gz")
-$e=$z.CreateEntry("okhttp3/internal/publicsuffix/publicsuffixes.gz"); $w=$e.Open(); $w.Write($b,0,$b.Length); $w.Close()
-$z.Dispose()
-
-# 3. zipalign + apksigner
-tools\bt\android-14\zipalign.exe -f -p 4 patched-unsigned.apk aligned.apk
-java -cp tools\bt\android-14\lib\apksigner.jar com.android.apksigner.ApkSignerTool `
-  sign --ks .agents\debug.keystore --ks-pass pass:android `
-  --ks-key-alias androiddebugkey --key-pass pass:android aligned.apk
-
-# 4. Rename
-Copy-Item aligned.apk SportsClassicNoAds.apk -Force
-
-# 5. Verify
-java -cp tools\bt\android-14\lib\apksigner.jar com.android.apksigner.ApkSignerTool verify SportsClassicNoAds.apk
+.\.venv\Scripts\python.exe scripts\build.py
 ```
+
+`build.py` выполняет:
+
+1. `java -Xmx3g -jar tools\apktool.jar b decoded -o patched-unsigned-new.apk -f --no-crunch`
+2. inject `decoded/unknown/` (включая `okhttp3/internal/publicsuffix/publicsuffixes.gz`) в APK
+3. `tools\bt\android-14\zipalign.exe -f -p 4` (page size 4KB для APK)
+4. apksigner sign с `.agents\debug.keystore`
+5. apksigner verify → атомарная замена `SportsClassicNoAds.apk`
+6. Лог в `build.log` / `build-run.log`
 
 > **Важно**: r34 `zipalign` не поддерживает `-P 16` — используем `-f -p 4`.
 > 16KB page alignment (требование Play Store с ноября 2025) добавляется при следующей пересборке через r35.
 
-## 7. Генерация вариантов (5 разных package + keystore + version)
+## 7. Варианты APK — удалены
 
-```powershell
-# От одной проверенной базы SportsClassicNoAds.apk:
-.venv\Scripts\python.exe .scratch\make-variants-fast.py
-```
-
-| Вариант | Package | versionCode | versionName | Keystore |
-|---|---|---|---|---|
-| base | `com.sportsvanced` | 312 | 6.12.8F | `debug.keystore` |
-| A | `com.sportsvancaa` | 313 | 6.12.8A | `debug.keystore` |
-| B | `com.sportsvanbbb` | 314 | 6.12.8B | `debug_1.keystore` |
-| C | `com.sportsvanccc` | 315 | 6.12.8C | `debug_2.keystore` |
-| D | `com.sportsvancdd` | 316 | 6.12.8D | `debug_3.keystore` |
-| E | `com.sportsvaneee` | 317 | 6.12.8E | `debug_4.keystore` |
-
-> Пакеты обязаны быть **одинаковой длины** с базовым (`com.sportsvanced` = 16 символов), иначе DEX string-pool offsets ломаются.
+Все варианты `com.sportsvancaa`–`eee` (5 package + 4 keystore) удалены из APK и WSA
+(решение 2026-12-28). Сохраняем только единственный пакет `com.sportsvanced`.
+Скрипт `.scratch/make-variants-fast.py` остаётся для справки, но не используется.
 
 ## 8. WSA-acceptance (обязательный контракт)
 
@@ -125,8 +107,22 @@ adb -s 127.0.0.1:58526 shell logcat -b all -c
 
 ## 9. Известные ограничения / todo
 
-- [ ] Видео-статьи: `ContentNavigatorImpl.openVideo` → `UrlVideoActivity` — при невалидном/пустом URL перенаправляет на главную. Нужно добавить fallback или показать ошибку.
-- [ ] Выбор шрифта (отдельный от размера) — нет в оригинале, нужно добавить
-- [ ] Качество изображений — нет в оригинале, нужно добавить в `UIPreferences` + Glide
-- [ ] 16KB page alignment (r35 zipalign `-P 16`) — для Play Store
-- [ ] GitHub push — обновить `AGENTS.md` + `PATCHES.md` и закоммитить
+- [x] Видео-статьи: `ContentNavigatorImpl.openVideo` — fallback на `WebPageActivity` при невалидном URL
+- [x] Выбор шрифта (отдельный от размера): добавлен `fork_font` ListPreference + `AppCompatTextHelper` hook
+- [x] Качество изображений: добавлено `fork_image_quality` ListPreference + `Glide RequestManager.load` override
+- [x] Единственный пакет `com.sportsvanced`; варианты A–E удалены (решение 2026-12-28)
+- [ ] 16KB page alignment (r35 zipalign `-P 16`) — для Play Store; сейчас `zipalign -f -p 4`
+- [ ] График: замер `gfxinfo` после стабилизации (см. GRAPHICS_OPTIONS.md, п. 1–2)
+
+## 10. График и производительность (сводка из GRAPHICS_OPTIONS.md)
+
+- Baseline WSA (2026-12-28): janky frames 55% (p90 57ms, p95 73ms, p99 89ms) — CPU/UI bound, не GPU.
+- Реализовано в сборке 6.12.8F:
+  - `fork_font` — выбор шрифта (System / Serif / Monospace / Condensed) через `AppCompatTextHelper`
+  - `fork_image_quality` — качество изображений (Высокое / Баланс / Экономия) через `Glide RequestManager.load`
+- Не реализовано (требует отдельной задачи + замера `gfxinfo` до/после):
+  - Общий RecycledListenerPool
+  - Упрощение вложенных layout
+  - Короткие анимации списков
+  - Shared-element transition «превью → статья/видео»
+  - Blur / параллакс / GPU-фильтры (не рекомендовано)
