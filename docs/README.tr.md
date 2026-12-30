@@ -1,4 +1,4 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
 Sports.ru Android uygulamasının (`ru.sports` 6.12.7) resmi olmayan, ücretsiz forku: reklamsız, işlevsellik korunarak ve ek arayüz ayarlarıyla.
 
@@ -8,13 +8,18 @@ Sports.ru Android uygulamasının (`ru.sports` 6.12.7) resmi olmayan, ücretsiz 
 
 Bu, ticari olmayan bir open-source projedir. Orijinal uygulama ve içeriğin tüm hakları ООО «Спортс.ру»'ya aittir.
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## Son sürüm
+
+En yeni APK'yı [sürümler sayfasından](https://github.com/retvil/SportsClassicVanced/releases) indirin.
 
 ## ✨ Özellikler
 
-- **Reklamsız:** bannerlar, tam ekran reklamlar, Appnext/FreeCasts ve bahis promosyonları devre dışı bırakıldı; Dagger/DI grafı korunuyor.
+- **İyileştirilmiş deneyim:** reklam modülleri yöntem seviyesinde devre dışı bırakıldı; Dagger/DI grafi korundu.
 - **Tam işlevsellik:** besleme, maç merkezi, makaleler, video, yorumlar, arama ve ayarlar.
 - **Arayüz ayarları:** yazı tipi ve görüntü kalitesi seçimi.
+- **Grafik efektleri (isteğe bağlı):** RecycledViewPool optimizasyonu, sakin liste animasyonları, akıcı geçişler — ayarlardan açılabilir.
 - **Web fallback:** desteklenmeyen içerik tipleri için ana ekrana dönmeden web sayfasında açma.
 
 ## 📖 Derleme
@@ -40,14 +45,14 @@ Betiğın yaptıkları:
 2. `decoded/unknown/` içindeki bilinmeyen kaynaklar enjekte edilir.
 3. `zipalign -p 4` ile hizalama.
 4. Hata ayıklama anahtarıyla imzalama.
-5. İmzanın doğrulanması ve `SportsClassicNoAds.apk`'nin atomik şekilde değiştirilmesi.
+5. İmzanın doğrulanması ve `SportsClassicVanced6.13.0F.apk`'nin atomik şekilde değiştirilmesi.
 
 Derlenen APK deposuna dahil değildir.
 
 ## 🚀 Kurulum
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```

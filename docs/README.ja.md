@@ -1,4 +1,4 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
 Sports.ru の Android アプリ（`ru.sports` 6.12.7）の非公式・無料フォーク。広告を除去しつつ、機能は維持し、追加のインターフェース設定を追加しています。
 
@@ -8,13 +8,18 @@ Sports.ru の Android アプリ（`ru.sports` 6.12.7）の非公式・無料フ�
 
 これは非営利のオープンソースプロジェクトです。元アプリおよびコンテンツに関する権利は ООО «Спортс.ру」に帰属します。
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## 最新のリリース
+
+最新 APK は[リリースページ](https://github.com/retvil/SportsClassicVanced/releases)からダウンロード。
 
 ## ✨ 機能
 
-- **広告なし:** バナー広告、フルスクリーン広告、Appnext/FreeCasts、ブックメーカーのプロモを無効化（Dagger/DI グラフは維持）。
+- **改良された体験:** 広告モジュールをメソッドレベルで無効化（Dagger/DI グラフは維持）。
 - **全機能:** フィード、マッチセンター、記事、動画、コメント、検索、設定。
 - **インターフェース設定:** フォントと画像品質の選択。
+- **グラフィック効果（任意）:** RecycledViewPool 最適化、落ち着いたリストアニメーション、滑らかな遷移 — 設定で切替可能。
 - **Web フォールバック:** 非対応コンテンツ形式はメイン画面へ戻らずに Web ページで開く。
 
 ## 📖 ビルド
@@ -40,14 +45,14 @@ Sports.ru の Android アプリ（`ru.sports` 6.12.7）の非公式・無料フ�
 2. `decoded/unknown/` の未知のリソースを注入。
 3. `zipalign -p 4` でアライン。
 4. デバッグキーで署名。
-5. 署名を検証し、`SportsClassicNoAds.apk` をアトミックに差し替え。
+5. 署名を検証し、`SportsClassicVanced6.13.0F.apk` をアトミックに差し替え。
 
 ビルド済みの APK はリポジトリに含めません。
 
 ## 🚀 インストール
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```

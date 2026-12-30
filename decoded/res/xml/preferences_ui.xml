@@ -16,6 +16,10 @@
         <Preference android:layout="@layout/view_preference" android:title="@string/prefs_fonts_comments" android:key="$comments_size" />
         <Preference app:layout="@layout/view_preference_divider" />
     </PreferenceCategory>
+    <PreferenceCategory android:title="@string/fork_graphics" app:layout="@layout/view_preference_category">
+        <androidx.preference.ListPreference android:title="@string/fork_graphics" android:summary="@string/fork_graphics_summary" android:key="fork_graphics" android:defaultValue="0" android:entries="@array/fork_graphics_entries" android:entryValues="@array/fork_graphics_values" app:useSimpleSummaryProvider="true" app:layout="@layout/view_preference" />
+        <Preference app:layout="@layout/view_preference_divider" />
+    </PreferenceCategory>
     <PreferenceCategory android:title="Комментарии" app:layout="@layout/view_preference_category">
         <SwitchPreferenceCompat android:title="@string/prefs_two_tier_comments" android:key="two_tier_comments" android:defaultValue="true" app:layout="@layout/view_preference" />
     </PreferenceCategory>

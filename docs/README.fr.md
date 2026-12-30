@@ -1,6 +1,6 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
-Fork non officiel gratuit de l'application Android Sports.ru (`ru.sports` 6.12.7), sans publicité, avec les fonctionnalités préservées et des réglages d'interface supplémentaires.
+Fork non officiel et amélioré de l'application Android Sports.ru (`ru.sports` 6.12.7) — mêmes fonctionnalités, interface retravaillée et optimisations de performances.
 
 - **Paquet :** `com.sportsvanced`
 - **Version :** `6.13.0F` (`versionCode 313`)
@@ -8,13 +8,18 @@ Fork non officiel gratuit de l'application Android Sports.ru (`ru.sports` 6.12.7
 
 Il s'agit d'un projet open-source non commercial. Tous les droits sur l'application et le contenu d'origine appartiennent au OOO «Спортс.ру».
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## Dernière version
+
+Téléchargez le plus récent APK depuis la [page des versions](https://github.com/retvil/SportsClassicVanced/releases).
 
 ## ✨ Fonctionnalités
 
-- **Sans publicité :** bannières, publicités plein écran, Appnext/FreeCasts et promos de bookmakers désactivés, avec préservation du graphe Dagger/DI.
+- **Expérience améliorée :** modules publicitaires désactivés au niveau des méthodes, avec préservation du graphe Dagger/DI.
 - **Fonctionnalités complètes :** flux, centre de match, articles, vidéos, commentaires, recherche et réglages.
 - **Réglages d'interface :** choix de la police et de la qualité des images.
+- **Effets graphiques (facultatif) :** optimisation de RecycledViewPool, animations de listes apaisées et transitions fluides — activables dans les réglages.
 - **Repli Web** pour les types de contenu non pris en charge, au lieu du retour à l'écran principal.
 
 ## 📖 Compilation
@@ -40,14 +45,14 @@ Le script effectue :
 2. L'insertion des ressources inconnues de `decoded/unknown/`.
 3. L'alignement `zipalign -p 4`.
 4. La signature avec la clé de debug.
-5. La vérification de la signature et le remplacement atomique de `SportsClassicNoAds.apk`.
+5. La vérification de la signature et le remplacement atomique de `SportsClassicVanced6.13.0F.apk`.
 
 L'APK compilée n'est pas incluse dans le dépôt.
 
 ## 🚀 Installation
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```

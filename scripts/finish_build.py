@@ -30,11 +30,15 @@ def main() -> None:
         "com.android.apksigner.ApkSignerTool", "verify",
         str(BUILD.ALIGNED),
     ])
-    temporary = BUILD.OUTPUT.with_name(f"{BUILD.OUTPUT.stem}-new.apk")
+    output = BUILD.ROOT / BUILD.output_apk_name()
+    for stale in BUILD.ROOT.glob("SportsClassicVanced*.apk"):
+        if stale != output:
+            stale.unlink(missing_ok=True)
+    temporary = output.with_name(f"{output.stem}-new.apk")
     temporary.unlink(missing_ok=True)
     shutil.copy2(BUILD.ALIGNED, temporary)
-    temporary.replace(BUILD.OUTPUT)
-    print(f"built {BUILD.OUTPUT} ({BUILD.OUTPUT.stat().st_size / 1024 / 1024:.1f} MB)", flush=True)
+    temporary.replace(output)
+    print(f"built {output} ({output.stat().st_size / 1024 / 1024:.1f} MB)", flush=True)
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # 📋 更新日志
 
-**[🇷🇺 Русский](../CHANGELOG.md) | [🇺🇦 Українська](CHANGELOG.uk.md) | [🇬🇧 English](CHANGELOG.en.md) | [🇰🇿 Қазақша](CHANGELOG.kk.md) | [🇩🇪 Deutsch](CHANGELOG.de.md) | [🇫🇷 Français](CHANGELOG.fr.md) | [🇪🇸 Español](CHANGELOG.es.md) | [🇯🇵 日本語](CHANGELOG.ja.md) | [🇵🇱 Polski](CHANGELOG.pl.md) | [🇹🇷 Türkçe](CHANGELOG.tr.md) | [🇨🇳 中文](CHANGELOG.zh.md) | [🇹🇼 繁體中文](CHANGELOG.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
 
 ## 🚀 [6.13.0F] - 2026-12-30
 
@@ -16,7 +16,9 @@
 ### 🔁 变更
 
 - 📦 **品牌重塑：** 包名 `ru.sports` → `com.sportsvanced`，版本 `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`。
-- 🚫 **广告禁用** — 通过 smali 方法补丁（ShowAdHolder、FullscreenAdHolder、横幅获取器、信息流包装器工厂、评论广告装饰器等），保留 Dagger/DI。
+- 🚫 **广告模块禁用** — 通过 smali 方法补丁（ShowAdHolder、FullscreenAdHolder、横幅获取器、信息流包装器工厂、评论广告装饰器等），保留 Dagger/DI。
+- 🎨 **图形效果（可选）：** 设置中的 `fork_graphics` 开关 — RecycledViewPool 优化、舒缓的列表动画、平滑过渡；默认关闭（与原版一致）。
+- 📄 **构建产物名：** `SportsClassicNoAds.apk` → `SportsClassicVanced<version>.apk`（当前为 `SportsClassicVanced6.13.0F.apk`）。
 - 🖼️ **关于页面：** 页脚移至 ScrollView 内部，避免遮挡展开的版权方行。
 
 ### 🐛 修复

@@ -30,6 +30,30 @@
     return-object p0
 .end method
 
+.method public static isGraphicsEnabled(Landroid/content/Context;)Z
+    .locals 2
+
+    invoke-static {p0}, Landroidx/preference/PreferenceManager;->getDefaultSharedPreferences(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    const-string v1, "fork_graphics"
+
+    const-string p0, "0"
+
+    invoke-interface {v0, v1, p0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "1"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
 .method public static getImageQualityName(Landroid/content/Context;)Ljava/lang/String;
     .locals 2
 

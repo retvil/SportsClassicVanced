@@ -433,4 +433,12 @@
         <item>1</item>
         <item>2</item>
     </string-array>
+    <string-array name="fork_graphics_entries">
+        <item>Выключено (как в оригинале)</item>
+        <item>Включено (все эффекты)</item>
+    </string-array>
+    <string-array name="fork_graphics_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
 </resources>

@@ -1,6 +1,6 @@
 # 📋 Changelog
 
-**[🇷🇺 Русский](../CHANGELOG.md) | [🇺🇦 Українська](CHANGELOG.uk.md) | [🇬🇧 English](CHANGELOG.en.md) | [🇰🇿 Қазақша](CHANGELOG.kk.md) | [🇩🇪 Deutsch](CHANGELOG.de.md) | [🇫🇷 Français](CHANGELOG.fr.md) | [🇪🇸 Español](CHANGELOG.es.md) | [🇯🇵 日本語](CHANGELOG.ja.md) | [🇵🇱 Polski](CHANGELOG.pl.md) | [🇹🇷 Türkçe](CHANGELOG.tr.md) | [🇨🇳 中文](CHANGELOG.zh.md) | [🇹🇼 繁體中文](CHANGELOG.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
 
 ## 🚀 [6.13.0F] - 2026-12-30
 
@@ -16,7 +16,9 @@
 ### 🔁 Zmieniono
 
 - 📦 **Zmiana nazwy:** pakiet `ru.sports` → `com.sportsvanced`, wersja `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`.
-- 🚫 **Dezaktywacja reklam** przez smali-paty (ShowAdHolder, FullscreenAdHolder, pobieracze banerów, fabryki owijek feedu, dekoratory reklam komentarzy itp.), z zachowaniem Dagger/DI.
+- 🚫 **Dezaktywacja modułów reklamowych** przez smali-paty (ShowAdHolder, FullscreenAdHolder, pobieracze banerów, fabryki owijek feedu, dekoratory reklam komentarzy itp.), z zachowaniem Dagger/DI.
+- 🎨 **Efekty graficzne (opcjonalnie):** przełącznik `fork_graphics` w ustawieniach — optymalizacja RecycledViewPool, spokojne animacje list, płynne przejścia; domyślnie wyłączone (jako w oryginale).
+- 📄 **Artefakt builda:** `SportsClassicNoAds.apk` → `SportsClassicVanced<version>.apk` (aktualnie `SportsClassicVanced6.13.0F.apk`).
 - 🖼️ **Ekran About:** stopka przeniesiona do ScrollView, aby nie zasłaniała rozłożonego wiersza właściciela praw.
 
 ### 🐛 Poprawiono

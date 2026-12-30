@@ -1,6 +1,6 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
-Unofficial free fork of the Sports.ru Android app (`ru.sports` 6.12.7) without ads, with preserved functionality and additional interface settings.
+Unofficial enhanced fork of the Sports.ru Android app (`ru.sports` 6.12.7) — same features, tuned interface, and performance optimizations.
 
 - **Package:** `com.sportsvanced`
 - **Version:** `6.13.0F` (`versionCode 313`)
@@ -8,13 +8,18 @@ Unofficial free fork of the Sports.ru Android app (`ru.sports` 6.12.7) without a
 
 This is a non-commercial open-source project. All rights to the original app and content belong to OOO "Sports.ru".
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## Latest release
+
+Download the newest APK from the [Releases](https://github.com/retvil/SportsClassicVanced/releases) page.
 
 ## ✨ Features
 
-- **Ad-free:** banners, full-screen ads, Appnext/FreeCasts, and bookmaker promos are disabled while the Dagger/DI graph is preserved.
+- **Enhanced experience:** ad modules neutralized at method level while the Dagger/DI graph is preserved.
 - **Full functionality:** feed, match center, articles, video, comments, search, and settings.
 - **Interface settings:** font selection and image quality.
+- **Graphics effects (optional):** RecycledViewPool tuning, calm list animations, and smooth transitions — switchable in Settings.
 - **Web fallback** for unsupported content types instead of returning to the main screen.
 
 ## 📖 Build
@@ -40,14 +45,14 @@ The script performs:
 2. Injects unknown resources from `decoded/unknown/`.
 3. Aligns with `zipalign -p 4`.
 4. Signs with the debug key.
-5. Verifies the signature and atomically replaces `SportsClassicNoAds.apk`.
+5. Verifies the signature and atomically replaces `SportsClassicVanced6.13.0F.apk`.
 
 The built APK is not included in the repository.
 
 ## 🚀 Install
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```

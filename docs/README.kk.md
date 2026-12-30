@@ -1,6 +1,6 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
-Sports.ru Android-тілдегі қолданбасының (`ru.sports` 6.12.7) ресми емес, тегін форкі: жарнама жоқ, функционалдылық сақталған, қосымша интерфейс параметрлері.
+Sports.ru Android қолданбасының (`ru.sports` 6.12.7) ресми емес жаңартылған форкі — функционалдылық сақталды, интерфейс жаңартулары мен өнімділік оңтайландырулары қосылды.
 
 - **Пакет:** `com.sportsvanced`
 - **Нұсқа:** `6.13.0F` (`versionCode 313`)
@@ -8,13 +8,18 @@ Sports.ru Android-тілдегі қолданбасының (`ru.sports` 6.12.7)
 
 Бұл коммерциялық емес open-source жоба. Түпнұсқа қолданба мен контент құқықтары «Спортс.ру» ЖШС-ге тиесілі.
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## Соңғы реліз
+
+Ең жаңа APK [реліздер парақшасынан](https://github.com/retvil/SportsClassicVanced/releases) жүктеңіз.
 
 ## ✨ Мүмкіндіктер
 
-- **Жарнамасыз:** баннерлер, толық экран жарнамалары, Appnext/FreeCasts және букмекерлік промо өшірілген, Dagger/DI графы сақталады.
+- **Жаңартылған тәжірибе:** жарнама модульдері тәсіл деңгейінде өшірілген, Dagger/DI графы сақталады.
 - **Толық функционалдылық:** лента, матч-орталық, мақалалар, бейне, пікірлер, іздеу және баптаулар.
 - **Интерфейс параметрлері:** қаріп пен сурет сапасын таңдау.
+- **Графикалық эффектілер (қалауыңыз бойынша):** RecycledViewPool оңтайландыруы, тыныш тізімдер анимациясы, жұмсақ өтулер — баптаулардан қосылады.
 - **Веб-фолбэк** қолдауылмайтын контент түрлері үшін басты экранға қайтарбай.
 
 ## 📖 Құрастыру
@@ -40,14 +45,14 @@ Sports.ru Android-тілдегі қолданбасының (`ru.sports` 6.12.7)
 2. `decoded/unknown/` ішінен белгісіз ресурстарды енгізу.
 3. `zipalign -p 4` теңдестіру.
 4. Тестілеу кілтімен қол қою.
-5. Қолтаңбаны тексеру және `SportsClassicNoAds.apk`-ны атомдық ауыстыру.
+5. Қолтаңбаны тексеру және `SportsClassicVanced6.13.0F.apk`-ны атомдық ауыстыру.
 
 Дайын APK репозиторийге кірмейді.
 
 ## 🚀 Орнату
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```

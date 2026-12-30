@@ -1,6 +1,6 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
-Неофіційний безкоштовний форк Android-додатка Sports.ru (`ru.sports` 6.12.7) без реклами, зі збереженням функціональності та додатковими налаштуваннями інтерфейсу.
+Неофіційний покращений форк Android-додатка Sports.ru (`ru.sports` 6.12.7) — та сама функціональність, покращений інтерфейс та оптимізації.
 
 - **Пакет:** `com.sportsvanced`
 - **Версія:** `6.13.0F` (`versionCode 313`)
@@ -8,13 +8,18 @@
 
 Це некомерційний open-source проєкт. Права на оригінальний додаток та контент належать ТОВ «Спортс.ру».
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## Останній реліз
+
+Завантажте свіжий APK на [сторінці релізів](https://github.com/retvil/SportsClassicVanced/releases).
 
 ## ✨ Можливості
 
-- **Без реклами:** вимкнено банери, повноекранну рекламу, Appnext/FreeCasts та букмекерські промо, при збереженні Dagger/DI-графу.
+- **Покращений досвід:** рекламні модулі вимкнено на рівні методів, зі збереженням Dagger/DI-графу.
 - **Повний функціонал:** стрічка, матч-центр, статті, відео, коменти, пошук і налаштування.
 - **Налаштування інтерфейсу:** вибір шрифту та якості зображень.
+- **Графічні ефекти (за бажанням):** оптимізація RecycledViewPool, спокійні анімації списків, плавні переходи — вмикаються в налаштуваннях.
 - **Веб-fallback** для непідтримуваних типів матеріалів замість повернення на головний екран.
 
 ## 📖 Збірка
@@ -40,14 +45,14 @@
 2. Ін'єкцію невідомих ресурсів з `decoded/unknown/`.
 3. Вирівнювання `zipalign -p 4`.
 4. Підпис відладковим ключем.
-5. Перевірку підпису та атомарну заміну `SportsClassicNoAds.apk`.
+5. Перевірку підпису та атомарну заміну `SportsClassicVanced6.13.0F.apk`.
 
 Готовий APK не входить до репозиторію.
 
 ## 🚀 Встановлення
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```
@@ -72,7 +77,3 @@ adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Act
 ## 📄 Ліцензія
 
 MIT
-
-## Правообладник
-
-Правообладник оригіналу: ТОВ «Спортс.ру» (ІПН: 7705933383). Використано матеріали мережевого видання sports.ru (реєстраційний запис ЗМІ ЕЛ № ФС 77 – 72927 від 25.05.2018).

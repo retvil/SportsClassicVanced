@@ -615,8 +615,27 @@
 
     invoke-virtual {v0, v1, v2}, Lcom/sportsvanced/modules/core/ui/view/ProgressView;->setStyle(J)V
 
-    .line 165
+    .line 164
     iget-object p1, p1, Lcom/sportsvanced/modules/core/databinding/FragmentListParallaxBinding;->list:Lcom/sportsvanced/modules/core/ui/view/parallax/ParallaxRecyclerView;
+
+    # FG: calm item animations only when graphics effects are enabled
+    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_fg_calm
+
+    new-instance v0, Landroidx/recyclerview/widget/SimpleItemAnimator;
+
+    invoke-direct {v0}, Landroidx/recyclerview/widget/SimpleItemAnimator;-><init>()V
+
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
+
+    :cond_fg_calm
 
     .line 166
     new-instance v0, Landroidx/recyclerview/widget/LinearLayoutManager;

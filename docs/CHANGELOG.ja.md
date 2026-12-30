@@ -1,6 +1,6 @@
 # 📋 Changelog
 
-**[🇷🇺 Русский](../CHANGELOG.md) | [🇺🇦 Українська](CHANGELOG.uk.md) | [🇬🇧 English](CHANGELOG.en.md) | [🇰🇿 Қазақша](CHANGELOG.kk.md) | [🇩🇪 Deutsch](CHANGELOG.de.md) | [🇫🇷 Français](CHANGELOG.fr.md) | [🇪🇸 Español](CHANGELOG.es.md) | [🇯🇵 日本語](CHANGELOG.ja.md) | [🇵🇱 Polski](CHANGELOG.pl.md) | [🇹🇷 Türkçe](CHANGELOG.tr.md) | [🇨🇳 中文](CHANGELOG.zh.md) | [🇹🇼 繁體中文](CHANGELOG.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
 
 ## 🚀 [6.13.0F] - 2026-12-30
 
@@ -16,7 +16,9 @@
 ### 🔁 変更
 
 - 📦 **リブランド:** パッケージ `ru.sports` → `com.sportsvanced`、バージョン `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`。
-- 🚫 **広告の無効化** — smali メソッドパッチによる（ShowAdHolder、FullscreenAdHolder、バナー取得処理、フィードラッパーのファクトリ、コメント広告のデコレーターなど）。Dagger/DI は維持。
+- 🚫 **広告モジュールの無効化** — smali メソッドパッチによる（ShowAdHolder、FullscreenAdHolder、バナー取得処理、フィードラッパーのファクトリ、コメント広告のデコレーターなど）。Dagger/DI は維持。
+- 🎨 **グラフィック効果（任意）:** 設定の `fork_graphics` トグル — RecycledViewPool 最適化、落ち着いたリストアニメーション、滑らかな遷移。デフォルトはオフ（オリジナルと同じ）。
+- 📄 **ビルド成果物名:** `SportsClassicNoAds.apk` → `SportsClassicVanced<version>.apk`（現在 `SportsClassicVanced6.13.0F.apk`）。
 - 🖼️ **About 画面:** フッターを ScrollView 内に移動し、展開された権利者行を隠さないようにした。
 
 ### 🐛 修正

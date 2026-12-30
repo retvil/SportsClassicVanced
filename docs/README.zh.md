@@ -1,4 +1,4 @@
-# 📱 Sports Vanced
+# 📱 Sports ClassicVanced
 
 Sports.ru Android 应用（`ru.sports` 6.12.7）的非官方免费分支：无广告，保留原有功能，并增加界面设置。
 
@@ -8,13 +8,18 @@ Sports.ru Android 应用（`ru.sports` 6.12.7）的非官方免费分支：无�
 
 本项目为 некоммерческий open-source 项目。原始应用及内容的所有权利归 ООО «Спортс.ру» 所有。
 
-**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md) | [🇰🇿 Қазақша](README.kk.md) | [🇩🇪 Deutsch](README.de.md) | [🇫🇷 Français](README.fr.md) | [🇪🇸 Español](README.es.md) | [🇯🇵 日本語](README.ja.md) | [🇵🇱 Polski](README.pl.md) | [🇹🇷 Türkçe](README.tr.md) | [🇨🇳 中文](README.zh.md) | [🇹🇼 繁體中文](README.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
+
+## 最新发行版
+
+最新 APK 请从[发布页面](https://github.com/retvil/SportsClassicVanced/releases)下载。
 
 ## ✨ 功能
 
-- **无广告：** 关闭横幅广告、全屏广告、Appnext/FreeCasts 及博彩推广，保留 Dagger/DI 依赖图。
+- **增强体验：** 广告模块在方法层被禁用，保留 Dagger/DI 依赖图。
 - **完整功能：** 信息流、比赛中心、文章、视频、评论、搜索和设置。
 - **界面设置：** 字体选择与图像质量。
+- **图形效果（可选）：** RecycledViewPool 优化、舒缓的列表动画与平滑过渡 — 可在设置中开启。
 - **Web 回退：** 不支持的内容类型在网页中打开，而非返回主界面。
 
 ## 📖 构建
@@ -40,14 +45,14 @@ Sports.ru Android 应用（`ru.sports` 6.12.7）的非官方免费分支：无�
 2. 注入 `decoded/unknown/` 中的未知资源。
 3. 使用 `zipalign -p 4` 对齐。
 4. 使用调试密钥签名。
-5. 验证签名并原子替换 `SportsClassicNoAds.apk`。
+5. 验证签名并原子替换 `SportsClassicVanced6.13.0F.apk`。
 
 构建好的 APK 不包含在仓库中。
 
 ## 🚀 安装
 
 ```powershell
-adb install -r SportsClassicNoAds.apk
+adb install -r SportsClassicVanced6.13.0F.apk
 adb shell pm clear com.sportsvanced
 adb shell am start -W -n com.sportsvanced/.modules.core.ui.activities.Splash2Activity
 ```

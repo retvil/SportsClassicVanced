@@ -1,6 +1,6 @@
 # 📋 Changelog
 
-**[🇷🇺 Русский](../CHANGELOG.md) | [🇺🇦 Українська](CHANGELOG.uk.md) | [🇬🇧 English](CHANGELOG.en.md) | [🇰🇿 Қазақша](CHANGELOG.kk.md) | [🇩🇪 Deutsch](CHANGELOG.de.md) | [🇫🇷 Français](CHANGELOG.fr.md) | [🇪🇸 Español](CHANGELOG.es.md) | [🇯🇵 日本語](CHANGELOG.ja.md) | [🇵🇱 Polski](CHANGELOG.pl.md) | [🇹🇷 Türkçe](CHANGELOG.tr.md) | [🇨🇳 中文](CHANGELOG.zh.md) | [🇹🇼 繁體中文](CHANGELOG.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
 
 ## 🚀 [6.13.0F] - 2026-12-30
 
@@ -9,6 +9,7 @@
 - 📱 **Назва додатку: Sports ClassicVanced.**
 - ℹ️ **About:** блок про збірку з посиланнями на оригінал (Google Play / RuStore) та репозиторій форку.
 - ⚙️ **Налаштування:** вибір шрифту (`fork_font`) та якості зображень (`fork_image_quality`) через `ForkUiPreferences`, застосовуються в `AppCompatTextHelper` і Glide `RequestManager`.
+- 🎨 **Графічні ефекти (за бажанням):** перемикач `fork_graphics` в налаштуваннях — оптимізація RecycledViewPool, спокійні анімації списків, плавні переходи; за замовчуванням вимкнено (як в оригіналі).
 - 🌐 **Веб-fallback** (`ContentNavigatorImpl.openFeedWebPage`) для непідтримуваних типів матеріалів замість мовчазного повернення на головний екран.
 - 🔧 **Відновлені відсутні layout-аліаси:** `item_iframe`, `item_html_source`, `item_raw`, `item_twitter`, `item_vimeo`, `item_match_block`, `item_instagram`, `item_linked_image`.
 - 🔧 **Відновлені `item_next_page_progress` та `publicsuffixes.gz`** для виправлення `Resources$NotFoundException` та крашів OkHttp `PublicSuffixDatabase`.
@@ -16,7 +17,8 @@
 ### 🔁 Changed
 
 - 📦 **Ребренд:** пакет `ru.sports` → `com.sportsvanced`, версія `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`.
-- 🚫 **Вимкнення реклами** через smali-патчі методів (ShowAdHolder, FullscreenAdHolder, банерні фетчері, фабрики обгортки стрічки, декоратори коментарів тощо) зі збереженням Dagger/DI.
+- 🚫 **Рекламні модулі вимкнені** через smali-патчі методів (ShowAdHolder, FullscreenAdHolder, банерні фетчері, фабрики обгортки стрічки, декоратори коментарів тощо) зі збереженням Dagger/DI.
+- 📄 **Назва збірки:** `SportsClassicVanced6.13.0F.apk` → `SportsClassicVanced<версія>.apk` (зараз `SportsClassicVanced6.13.0F.apk`).
 - 🖼️ **About-екран:** футер перенесено всередину ScrollView, щоб не перекривати розгорнуту рядок правообладника.
 
 ### 🐛 Fixed
@@ -28,7 +30,7 @@
 
 ### ✨ Added & Improved
 
-- 🎉 Перша ad-free збірка на базі `ru.sports` v6.12.7.
+- 🎉 Перша збірка з вимкненими рекламними модулями на базі `ru.sports` v6.12.7.
 - ⚙️ Налаштування шрифту та якості зображень.
 - ℹ️ About-екран з notice про форк та посиланнями.
 

@@ -12816,6 +12816,11 @@
     <public type="id" name="copyright_holder_spoiler" id="0x7f0a2000" />
     <public type="id" name="copyright_holder_toggle" id="0x7f0a2001" />
     <public type="id" name="fork_notice" id="0x7f0a2002" />
+    <public type="string" name="fork_graphics" id="0x7f130812" />
+    <public type="string" name="fork_graphics_summary" id="0x7f130813" />
+    <public type="array" name="fork_graphics_entries" id="0x7f030041" />
+    <public type="array" name="fork_graphics_values" id="0x7f030042" />
+    <public type="id" name="fork_graphics" id="0x7f0a2005" />
     <public type="id" name="fork_original_link" id="0x7f0a2003" />
     <public type="id" name="fork_source_code_link" id="0x7f0a2004" />
 </resources>

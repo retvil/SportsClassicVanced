@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 import sys
@@ -16,8 +17,21 @@ APKSIGNER_JAR = ROOT / "tools" / "bt" / "android-14" / "lib" / "apksigner.jar"
 KEYSTORE = ROOT / ".agents" / "debug.keystore"
 UNSIGNED = ROOT / "patched-unsigned-new.apk"
 ALIGNED = ROOT / "aligned-new.apk"
-OUTPUT = ROOT / "SportsClassicNoAds.apk"
 LOG = ROOT / "build.log"
+
+
+def output_apk_name() -> str:
+    """Derive the output APK file name from the app version name.
+
+    versionName "6.13.0F" -> "SportsClassicVanced6.13.0F.apk".
+    """
+    apktool_yml = DECODED / "apktool.yml"
+    text = apktool_yml.read_text(encoding="utf-8")
+    match = re.search(r"versionName:\s*['\"]?([^'\r\n]+?)['\"]?\s*$", text, re.MULTILINE)
+    if not match:
+        raise RuntimeError(f"versionName not found in {apktool_yml}")
+    version = match.group(1).strip()
+    return f"SportsClassicVanced{version}.apk"
 
 
 def run(command: list[str | Path]) -> None:
@@ -88,11 +102,15 @@ def main() -> None:
         "com.android.apksigner.ApkSignerTool", "verify",
         ALIGNED,
     ])
-    temporary_output = OUTPUT.with_name(f"{OUTPUT.stem}-new.apk")
+    output = ROOT / output_apk_name()
+    for stale in ROOT.glob("SportsClassicVanced*.apk"):
+        if stale != output:
+            stale.unlink(missing_ok=True)
+    temporary_output = output.with_name(f"{output.stem}-new.apk")
     temporary_output.unlink(missing_ok=True)
     shutil.copy2(ALIGNED, temporary_output)
-    temporary_output.replace(OUTPUT)
-    print(f"built {OUTPUT} ({OUTPUT.stat().st_size / 1024 / 1024:.1f} MB)", flush=True)
+    temporary_output.replace(output)
+    print(f"built {output} ({output.stat().st_size / 1024 / 1024:.1f} MB)", flush=True)
 
 
 if __name__ == "__main__":

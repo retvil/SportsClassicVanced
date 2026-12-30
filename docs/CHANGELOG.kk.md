@@ -1,6 +1,6 @@
 # 📋 Changelog
 
-**[🇷🇺 Русский](../CHANGELOG.md) | [🇺🇦 Українська](CHANGELOG.uk.md) | [🇬🇧 English](CHANGELOG.en.md) | [🇰🇿 Қазақша](CHANGELOG.kk.md) | [🇩🇪 Deutsch](CHANGELOG.de.md) | [🇫🇷 Français](CHANGELOG.fr.md) | [🇪🇸 Español](CHANGELOG.es.md) | [🇯🇵 日本語](CHANGELOG.ja.md) | [🇵🇱 Polski](CHANGELOG.pl.md) | [🇹🇷 Türkçe](CHANGELOG.tr.md) | [🇨🇳 中文](CHANGELOG.zh.md) | [🇹🇼 繁體中文](CHANGELOG.zh-TW.md)**
+🇷🇺 Русский · 🇺🇦 Українська · 🇬🇧 English · 🇰🇿 Қазақша · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇯🇵 日本語 · 🇵🇱 Polski · 🇹🇷 Türkçe · 🇨🇳 中文 · 🇹🇼 繁體中文
 
 ## 🚀 [6.13.0F] - 2026-12-30
 
@@ -16,7 +16,9 @@
 ### 🔁 Өзгертілді
 
 - 📦 **Ребренд:** пакет `ru.sports` → `com.sportsvanced`, нұсқа `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`.
-- 🚫 **Жарнамаларды өшіру** smali-метод патчтері арқылы (ShowAdHolder, FullscreenAdHolder, баннер фетчерлері, фид обертка фабрикалары, пікір декораторлары т.б.), Dagger/DI сақталды.
+- 🚫 **Жарнама модульдерін өшіру** smali-метод патчтері арқылы (ShowAdHolder, FullscreenAdHolder, баннер фетчерлері, фид обертка фабрикалары, пікір декораторлары т.б.), Dagger/DI сақталды.
+- 🎨 **Графикалық эффектілер (қалауыңыз бойынша):** `fork_graphics` қосқышы баптауларда — RecycledViewPool оңтайландыруы, тыныш тізімдер анимациясы, жұмсақ өтулер; әдепкі жағдайда өшірулі (түпнұсқаның өзімен бірдей).
+- 📄 **Сборка атауы:** `SportsClassicNoAds.apk` → `SportsClassicVanced<версия>.apk` (қазір `SportsClassicVanced6.13.0F.apk`).
 - 🖼️ **About-экраны:** футер ScrollView ішіне көшті, құқық иесі жолын жаппайды.
 
 ### 🐛 Түзетілді

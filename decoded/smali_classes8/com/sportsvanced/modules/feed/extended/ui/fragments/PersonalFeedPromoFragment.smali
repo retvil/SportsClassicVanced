@@ -435,22 +435,16 @@
 
     move-result-object v0
 
-    # FG: shared NoLimitRecycledViewPool across the three tag scrollers
-    new-instance v4, Lcom/sportsvanced/modules/core/ui/util/NoLimitRecycledViewPool;
+    # FG: apply shared NoLimitRecycledViewPool only when graphics effects are enabled
+    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    invoke-direct {v4}, Lcom/sportsvanced/modules/core/ui/util/NoLimitRecycledViewPool;-><init>()V
+    move-result-object v1
 
-    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->firstScroller:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-static {v1}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
 
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
+    move-result v1
 
-    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->secondScroller:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
-
-    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->thirdScroller:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
+    if-nez v1, :cond_fg_pool
 
     .line 168
     new-instance v1, Lcom/sportsvanced/modules/core/ui/adapters/InfiniteRotationAdapter;
@@ -492,6 +486,8 @@
     .line 174
     iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->secondScroller:Landroidx/recyclerview/widget/RecyclerView;
 
+    const/4 v2, 0x1
+
     invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
 
     .line 176
@@ -511,7 +507,9 @@
     .line 178
     iget-object p1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->thirdScroller:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
+    const/4 v1, 0x1
+
+    invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
 
     .line 180
     iget-object p1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->touchCatcher:Landroid/view/View;
@@ -523,6 +521,24 @@
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
     return-void
+
+    # FG: shared NoLimitRecycledViewPool across the three tag scrollers
+    :cond_fg_pool
+    new-instance v4, Lcom/sportsvanced/modules/core/ui/util/NoLimitRecycledViewPool;
+
+    invoke-direct {v4}, Lcom/sportsvanced/modules/core/ui/util/NoLimitRecycledViewPool;-><init>()V
+
+    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->firstScroller:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
+
+    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->secondScroller:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
+
+    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->thirdScroller:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
 .end method
 
 .method private static final initScrollers$lambda$8$lambda$7(Landroid/view/View;Landroid/view/MotionEvent;)Z
