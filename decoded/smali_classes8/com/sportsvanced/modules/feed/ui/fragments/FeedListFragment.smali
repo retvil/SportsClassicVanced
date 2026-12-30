@@ -629,9 +629,9 @@
 
     if-nez v0, :cond_fg_calm
 
-    new-instance v0, Landroidx/recyclerview/widget/SimpleItemAnimator;
+    new-instance v0, Lcom/sportsvanced/modules/core/ui/util/CrossfadeItemAnimator;
 
-    invoke-direct {v0}, Landroidx/recyclerview/widget/SimpleItemAnimator;-><init>()V
+    invoke-direct {v0}, Lcom/sportsvanced/modules/core/ui/util/CrossfadeItemAnimator;-><init>()V
 
     invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
