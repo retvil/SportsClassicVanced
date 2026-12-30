@@ -76,6 +76,8 @@ def main() -> None:
     parser.add_argument("--tag", default=None, help="Release tag (default: v<versionName>)")
     parser.add_argument("--name", default=None, help="Release display name (default: versionName)")
     parser.add_argument("--notes", default=None, help="Extra release notes appended to the body")
+    parser.add_argument("--notes-file", default=None, help="Markdown file whose content becomes the release body (overrides --notes)")
+    parser.add_argument("--dry-run", action="store_true", help="Print what would be done without touching GitHub")
     args = parser.parse_args()
 
     version = version_from_apktool()
@@ -84,6 +86,10 @@ def main() -> None:
     apk = apk_file()
 
     # Delete any existing release with the same tag so the asset is always fresh.
+    if args.dry_run:
+        print(f"[dry-run] would create {tag} with asset {apk.name}", flush=True)
+        return
+
     existing = subprocess.run(
         ["gh", "release", "list", "--repo", REPO, "--json", "tagName"],
         capture_output=True, text=True, cwd=ROOT, check=False,
@@ -95,18 +101,24 @@ def main() -> None:
                 run_git(["release", "delete", "--repo", REPO, tag, "--yes"])
                 print(f"deleted stale release {tag}", flush=True)
 
-    body = release_body(tag, apk, args.notes)
-    (ROOT / ".scratch" / f"release-{tag}.md").parent.mkdir(parents=True, exist_ok=True)
-    body_file = ROOT / ".scratch" / f"release-{tag}.md"
-    body_file.write_text(body, encoding="utf-8")
+    if args.notes_file:
+        body_file = Path(args.notes_file)
+        if not body_file.is_absolute():
+            body_file = ROOT / body_file
+        if not body_file.exists():
+            raise RuntimeError(f"notes file not found: {body_file}")
+    else:
+        body = release_body(tag, apk, args.notes)
+        body_file = ROOT / ".scratch" / f"release-{tag}.md"
+        body_file.parent.mkdir(parents=True, exist_ok=True)
+        body_file.write_text(body, encoding="utf-8")
 
     out = subprocess.run(
         [
             "gh", "release", "create", "--repo", REPO, tag,
             "--title", name,
             "--target", "master",
-            f"--notes-file", str(body_file),
-            "--generate-notes",
+            "--notes-file", str(body_file),
             str(apk),
         ],
         capture_output=True, text=True, cwd=ROOT, check=False,
