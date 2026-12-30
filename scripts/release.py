@@ -33,7 +33,7 @@ def version_from_apktool() -> str:
 
 
 def apk_file() -> Path:
-    apk = ROOT / f"SportsClassicVanced{version_from_apktool()}.apk"
+    apk = ROOT / f"SportsClassicVanced_{version_from_apktool()}.apk"
     if not apk.exists():
         raise RuntimeError(f"APK not found: {apk}. Run scripts/build.py first.")
     return apk

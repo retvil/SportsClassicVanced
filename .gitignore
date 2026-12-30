@@ -40,6 +40,9 @@ skills-lock.json
 
 # Scratch / local dev artifacts
 .scratch/
+
+# Local design references (open-ui, not pushed)
+references/
 tmp_orig/
 orig_res/
 *.apktool_temp
