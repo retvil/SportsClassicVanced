@@ -420,7 +420,7 @@
 .end method
 
 .method private final initScrollers(Ljava/util/List;)V
-    .locals 4
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -434,6 +434,23 @@
     invoke-direct {p0}, Lcom/sportsvanced/modules/feed/extended/ui/fragments/PersonalFeedPromoFragment;->getBinding()Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;
 
     move-result-object v0
+
+    # FG: shared NoLimitRecycledViewPool across the three tag scrollers
+    new-instance v4, Lcom/sportsvanced/modules/core/ui/util/NoLimitRecycledViewPool;
+
+    invoke-direct {v4}, Lcom/sportsvanced/modules/core/ui/util/NoLimitRecycledViewPool;-><init>()V
+
+    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->firstScroller:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
+
+    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->secondScroller:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
+
+    iget-object v1, v0, Lcom/sportsvanced/modules/feed_extended/databinding/FragmentPersonalFeedPromoBinding;->thirdScroller:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setRecycledViewPool(Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;)V
 
     .line 168
     new-instance v1, Lcom/sportsvanced/modules/core/ui/adapters/InfiniteRotationAdapter;
