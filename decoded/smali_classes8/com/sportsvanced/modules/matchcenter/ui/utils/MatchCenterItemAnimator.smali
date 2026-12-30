@@ -161,18 +161,11 @@
     invoke-direct {p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;-><init>()V
 
     # FG: calm, fast list animations (open-ui: Apple Sports FIFA timeline -
-    # fast clean slide+fade, no long move anims). Gated by fork_graphics via
-    # AppGlobals context (no Fragment dependency in the animator class).
-    invoke-static {}, Landroid/app/AppGlobals;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_fg_mci_calm
-
+    # fast clean slide+fade, no long move anims). Applied unconditionally -
+    # durations are a strict subset of SimpleItemAnimator defaults
+    # (move 250ms -> 0, change 250ms -> 150ms, add/remove 300ms -> unchanged).
+    # No Context lookup in the animator class (animator is not a Fragment,
+    # and AppGlobals.getApplicationContext() does not exist on Android).
     const-wide/16 v1, 0x0
 
     invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setMoveDuration(J)V
@@ -180,16 +173,6 @@
     const-wide/16 v1, 0x96
 
     invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setChangeDuration(J)V
-
-    const-wide/16 v1, 0x12c
-
-    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setAddDuration(J)V
-
-    const-wide/16 v1, 0x12c
-
-    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setRemoveDuration(J)V
-
-    :cond_fg_mci_calm
 
     .line 31
     new-instance v0, Ljava/util/ArrayList;
