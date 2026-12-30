@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="item_html_source">@layout/item_webview</item>
+    <item type="layout" name="item_iframe">@layout/item_webview</item>
+    <item type="layout" name="item_instagram">@layout/item_webview</item>
+    <item type="layout" name="item_linked_image">@layout/item_img</item>
+    <item type="layout" name="item_match_block">@layout/item_webview</item>
+    <item type="layout" name="item_raw">@layout/item_webview</item>
+    <item type="layout" name="item_twitter">@layout/item_webview</item>
+    <item type="layout" name="item_vimeo">@layout/item_webview</item>
+</resources>
