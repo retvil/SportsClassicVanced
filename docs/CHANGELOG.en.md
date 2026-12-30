@@ -1,6 +1,6 @@
 # 📋 Changelog
 
-*[🇷🇺 Русский](../CHANGELOG.md)** | [🇬🇧 English](CHANGELOG.en.md)
+**[🇷🇺 Русский](../CHANGELOG.md) | [🇺🇦 Українська](CHANGELOG.uk.md) | [🇬🇧 English](CHANGELOG.en.md)**
 
 ## 🚀 [6.13.0F] - 2026-12-30
 

@@ -8,7 +8,7 @@ Unofficial free fork of the Sports.ru Android app (`ru.sports` 6.12.7) without a
 
 This is a non-commercial open-source project. All rights to the original app and content belong to OOO "Sports.ru".
 
-**[🇷🇺 Русский](../README.md) | [🇬🇧 English](README.md)**
+**[🇷🇺 Русский](../README.md) | [🇺🇦 Українська](README.uk.md) | [🇬🇧 English](README.en.md)**
 
 ## ✨ Features
 
