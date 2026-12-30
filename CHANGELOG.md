@@ -1,40 +1,37 @@
-# Changelog
+# 📋 Changelog
 
-All notable changes to this project will be documented in this file.
+*[🇷🇺 Русский](CHANGELOG.md)** | [🇬🇧 English](docs/CHANGELOG.en.md)
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+## 🚀 [6.13.0F] - 2026-12-30
 
-## [6.13.0F] - 2026-12-30
+### ✨ Added & Improved
 
-### Added
+- 📱 **Название приложения: Sports ClassicVanced.**
+- ℹ️ **About:** блок про сборку с ссылками на оригинал (Google Play / RuStore) и репозиторий форка.
+- ⚙️ **Настройки:** выбор шрифта (`fork_font`) и качества изображений (`fork_image_quality`) через `ForkUiPreferences`, применяются в `AppCompatTextHelper` и Glide `RequestManager`.
+- 🌐 **Веб-fallback** (`ContentNavigatorImpl.openFeedWebPage`) для неподдерживаемых типов материалов вместо молчаливого возврата на главную.
+- 🔧 **Восстановлены отсутствующие layout-алиасы:** `item_iframe`, `item_html_source`, `item_raw`, `item_twitter`, `item_vimeo`, `item_match_block`, `item_instagram`, `item_linked_image`.
+- 🔧 **Восстановлены `item_next_page_progress` и `publicsuffixes.gz`** для исправления `Resources$NotFoundException` и крэшей OkHttp `PublicSuffixDatabase`.
 
-- App name: **Sports ClassicVanced**.
-- About screen: fork notice block with links to the original app (Google Play / RuStore) and the fork source code repository.
-- Settings: font selection (`fork_font`) and image quality (`fork_image_quality`) via `ForkUiPreferences`, applied in `AppCompatTextHelper` and Glide `RequestManager`.
-- Web fallback (`ContentNavigatorImpl.openFeedWebPage`) for unsupported content types instead of silently returning to the main screen.
-- Restored `item_next_page_progress` layout and `publicsuffixes.gz` to fix `Resources$NotFoundException` and OkHttp `PublicSuffixDatabase` crashes.
-- Restored missing layout aliases: `item_iframe`, `item_html_source`, `item_raw`, `item_twitter`, `item_vimeo`, `item_match_block`, `item_instagram`, `item_linked_image`.
-- `FG-RESULTS.md` — graphics performance baselines and FG step-1 measurement.
+### 🔁 Changed
 
-### Changed
+- 📦 **Ребренд:** пакет `ru.sports` → `com.sportsvanced`, версия `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`.
+- 🚫 **Отключение рекламы** через smali-патчи методов (ShowAdHolder, FullscreenAdHolder, баннерные фетчеры, фабрики обёрток фида, декораторы комментариев и т.д.) с сохранением Dagger/DI.
+- 🖼️ **About-экран:** футер перенесён внутрь ScrollView, чтобы не перекрывать раскрытую строку правообладателя.
 
-- Rebranded package `ru.sports` → `com.sportsvanced`, version `6.13.0F` / `versionCode 313` / `BuildConfig 0x139`.
-- Ad SDKs neutralized via smali method patches (ShowAdHolder, FullscreenAdHolder, banner fetchers, feed wrapper factories, comment ad decorators, etc.) to preserve Dagger/DI.
-- About screen layout: footer moved inside the ScrollView so it does not overlap the revealed copyright holder line.
+### 🐛 Fixed
 
-### Fixed
+- 🔗 `FeedHelper.getVideoUrl` теперь URL-safe.
+- 📄 Блоки iframe/web/raw в статьях больше не падают с `Resources$NotFoundException` при открытии.
 
-- `FeedHelper.getVideoUrl` made URL-safe.
-- Article content blocks with iframes/web/raw no longer crash with `Resources$NotFoundException` on open.
+## 🚀 [6.12.8F]
 
-## [6.12.8F]
+### ✨ Added & Improved
 
-### Added
-
-- Initial ad-free rebrand of `ru.sports` v6.12.7.
-- Font and image quality settings.
-- About screen with fork notice and links.
+- 🎉 Первая ad-free сборка на базе `ru.sports` v6.12.7.
+- ⚙️ Настройки шрифта и качества изображений.
+- ℹ️ About-экран с notice о форке и ссылками.
 
 ## [6.12.7]
 
-- Original Sports.ru release.
+- Оригинальный релиз Sports.ru.
