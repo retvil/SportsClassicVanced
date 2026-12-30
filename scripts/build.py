@@ -23,7 +23,7 @@ LOG = ROOT / "build.log"
 def output_apk_name() -> str:
     """Derive the output APK file name from the app version name.
 
-    versionName "6.13.0F" -> "SportsClassicVanced6.13.0F.apk".
+    versionName "6.13.0F" -> "SportsClassicVanced_6.13.0F.apk".
     """
     apktool_yml = DECODED / "apktool.yml"
     text = apktool_yml.read_text(encoding="utf-8")
@@ -31,7 +31,7 @@ def output_apk_name() -> str:
     if not match:
         raise RuntimeError(f"versionName not found in {apktool_yml}")
     version = match.group(1).strip()
-    return f"SportsClassicVanced{version}.apk"
+    return f"SportsClassicVanced_{version}.apk"
 
 
 def run(command: list[str | Path]) -> None:

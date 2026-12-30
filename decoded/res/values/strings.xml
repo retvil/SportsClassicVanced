@@ -2123,6 +2123,6 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="fork_original_link">Оригинальное приложение: <a href="https://play.google.com/store/apps/details?id=ru.sports">Google Play</a> · <a href="https://app.ru-store.ru/ru.sports">RuStore</a></string>
     <string name="fork_source_code_link">Исходный код Fork: <a href="https://github.com/retvil/SportsClassicVanced">GitHub репозитория</a></string>
     <string name="fork_graphics">Графические эффекты</string>
-    <string name="fork_graphics_summary">RecycledViewPool, спокойные анимации и плавные переходы. По умолчанию выключено — как в оригинале.</string>
+    <string name="fork_graphics_summary">RecycledViewPool, спокойные анимации ленты и матч-центра. По умолчанию выключено — как в оригинале.</string>
 
 </resources>
