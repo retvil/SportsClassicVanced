@@ -8,7 +8,7 @@
 
 Это некоммерческий open-source проект. Права на оригинальное приложение и контент принадлежат ООО «Спортс.ру».
 
-**[🇷🇺 Русский](README.md) | [🇺🇦 Українська](docs/README.uk.md) | [🇬🇧 English](docs/README.en.md)**
+**[🇷🇺 Русский](README.md) | [🇺🇦 Українська](docs/README.uk.md) | [🇬🇧 English](docs/README.en.md) | [🇰🇿 Қазақша](docs/README.kk.md) | [🇩🇪 Deutsch](docs/README.de.md) | [🇫🇷 Français](docs/README.fr.md) | [🇪🇸 Español](docs/README.es.md) | [🇯🇵 日本語](docs/README.ja.md) | [🇵🇱 Polski](docs/README.pl.md) | [🇹🇷 Türkçe](docs/README.tr.md) | [🇨🇳 中文](docs/README.zh.md) | [🇹🇼 繁體中文](docs/README.zh-TW.md)**
 
 ## ✨ Возможности
 

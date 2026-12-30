@@ -1,6 +1,6 @@
 # 📋 Changelog
 
-**[🇷🇺 Русский](CHANGELOG.md) | [🇺🇦 Українська](docs/CHANGELOG.uk.md) | [🇬🇧 English](docs/CHANGELOG.en.md)**
+**[🇷🇺 Русский](CHANGELOG.md) | [🇺🇦 Українська](docs/CHANGELOG.uk.md) | [🇬🇧 English](docs/CHANGELOG.en.md) | [🇰🇿 Қазақша](docs/CHANGELOG.kk.md) | [🇩🇪 Deutsch](docs/CHANGELOG.de.md) | [🇫🇷 Français](docs/CHANGELOG.fr.md) | [🇪🇸 Español](docs/CHANGELOG.es.md) | [🇯🇵 日本語](docs/CHANGELOG.ja.md) | [🇵🇱 Polski](docs/CHANGELOG.pl.md) | [🇹🇷 Türkçe](docs/CHANGELOG.tr.md) | [🇨🇳 中文](docs/CHANGELOG.zh.md) | [🇹🇼 繁體中文](docs/CHANGELOG.zh-TW.md)**
 
 ## 🚀 [6.13.0F] - 2026-12-30
 
