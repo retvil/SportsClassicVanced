@@ -160,9 +160,10 @@
     .line 25
     invoke-direct {p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;-><init>()V
 
-    # FG: when graphics effects are enabled, make match-center list animations calm/fast
-    # (open-ui: Apple Sports FIFA timeline - fast clean slide+fade, no long move anims)
-    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    # FG: calm, fast list animations (open-ui: Apple Sports FIFA timeline -
+    # fast clean slide+fade, no long move anims). Gated by fork_graphics via
+    # AppGlobals context (no Fragment dependency in the animator class).
+    invoke-static {}, Landroid/app/AppGlobals;->getApplicationContext()Landroid/content/Context;
 
     move-result-object v0
 
