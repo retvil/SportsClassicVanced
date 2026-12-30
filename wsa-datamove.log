@@ -1,9 +1,0 @@
-﻿Moving Android's data to D:\WSA\data
-WSA-Next.exe : [FAIL] There is no Android data to move yet: start Android once first.
-D:\Project\SportsClassicVanced\.scratch\wsa-datamove.ps1:2 знак:1
-+ & $exe data-folder 'D:\WSA\data' 2>&1 | Out-File 'D:\Project\SportsCl ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: ([FAIL] There is...oid once first.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-exit=1

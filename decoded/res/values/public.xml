@@ -8704,6 +8704,8 @@
     <public type="layout" name="item_header_spinner_dropdown" id="0x7f0d01a2" />
     <public type="layout" name="item_header_spinner_head" id="0x7f0d01a3" />
     <public type="layout" name="item_hockey_table" id="0x7f0d01a4" />
+    <public type="layout" name="item_html_source" id="0x7f0d01a5" />
+    <public type="layout" name="item_iframe" id="0x7f0d01a6" />
     <public type="layout" name="item_img" id="0x7f0d01a7" />
     <public type="layout" name="item_index_matches_block" id="0x7f0d01a8" />
     <public type="layout" name="item_index_poll" id="0x7f0d01a9" />
