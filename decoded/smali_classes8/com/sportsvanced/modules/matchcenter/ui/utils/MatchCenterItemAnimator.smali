@@ -155,10 +155,40 @@
 .end method
 
 .method public constructor <init>()V
-    .locals 1
+    .locals 3
 
     .line 25
     invoke-direct {p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;-><init>()V
+
+    # FG: when graphics effects are enabled, make match-center list animations calm/fast
+    # (open-ui: Apple Sports FIFA timeline - fast clean slide+fade, no long move anims)
+    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_fg_mci_calm
+
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setMoveDuration(J)V
+
+    const-wide/16 v1, 0x96
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setChangeDuration(J)V
+
+    const-wide/16 v1, 0x12c
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setAddDuration(J)V
+
+    const-wide/16 v1, 0x12c
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setRemoveDuration(J)V
+
+    :cond_fg_mci_calm
 
     .line 31
     new-instance v0, Ljava/util/ArrayList;
