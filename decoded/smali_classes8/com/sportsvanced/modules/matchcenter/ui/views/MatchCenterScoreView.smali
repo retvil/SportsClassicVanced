@@ -164,21 +164,11 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
-    new-instance v0, Landroidx/constraintlayout/widget/ConstraintSet;
-
-    invoke-direct {v0}, Landroidx/constraintlayout/widget/ConstraintSet;-><init>()V
-
-    .line 8
-    invoke-virtual {v0, p0}, Landroidx/constraintlayout/widget/ConstraintSet;->clone(Landroidx/constraintlayout/widget/ConstraintLayout;)V
-
-    .line 126
+    # FG step 8: per-frame progress reveal via scaleX (GPU transform) instead of
+    # a ConstraintSet clone+constrainPercentWidth+applyTo (full layout re-solve)
     iget-object v1, p0, Lcom/sportsvanced/modules/matchcenter/ui/views/MatchCenterScoreView;->binding:Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;
 
     iget-object v1, v1, Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;->progress:Landroid/view/View;
-
-    invoke-virtual {v1}, Landroid/view/View;->getId()I
-
-    move-result v1
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
@@ -194,10 +184,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v1, p1}, Landroidx/constraintlayout/widget/ConstraintSet;->constrainPercentWidth(IF)V
-
-    .line 10
-    invoke-virtual {v0, p0}, Landroidx/constraintlayout/widget/ConstraintSet;->applyTo(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    invoke-virtual {v1, p1}, Landroid/view/View;->setScaleX(F)V
 
     return-void
 .end method
@@ -512,6 +499,18 @@
 .method public final setMatchProgress(FZ)V
     .locals 2
 
+    # FG step 8: progress bar is now a full-width view (layout percent 1.0)
+    # revealed by scaleX (GPU transform, left pivot) instead of a per-frame
+    # ConstraintSet re-solve — the old per-frame clone+applyTo was the main
+    # match-center jank source when live matches showed a progress bar.
+    iget-object v0, p0, Lcom/sportsvanced/modules/matchcenter/ui/views/MatchCenterScoreView;->binding:Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;
+
+    iget-object v0, v0, Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;->progress:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setPivotX(F)V
+
     if-eqz p2, :cond_0
 
     const/4 p2, 0x2
@@ -550,26 +549,11 @@
 
     .line 7
     :cond_0
-    new-instance p2, Landroidx/constraintlayout/widget/ConstraintSet;
+    iget-object p2, p0, Lcom/sportsvanced/modules/matchcenter/ui/views/MatchCenterScoreView;->binding:Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;
 
-    invoke-direct {p2}, Landroidx/constraintlayout/widget/ConstraintSet;-><init>()V
+    iget-object p2, p2, Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;->progress:Landroid/view/View;
 
-    .line 8
-    invoke-virtual {p2, p0}, Landroidx/constraintlayout/widget/ConstraintSet;->clone(Landroidx/constraintlayout/widget/ConstraintLayout;)V
-
-    .line 133
-    iget-object v0, p0, Lcom/sportsvanced/modules/matchcenter/ui/views/MatchCenterScoreView;->binding:Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;
-
-    iget-object v0, v0, Lcom/sportsvanced/modules/match_center/databinding/ViewMatchCenterScoreBinding;->progress:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getId()I
-
-    move-result v0
-
-    invoke-virtual {p2, v0, p1}, Landroidx/constraintlayout/widget/ConstraintSet;->constrainPercentWidth(IF)V
-
-    .line 10
-    invoke-virtual {p2, p0}, Landroidx/constraintlayout/widget/ConstraintSet;->applyTo(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    invoke-virtual {p2, p1}, Landroid/view/View;->setScaleX(F)V
 
     .line 136
     :goto_0
