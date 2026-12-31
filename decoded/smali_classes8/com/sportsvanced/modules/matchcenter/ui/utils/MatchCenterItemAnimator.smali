@@ -170,9 +170,18 @@
 
     invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setMoveDuration(J)V
 
-    const-wide/16 v1, 0x96
+    const-wide/16 v1, 0x64
 
     invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setChangeDuration(J)V
+
+    # FG step 7: zero add/remove durations for the match center - live-updating
+    # match rows swap in place via the 100ms change-anim; a 300ms add/remove
+    # fade on top of it is pure overhead (holders are recycled, no content lost)
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setAddDuration(J)V
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setRemoveDuration(J)V
 
     .line 31
     new-instance v0, Ljava/util/ArrayList;
