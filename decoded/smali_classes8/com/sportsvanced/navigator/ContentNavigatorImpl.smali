@@ -250,17 +250,19 @@
 
     move-result-object p2
 
-    # FG: when fork_graphics is enabled, open content with a fast fade
-    # ActivityOption (open-ui Shared Element step 1 - lightweight)
+    # FG: when fork_graphics is enabled, open content with a fade
+    # ActivityOption built from the app's own valid fade anim resources
+    # (anim_fade_in/anim_fade_out) — a real, lightweight preview->material
+    # transition without transitionName wiring (no back-nav risk).
     invoke-static {p4}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
 
     move-result v1
 
     if-eqz v1, :cond_fg_no_activity_option
 
-    const/4 v1, 0x1
+    const v1, 0x7f01000c
 
-    const/4 v2, 0x2
+    const v2, 0x7f01000d
 
     invoke-static {v1, v2}, Landroid/app/ActivityOptions;->makeCustomAnimation(II)Landroid/app/ActivityOptions;
 
