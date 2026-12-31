@@ -304,6 +304,15 @@
 
     invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
+    # FG step 9: skip the Glide load while the holder view is detached
+    # (recycled mid-scroll). Uses v3 (dead after the checkNotNull call above,
+    # next read is sget v3) - no DEX verifier register-liveness conflict.
+    invoke-virtual {v2}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_fg_skip_img_load
+
     .line 51
     sget v3, Lcom/sportsvanced/modules/feed/R$drawable;->img_placeholder:I
 
@@ -334,6 +343,7 @@
 
     invoke-interface {v0, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
+    :cond_fg_skip_img_load
     return-void
 .end method
 

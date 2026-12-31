@@ -5,9 +5,20 @@
 
 # direct methods
 .method public constructor <init>()V
-    .locals 0
+    .locals 3
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;-><init>()V
+
+    # FG step 9: calmer, shorter item anims for the content list - move 250 -> 0,
+    # change 250 -> 100 (strict subset of SimpleItemAnimator defaults, no
+    # behavioral change beyond duration; add/remove unchanged).
+    const-wide/16 v1, 0x0
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setMoveDuration(J)V
+
+    const-wide/16 v1, 0x64
+
+    invoke-virtual {p0, v1, v2}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setChangeDuration(J)V
 
     return-void
 .end method
