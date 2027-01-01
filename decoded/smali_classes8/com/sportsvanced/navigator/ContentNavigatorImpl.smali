@@ -201,7 +201,7 @@
 .end method
 
 .method private final openContent(Lcom/sportsvanced/modules/core/config/IRouter;Ljava/lang/Class;Lcom/sportsvanced/modules/core/api/datasource/params/source/SourceParams;Lcom/sportsvanced/modules/feed/ui/items/FeedItem;Ljava/lang/String;)V
-    .locals 5
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<SP::",
@@ -220,6 +220,16 @@
 
     .line 168
     sget-object v0, Lcom/sportsvanced/modules/feed/ui/fragments/ContentFlowFragment;->Companion:Lcom/sportsvanced/modules/feed/ui/fragments/ContentFlowFragment$Companion;
+
+    # FG step 10: save feedId (wide) and image URL before p4 is consumed
+    # by toItemParams below. v2-v3 = feedId, v4 = image URL (String).
+    invoke-virtual {p4}, Lcom/sportsvanced/modules/feed/ui/items/FeedItem;->getFeedId()J
+
+    move-result-wide v2
+
+    invoke-virtual {p4}, Lcom/sportsvanced/modules/feed/ui/items/FeedItem;->getImage()Ljava/lang/String;
+
+    move-result-object v4
 
     .line 171
     invoke-static {p4}, Lcom/sportsvanced/modules/feed/ui/items/FeedItemKt;->toItemParams(Lcom/sportsvanced/modules/feed/ui/items/FeedItem;)Lcom/sportsvanced/modules/core/api/datasource/params/ItemParams;
@@ -250,27 +260,75 @@
 
     move-result-object p2
 
-    # FG: when fork_graphics is enabled, open content with a fade
-    # ActivityOption built from the app's own valid fade anim resources
-    # (anim_fade_in/anim_fade_out) — a real, lightweight preview->material
-    # transition without transitionName wiring (no back-nav risk).
+    # FG step 10 (full shared-element, fork_graphics-gated): pair the feed
+    # preview image with the article's lead image by a deterministic
+    # transitionName "com.sportsvanced:shared_content:<feedId>".
+    # v2-v3 hold the saved feedId, v4 holds the saved image URL (captured
+    # at method entry before p4 was reused). p4 is now the Context.
     invoke-static {p4}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
 
     move-result v1
 
     if-eqz v1, :cond_fg_no_activity_option
 
-    const v1, 0x7f01000c
+    # Build the shared transitionName: "com.sportsvanced:shared_content:<feedId>"
+    # via String.valueOf(J) (String.concat has no long overload).
+    # v5 = valueOf(feedId); v1 = prefix + v5 = full transitionName.
+    const-string v1, "com.sportsvanced:shared_content:"
 
-    const v2, 0x7f01000d
+    invoke-static {v2, v3}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
 
-    invoke-static {v1, v2}, Landroid/app/ActivityOptions;->makeCustomAnimation(II)Landroid/app/ActivityOptions;
+    move-result-object v5
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    # Carry the full transitionName under a fixed key so ContentActivity can
+    # set the matching transitionName on its lead image.
+    const-string v1, "com.sportsvanced:shared_content"
+
+    invoke-virtual {p2, v1, v5}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    # Carry the image URL as a secondary extra (verification / fallback).
+    if-eqz v4, :cond_fg_no_shared_image
+
+    const-string v1, "com.sportsvanced:shared_image"
+
+    invoke-virtual {p2, v1, v4}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    :cond_fg_no_shared_image
+
+    # Build ActivityOptions for the scale-up "preview -> material" transition
+    # and apply them via the two-arg launch -- the ONLY form that honors
+    # ActivityOptions (IRouter.startActivity takes a single Intent and would
+    # silently drop the options). The valid framework factory is
+    # makeScaleUpAnimation(View sourceView, int sourceBackground, int width,
+    # int height) -- (Landroid/view/View;IIII), confirmed against the app's
+    # own androidx ActivityOptionsCompat (line 108); makeSharedElement has no
+    # (View,String) overload. Passing a null source view keeps this call site
+    # free of RecyclerView/ViewHolder plumbing; the destination lead image
+    # pairs by the deterministic transitionName carried in the extras above,
+    # so the entrance is a Material scale-up instead of the default slide.
+    # Register audit: v1 is free here (last used as the boolean flag at
+    # 270 / the extra key at 296, both consumed); v5 held the full
+    # transitionName (consumed at putExtra 291) and is reused as the four
+    # int args; the wide v2-v3 feedId was consumed by String.valueOf at 279.
+    const/4 v1, 0x0
+
+    const/4 v5, 0x0
+
+    invoke-static {v1, v5, v5, v5, v5}, Landroid/app/ActivityOptions;->makeScaleUpAnimation(Landroid/view/View;IIII)Landroid/app/ActivityOptions;
 
     move-result-object v1
 
-    const-string v2, "android:activityOptions"
+    invoke-virtual {v1}, Landroid/app/ActivityOptions;->toBundle()Landroid/os/Bundle;
 
-    invoke-virtual {p2, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
+    move-result-object v5
+
+    invoke-virtual {p4, p2, v5}, Landroid/content/Context;->startActivity(Landroid/content/Intent;Landroid/os/Bundle;)V
+
+    return-void
 
     :cond_fg_no_activity_option
     .line 179
