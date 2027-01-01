@@ -14,6 +14,7 @@ finalize-variants.log
 make-variants-*.log
 variant-*.log
 test*.log
+base-*.log
 crash-log.txt
 base-flow*.json
 base-acceptance*.json
@@ -40,6 +41,16 @@ skills-lock.json
 
 # Scratch / local dev artifacts
 .scratch/
+fg*.png
+fg-*.txt
+scratch_*.png
+build-log*.txt
+gh-login.log
+variant-*.json
+variant-*.csv
+variant-log*.txt
+variant-*-raw.txt
+decoded/build/
 
 # Local design references (open-ui, not pushed)
 references/
@@ -66,3 +77,7 @@ PATCHES.md
 .agents/
 *.keystore
 *.jks
+
+# Local WSA dev helpers
+scripts/fg_toggle.py
+scripts/fg-prefs-tmp/
