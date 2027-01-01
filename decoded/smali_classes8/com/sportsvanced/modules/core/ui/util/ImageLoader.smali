@@ -204,10 +204,32 @@
     if-eqz v1, :cond_3
 
     .line 62
+    # FG step 16: fork_graphics gate. The default disk cache strategy for
+    # feed images is DATA - it caches only the source bytes, so every
+    # re-bind after a memory-cache eviction re-decodes + re-scales the
+    # image. RESOURCE caches the decoded, transformed result instead;
+    # loadAndScaleFullWidth in this class already uses RESOURCE.
+    # Enabled -> RESOURCE, disabled -> legacy DATA.
+    iget-object v1, p0, Lcom/sportsvanced/modules/core/ui/util/ImageLoader;->context:Landroid/content/Context;
+
+    invoke-static {v1}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_fg_legacy
+
+    sget-object v1, Lcom/bumptech/glide/load/engine/DiskCacheStrategy;->RESOURCE:Lcom/bumptech/glide/load/engine/DiskCacheStrategy;
+
+    const-string v3, "RESOURCE"
+
+    goto :cond_fg_ok
+
+    :cond_fg_legacy
     sget-object v1, Lcom/bumptech/glide/load/engine/DiskCacheStrategy;->DATA:Lcom/bumptech/glide/load/engine/DiskCacheStrategy;
 
     const-string v3, "DATA"
 
+    :cond_fg_ok
     invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
     move-object v8, v1
