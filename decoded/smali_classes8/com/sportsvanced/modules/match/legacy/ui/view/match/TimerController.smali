@@ -323,7 +323,30 @@
     .line 93
     new-instance v0, Lcom/sportsvanced/modules/match/legacy/ui/view/match/TimerController$Timer;
 
+    iget-object v1, p0, Lcom/sportsvanced/modules/match/legacy/ui/view/match/TimerController;->view:Lcom/sportsvanced/modules/match/legacy/ui/view/match/TimerOptionMenuView;
+
+    if-eqz v1, :fg_tick_default
+
+    invoke-virtual {v1}, Lcom/sportsvanced/modules/match/legacy/ui/view/match/TimerOptionMenuView;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    if-eqz v2, :fg_tick_default
+
+    invoke-static {v2}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-nez v1, :fg_tick_default
+
+    const-wide/16 v9, 0x3e8
+
+    goto :fg_tick_done
+
+    :fg_tick_default
     const-wide/16 v9, 0xc8
+
+    :fg_tick_done
 
     move-object v5, v0
 
