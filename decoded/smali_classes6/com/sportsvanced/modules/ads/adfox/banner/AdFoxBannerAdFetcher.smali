@@ -180,11 +180,18 @@
 .end method
 
 .method public loadBanner(Lcom/sportsvanced/modules/ads/framework/unite/AdUnit;Lcom/sportsvanced/modules/ads/framework/banner/AdaptiveData;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerLoaded;Lcom/sportsvanced/modules/ads/framework/banner/BannerAdLoader$OnBannerFailedToLoaded;)Lcom/sportsvanced/modules/ads/framework/banner/BannerAd;
-    .locals 2
+    .locals 3
 
+    # FG step 14: the ad-free stub (e61ed527a) dropped the const-string for
+    # checkNotNullParameter(Object;String;), leaving a 1-register invoke for a
+    # 2-arg signature -> VerifyError when the class first verified (match
+    # center chat tab). .locals 3 makes v2 a real local again (p0 shifts to v3,
+    # symbolic p-references remap automatically).
     iget-object v0, p0, Lcom/sportsvanced/modules/ads/adfox/banner/AdFoxBannerAdFetcher;->context:Landroid/content/Context;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v2, "context"
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/yandex/mobile/ads/banner/BannerAdView;
 
