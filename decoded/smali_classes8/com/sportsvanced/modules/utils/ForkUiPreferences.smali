@@ -190,6 +190,12 @@
 
     if-nez v0, :cond_apply
 
+    invoke-static {p0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_apply
+
     return-object p1
 
     :cond_apply
