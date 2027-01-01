@@ -627,7 +627,11 @@
 
     move-result v0
 
-    if-nez v0, :cond_fg_calm
+    # FG step 12: fix inverted gate polarity. cond_fg_calm label sits AFTER
+    # the gated block, so if-nez skipped CrossfadeItemAnimator + step 11
+    # (setHasFixedSize/itemViewCacheSize) whenever graphics were ENABLED.
+    # if-eqz: disabled -> jump past block, enabled -> apply block.
+    if-eqz v0, :cond_fg_calm
 
     new-instance v0, Lcom/sportsvanced/modules/core/ui/util/CrossfadeItemAnimator;
 
