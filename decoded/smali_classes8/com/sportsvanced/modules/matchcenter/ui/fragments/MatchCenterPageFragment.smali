@@ -1871,6 +1871,43 @@
 
     invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
+    # FG step 17: match-center list gets a larger detached view cache when
+    # graphics are enabled. A/B on WSA (same protocol, 15 swipes):
+    #   baseline / gate off        total med 3.40-3.42
+    #   + PreCachingLayoutManager  total med 4.06-4.18  (+0.7ms, no win)
+    #   + cache 10 only            total med 3.33       (neutral/better)
+    # The match list is short cheap rows; the 600px extraLayoutSpace only
+    # adds per-frame layout cost, so the PCLM swap was dropped and the
+    # XML LinearLayoutManager (which the .line 179 block already configures
+    # with setRecycleChildrenOnDetach) is kept as-is.
+    # Wide method (.locals 22) register audit at this point:
+    #   v0 = p0 LIVE (lambda .line 183)
+    #   v1 = binding LIVE
+    #   v4 = "list" string LIVE until checkNotNullExpressionValue at .line 188
+    #   v6 = 0x0 mask LIVE until ListDiscoveryHelper.attach$default .line 188
+    #   v13 = 0x1 flag LIVE (setHasFixedSize / setRecycleChildrenOnDetach)
+    #   v3 = animator, DEAD (consumed by setItemAnimator above)
+    #   v5 = DEAD (last read by checkNotNull at .line 177)
+    # Only v3/v5 are free. Context via p0 range form (v0 holds p0 but is
+    # live; same pattern as requireContext below).
+    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v3
+
+    invoke-static {v3}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_fg_cache_default
+
+    iget-object v3, v1, Lcom/sportsvanced/modules/match_center/databinding/FragmentMatchCenterPageBinding;->list:Landroidx/recyclerview/widget/RecyclerView;
+
+    const/16 v5, 0xa
+
+    invoke-virtual {v3, v5}, Landroidx/recyclerview/widget/RecyclerView;->setItemViewCacheSize(I)V
+
+    :cond_fg_cache_default
+
     .line 179
     iget-object v2, v1, Lcom/sportsvanced/modules/match_center/databinding/FragmentMatchCenterPageBinding;->list:Landroidx/recyclerview/widget/RecyclerView;
 
