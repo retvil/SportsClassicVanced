@@ -635,6 +635,20 @@
 
     invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
+    # FG step 11: feed list has fixed full-screen size (fragment_list_parallax:
+    # list = fill_parent in the fragment container), so skip re-measuring on
+    # every adapter notify and keep a slightly larger view cache — same pattern
+    # FeedContentFragment already uses (setHasFixedSize(true) +
+    # setItemViewCacheSize(10), FeedContentFragment.smali:4171/4176).
+    # v0 is dead here (last set to the animator just consumed by setItemAnimator).
+    const/4 v0, 0x1
+
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
+
+    const/16 v0, 0xa
+
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setItemViewCacheSize(I)V
+
     :cond_fg_calm
 
     .line 166
