@@ -656,14 +656,33 @@
     :cond_fg_calm
 
     .line 166
-    new-instance v0, Landroidx/recyclerview/widget/LinearLayoutManager;
-
+    # FG step 13: PreCachingLayoutManager (same class the article screen uses,
+    # FeedContentFragment) when graphics effects are enabled - prefetches
+    # off-screen items so bind/decode work happens ahead of scroll. Falls back
+    # to plain LinearLayoutManager when disabled. v1/v2 are dead here (last
+    # read was ProgressView->setStyle above the gate) - no liveness conflict.
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
+    invoke-static {v1}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_fg_lm_default
+
+    new-instance v0, Lcom/sportsvanced/modules/core/ui/util/layoutmanager/PreCachingLayoutManager;
+
+    invoke-direct {v0, v1}, Lcom/sportsvanced/modules/core/ui/util/layoutmanager/PreCachingLayoutManager;-><init>(Landroid/content/Context;)V
+
+    goto :goto_fg_lm_set
+
+    :cond_fg_lm_default
+    new-instance v0, Landroidx/recyclerview/widget/LinearLayoutManager;
+
     invoke-direct {v0, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
 
+    :goto_fg_lm_set
     invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
     .line 167
