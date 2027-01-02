@@ -1644,6 +1644,45 @@
     .end param
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
+    # FG step 26: fork_graphics gate -> null out mItemAnimator on match-center RV.
+    # DefaultItemAnimator + notifyItemRange* churns animated frames during
+    # scroll; framestats v2 showed DequeueBuffer 13-15 ms / complete 13-16 ms
+    # starvation on slow frames (feed p95 deq=0.49 compl=1.59 -> clean).
+    # Stripped RV (classes3.dex) has no setItemAnimator() setter, and ART
+    # enforces package-private on direct field write (IllegalAccessError)
+    # -> reflective field write via setAccessible (app-local class, no
+    # hidden-API restriction). Field: mItemAnimator, RecyclerView.smali:194.
+    # Injection here: onCreateViewHolder is narrow (.locals 2), v0/v1 scratch.
+    iget-object v0, p0, Lcom/sportsvanced/modules/match/legacy/ui/adapters/MatchViewAdapter;->context:Landroid/content/Context;
+
+    invoke-static {v0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_fg26_end
+
+    instance-of v0, p1, Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v0, :cond_fg26_end
+
+    const-class v0, Landroidx/recyclerview/widget/RecyclerView;
+
+    const-string v1, "mItemAnimator"
+
+    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Field;->setAccessible(Z)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p1, v1}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    :cond_fg26_end
+
 
     .line 334
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
