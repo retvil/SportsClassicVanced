@@ -828,6 +828,17 @@
     .locals 2
 
     .line 76
+
+    # fg: fg_fetch_go
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoAds:Z
+
+    if-eqz v0, :fg_fetch_go
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :fg_fetch_go
     invoke-direct {p0}, Lcom/sportsvanced/modules/ads/framework/unite/fetcher/UniteAdFoxAdFetcher;->isLoading()Z
 
     move-result v0

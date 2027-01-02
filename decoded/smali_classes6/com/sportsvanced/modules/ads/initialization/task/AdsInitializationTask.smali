@@ -207,6 +207,17 @@
     .end annotation
 
     .line 29
+
+    # fg: fg_ads_go
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoAds:Z
+
+    if-eqz v0, :fg_ads_go
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :fg_ads_go
     sget-boolean p1, Lcom/sportsvanced/modules/ads/initialization/task/AdsInitializationTask;->initialized:Z
 
     if-eqz p1, :cond_0

@@ -19,6 +19,8 @@
 
 .field public static sFgNoMetrica:Z
 
+.field public static sFgNoAds:Z
+
 
 # instance fields
 .field private final androidId:Ljava/lang/String;
