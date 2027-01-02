@@ -1539,16 +1539,6 @@
     <attr name="maxNumber" format="integer" />
     <attr name="maxVelocity" format="float" />
     <attr name="maxWidth" format="dimension" />
-    <attr name="mbridge_click" format="string" />
-    <attr name="mbridge_data" format="string" />
-    <attr name="mbridge_effect" format="string" />
-    <attr name="mbridge_effect_strategy" format="string" />
-    <attr name="mbridge_report">
-        <flag name="mbridgeAttached" value="0x00000001" />
-        <flag name="mbridgeDetached" value="0x00000002" />
-        <flag name="mbridgeClicked" value="0x00000003" />
-    </attr>
-    <attr name="mbridge_strategy" format="string" />
     <attr name="measureWithLargestChild" format="boolean" />
     <attr name="medal_value">
         <enum name="gold" value="0" />
@@ -1579,25 +1569,6 @@
     <attr name="mock_labelColor" format="color" />
     <attr name="mock_showDiagonals" format="boolean" />
     <attr name="mock_showLabel" format="boolean" />
-    <attr name="monetization_internal_bottom_left_corner_radius" format="dimension" />
-    <attr name="monetization_internal_bottom_right_corner_radius" format="dimension" />
-    <attr name="monetization_internal_corner_radius" format="dimension" />
-    <attr name="monetization_internal_icon" format="reference" />
-    <attr name="monetization_internal_icon_offset" format="dimension" />
-    <attr name="monetization_internal_icon_size" format="dimension" />
-    <attr name="monetization_internal_max_screen_height" format="float" />
-    <attr name="monetization_internal_max_screen_width" format="float" />
-    <attr name="monetization_internal_measure_priority" format="integer" />
-    <attr name="monetization_internal_sound_off" format="reference" />
-    <attr name="monetization_internal_sound_on" format="reference" />
-    <attr name="monetization_internal_top_left_corner_radius" format="dimension" />
-    <attr name="monetization_internal_top_right_corner_radius" format="dimension" />
-    <attr name="monetization_internal_video_controls_layout" format="reference" />
-    <attr name="monetization_internal_video_scale_type">
-        <enum name="fitXY" value="0" />
-        <enum name="fitCenter" value="1" />
-        <enum name="centerCrop" value="2" />
-    </attr>
     <attr name="motionDebug">
         <enum name="NO_DEBUG" value="0" />
         <enum name="SHOW_PROGRESS" value="1" />
@@ -1667,14 +1638,6 @@
     <attr name="motion_triggerOnCollision" format="reference" />
     <attr name="moveWhenScrollAtTop" format="boolean" />
     <attr name="multiChoiceItemLayout" format="reference" />
-    <attr name="myTarget_adSize" format="integer">
-        <enum name="banner_320x50" value="0" />
-        <enum name="banner_300x250" value="1" />
-        <enum name="banner_728x90" value="2" />
-        <enum name="adaptive" value="3" />
-    </attr>
-    <attr name="myTarget_isRefreshAd" format="boolean" />
-    <attr name="myTarget_slotId" format="integer" />
     <attr name="navigationContentDescription" format="string" />
     <attr name="navigationIcon" format="reference" />
     <attr name="navigationIconTint" format="color" />

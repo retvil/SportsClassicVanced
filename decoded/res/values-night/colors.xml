@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="applovin_sdk_consentFlowGdprBackground">#ff121212</color>
-    <color name="applovin_sdk_consentFlowGdprSwitchTrackDisabled">#ff818282</color>
-    <color name="applovin_sdk_consentFlowGdprTextColor">#ffffffff</color>
     <color name="background">#ff1a1a1a</color>
     <color name="background_secondary">#ff232323</color>
     <color name="bg_score_win">#ff21a67e</color>

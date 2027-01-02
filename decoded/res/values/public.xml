@@ -68,8 +68,6 @@
     <public type="anim" name="m3_side_sheet_enter_from_right" id="0x7f010041" />
     <public type="anim" name="m3_side_sheet_exit_to_left" id="0x7f010042" />
     <public type="anim" name="m3_side_sheet_exit_to_right" id="0x7f010043" />
-    <public type="anim" name="monetization_ads_internal_bottom_adtune_dialog_animation_in" id="0x7f010046" />
-    <public type="anim" name="monetization_ads_internal_bottom_adtune_dialog_animation_out" id="0x7f010047" />
     <public type="anim" name="mtrl_bottom_sheet_slide_in" id="0x7f010048" />
     <public type="anim" name="mtrl_bottom_sheet_slide_out" id="0x7f010049" />
     <public type="anim" name="mtrl_card_lowers_interpolator" id="0x7f01004a" />
@@ -1184,21 +1182,6 @@
     <public type="attr" name="mock_labelColor" id="0x7f0403f2" />
     <public type="attr" name="mock_showDiagonals" id="0x7f0403f3" />
     <public type="attr" name="mock_showLabel" id="0x7f0403f4" />
-    <public type="attr" name="monetization_internal_bottom_left_corner_radius" id="0x7f0403f5" />
-    <public type="attr" name="monetization_internal_bottom_right_corner_radius" id="0x7f0403f6" />
-    <public type="attr" name="monetization_internal_corner_radius" id="0x7f0403f7" />
-    <public type="attr" name="monetization_internal_icon" id="0x7f0403f8" />
-    <public type="attr" name="monetization_internal_icon_offset" id="0x7f0403f9" />
-    <public type="attr" name="monetization_internal_icon_size" id="0x7f0403fa" />
-    <public type="attr" name="monetization_internal_max_screen_height" id="0x7f0403fb" />
-    <public type="attr" name="monetization_internal_max_screen_width" id="0x7f0403fc" />
-    <public type="attr" name="monetization_internal_measure_priority" id="0x7f0403fd" />
-    <public type="attr" name="monetization_internal_sound_off" id="0x7f0403fe" />
-    <public type="attr" name="monetization_internal_sound_on" id="0x7f0403ff" />
-    <public type="attr" name="monetization_internal_top_left_corner_radius" id="0x7f040400" />
-    <public type="attr" name="monetization_internal_top_right_corner_radius" id="0x7f040401" />
-    <public type="attr" name="monetization_internal_video_controls_layout" id="0x7f040402" />
-    <public type="attr" name="monetization_internal_video_scale_type" id="0x7f040403" />
     <public type="attr" name="motionDebug" id="0x7f040404" />
     <public type="attr" name="motionDurationExtraLong1" id="0x7f040405" />
     <public type="attr" name="motionDurationExtraLong2" id="0x7f040406" />
@@ -1246,9 +1229,6 @@
     <public type="attr" name="motion_triggerOnCollision" id="0x7f040430" />
     <public type="attr" name="moveWhenScrollAtTop" id="0x7f040431" />
     <public type="attr" name="multiChoiceItemLayout" id="0x7f040432" />
-    <public type="attr" name="myTarget_adSize" id="0x7f040433" />
-    <public type="attr" name="myTarget_isRefreshAd" id="0x7f040434" />
-    <public type="attr" name="myTarget_slotId" id="0x7f040435" />
     <public type="attr" name="navigationContentDescription" id="0x7f040436" />
     <public type="attr" name="navigationIcon" id="0x7f040437" />
     <public type="attr" name="navigationIconTint" id="0x7f040438" />
@@ -2825,35 +2805,6 @@
     <public type="color" name="md_yellow_A200" id="0x7f060535" />
     <public type="color" name="md_yellow_A400" id="0x7f060536" />
     <public type="color" name="md_yellow_A700" id="0x7f060537" />
-    <public type="color" name="monetization_ads_internal_age_text_color" id="0x7f060538" />
-    <public type="color" name="monetization_ads_internal_app_install_call_to_action_green" id="0x7f060539" />
-    <public type="color" name="monetization_ads_internal_app_install_media_view_foreground" id="0x7f06053a" />
-    <public type="color" name="monetization_ads_internal_app_install_timer_text_color_dark" id="0x7f06053b" />
-    <public type="color" name="monetization_ads_internal_app_install_timer_text_color_light" id="0x7f06053c" />
-    <public type="color" name="monetization_ads_internal_call_to_action_background_color" id="0x7f06053d" />
-    <public type="color" name="monetization_ads_internal_call_to_action_background_color_blue" id="0x7f06053e" />
-    <public type="color" name="monetization_ads_internal_call_to_action_background_color_yellow" id="0x7f06053f" />
-    <public type="color" name="monetization_ads_internal_call_to_action_blue" id="0x7f060540" />
-    <public type="color" name="monetization_ads_internal_call_to_action_ripple_highlight_dark_color" id="0x7f060541" />
-    <public type="color" name="monetization_ads_internal_call_to_action_ripple_highlight_light_color" id="0x7f060542" />
-    <public type="color" name="monetization_ads_internal_call_to_action_text_color" id="0x7f060543" />
-    <public type="color" name="monetization_ads_internal_call_to_action_text_color_black" id="0x7f060544" />
-    <public type="color" name="monetization_ads_internal_domain_grey_text_color" id="0x7f060545" />
-    <public type="color" name="monetization_ads_internal_grey_text_color" id="0x7f060546" />
-    <public type="color" name="monetization_ads_internal_header_background_end" id="0x7f060547" />
-    <public type="color" name="monetization_ads_internal_header_background_start" id="0x7f060548" />
-    <public type="color" name="monetization_ads_internal_instream_advertiser_block_color_focused" id="0x7f060549" />
-    <public type="color" name="monetization_ads_internal_instream_advertiser_block_color_unfocused" id="0x7f06054a" />
-    <public type="color" name="monetization_ads_internal_instream_background" id="0x7f06054b" />
-    <public type="color" name="monetization_ads_internal_instream_call_to_action_block_color" id="0x7f06054c" />
-    <public type="color" name="monetization_ads_internal_instream_progress_bar_color" id="0x7f06054d" />
-    <public type="color" name="monetization_ads_internal_price_text_color" id="0x7f06054e" />
-    <public type="color" name="monetization_ads_internal_review_count_text_color" id="0x7f06054f" />
-    <public type="color" name="monetization_ads_internal_reward_controls_background_gray" id="0x7f060550" />
-    <public type="color" name="monetization_ads_internal_rewarded_close_verification_text_color" id="0x7f060551" />
-    <public type="color" name="monetization_ads_internal_sponsored_text_color" id="0x7f060552" />
-    <public type="color" name="monetization_ads_internal_text_color_white" id="0x7f060553" />
-    <public type="color" name="monetization_ads_internal_warning_text_color" id="0x7f060554" />
     <public type="color" name="more_readable_gray" id="0x7f060555" />
     <public type="color" name="mtrl_btn_bg_color_selector" id="0x7f060556" />
     <public type="color" name="mtrl_btn_ripple_color" id="0x7f060557" />
@@ -4267,131 +4218,6 @@
     <public type="dimen" name="materialize_typography_headline" id="0x7f0703a0" />
     <public type="dimen" name="materialize_typography_subheading" id="0x7f0703a1" />
     <public type="dimen" name="materialize_typography_title" id="0x7f0703a2" />
-    <public type="dimen" name="monetization_ads_internal_adtune_corner_radius" id="0x7f0703ae" />
-    <public type="dimen" name="monetization_ads_internal_age_text_size" id="0x7f0703af" />
-    <public type="dimen" name="monetization_ads_internal_app_install_body_height" id="0x7f0703b0" />
-    <public type="dimen" name="monetization_ads_internal_app_install_body_margin_top" id="0x7f0703b1" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_bottom_margin_base" id="0x7f0703b2" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_height" id="0x7f0703b3" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_horizontal_margin_base" id="0x7f0703b4" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_horizontal_margin_first_degradation" id="0x7f0703b5" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_top_margin_base" id="0x7f0703b6" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_top_margin_second_degradation" id="0x7f0703b7" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_width_base" id="0x7f0703b8" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_action_width_first_degradation" id="0x7f0703b9" />
-    <public type="dimen" name="monetization_ads_internal_app_install_call_to_ction_bottom_margin" id="0x7f0703ba" />
-    <public type="dimen" name="monetization_ads_internal_app_install_icon_radius_base" id="0x7f0703bb" />
-    <public type="dimen" name="monetization_ads_internal_app_install_icon_radius_large" id="0x7f0703bc" />
-    <public type="dimen" name="monetization_ads_internal_app_install_icon_size_base" id="0x7f0703bd" />
-    <public type="dimen" name="monetization_ads_internal_app_install_icon_size_first_degradation" id="0x7f0703be" />
-    <public type="dimen" name="monetization_ads_internal_app_install_info_container_margin" id="0x7f0703bf" />
-    <public type="dimen" name="monetization_ads_internal_app_install_title_height_base" id="0x7f0703c0" />
-    <public type="dimen" name="monetization_ads_internal_app_install_title_margin_top" id="0x7f0703c1" />
-    <public type="dimen" name="monetization_ads_internal_appinstall_age_text_size" id="0x7f0703c2" />
-    <public type="dimen" name="monetization_ads_internal_appinstall_body_text_size" id="0x7f0703c3" />
-    <public type="dimen" name="monetization_ads_internal_appinstall_call_to_action_text_size" id="0x7f0703c4" />
-    <public type="dimen" name="monetization_ads_internal_appinstall_sponsored_text_size" id="0x7f0703c5" />
-    <public type="dimen" name="monetization_ads_internal_appinstall_warning_text_size" id="0x7f0703c6" />
-    <public type="dimen" name="monetization_ads_internal_body_container_side_padding" id="0x7f0703c7" />
-    <public type="dimen" name="monetization_ads_internal_body_container_top_margin" id="0x7f0703c8" />
-    <public type="dimen" name="monetization_ads_internal_body_margin_top" id="0x7f0703c9" />
-    <public type="dimen" name="monetization_ads_internal_body_text_size" id="0x7f0703ca" />
-    <public type="dimen" name="monetization_ads_internal_button_elevation" id="0x7f0703cb" />
-    <public type="dimen" name="monetization_ads_internal_button_min_height" id="0x7f0703cc" />
-    <public type="dimen" name="monetization_ads_internal_button_min_width" id="0x7f0703cd" />
-    <public type="dimen" name="monetization_ads_internal_button_text_size" id="0x7f0703ce" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_icon_offset" id="0x7f0703cf" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_icon_size" id="0x7f0703d0" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_margin" id="0x7f0703d1" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_margin_horizontal" id="0x7f0703d2" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_margin_vertical" id="0x7f0703d3" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_padding_horizontal" id="0x7f0703d4" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_radius" id="0x7f0703d5" />
-    <public type="dimen" name="monetization_ads_internal_call_to_action_stroke_width" id="0x7f0703d6" />
-    <public type="dimen" name="monetization_ads_internal_close_cross_size" id="0x7f0703d7" />
-    <public type="dimen" name="monetization_ads_internal_close_padding" id="0x7f0703d8" />
-    <public type="dimen" name="monetization_ads_internal_close_size" id="0x7f0703d9" />
-    <public type="dimen" name="monetization_ads_internal_close_space_size" id="0x7f0703da" />
-    <public type="dimen" name="monetization_ads_internal_controls_margin_horizontal" id="0x7f0703db" />
-    <public type="dimen" name="monetization_ads_internal_controls_margin_vertical" id="0x7f0703dc" />
-    <public type="dimen" name="monetization_ads_internal_controls_margin_vertical_without_extra_space" id="0x7f0703dd" />
-    <public type="dimen" name="monetization_ads_internal_details_container_top_margin" id="0x7f0703de" />
-    <public type="dimen" name="monetization_ads_internal_domain_text_size" id="0x7f0703df" />
-    <public type="dimen" name="monetization_ads_internal_fullscreen_content_v1_media_corner" id="0x7f0703e0" />
-    <public type="dimen" name="monetization_ads_internal_fullscreen_content_v1_media_offset_top" id="0x7f0703e1" />
-    <public type="dimen" name="monetization_ads_internal_fullscreen_content_v1_offset" id="0x7f0703e2" />
-    <public type="dimen" name="monetization_ads_internal_icon_margin_end" id="0x7f0703e3" />
-    <public type="dimen" name="monetization_ads_internal_icon_size" id="0x7f0703e4" />
-    <public type="dimen" name="monetization_ads_internal_landscape_content_header_offset" id="0x7f0703e5" />
-    <public type="dimen" name="monetization_ads_internal_landscape_horizontal_icon_size" id="0x7f0703e6" />
-    <public type="dimen" name="monetization_ads_internal_landscape_vertical_icon_size" id="0x7f0703e7" />
-    <public type="dimen" name="monetization_ads_internal_landscape_vertical_media_content_min_width" id="0x7f0703e8" />
-    <public type="dimen" name="monetization_ads_internal_portaint_large_size" id="0x7f0703e9" />
-    <public type="dimen" name="monetization_ads_internal_price_text_size" id="0x7f0703ea" />
-    <public type="dimen" name="monetization_ads_internal_progress_bar_min_margin" id="0x7f0703eb" />
-    <public type="dimen" name="monetization_ads_internal_progress_bar_size" id="0x7f0703ec" />
-    <public type="dimen" name="monetization_ads_internal_rating_margin_end" id="0x7f0703ed" />
-    <public type="dimen" name="monetization_ads_internal_rating_step_size" id="0x7f0703ee" />
-    <public type="dimen" name="monetization_ads_internal_rating_tools_value" id="0x7f0703ef" />
-    <public type="dimen" name="monetization_ads_internal_review_count_margin_end" id="0x7f0703f0" />
-    <public type="dimen" name="monetization_ads_internal_review_count_text_size" id="0x7f0703f1" />
-    <public type="dimen" name="monetization_ads_internal_reward_header_control_margin" id="0x7f0703f2" />
-    <public type="dimen" name="monetization_ads_internal_reward_timer_value_margin" id="0x7f0703f3" />
-    <public type="dimen" name="monetization_ads_internal_reward_timer_value_width" id="0x7f0703f4" />
-    <public type="dimen" name="monetization_ads_internal_reward_timer_view_radius" id="0x7f0703f5" />
-    <public type="dimen" name="monetization_ads_internal_rewarded_call_to_action_text_size" id="0x7f0703f6" />
-    <public type="dimen" name="monetization_ads_internal_rewarded_control_icon_padding" id="0x7f0703f7" />
-    <public type="dimen" name="monetization_ads_internal_rewarded_control_icon_size" id="0x7f0703f8" />
-    <public type="dimen" name="monetization_ads_internal_rewarded_control_timer_height" id="0x7f0703f9" />
-    <public type="dimen" name="monetization_ads_internal_sponsored_container_side_padding" id="0x7f0703fa" />
-    <public type="dimen" name="monetization_ads_internal_sponsored_container_top_padding" id="0x7f0703fb" />
-    <public type="dimen" name="monetization_ads_internal_sponsored_text_size" id="0x7f0703fc" />
-    <public type="dimen" name="monetization_ads_internal_title_text_size" id="0x7f0703fd" />
-    <public type="dimen" name="monetization_ads_internal_warning_margin_top" id="0x7f0703fe" />
-    <public type="dimen" name="monetization_ads_internal_warning_text_size" id="0x7f0703ff" />
-    <public type="dimen" name="monetization_instream_internal_adtune_corner_margin" id="0x7f070400" />
-    <public type="dimen" name="monetization_instream_internal_adtune_size" id="0x7f070401" />
-    <public type="dimen" name="monetization_instream_internal_advertiser_block_height" id="0x7f070402" />
-    <public type="dimen" name="monetization_instream_internal_advertiser_block_width" id="0x7f070403" />
-    <public type="dimen" name="monetization_instream_internal_advertiser_icon_margin_horizontal" id="0x7f070404" />
-    <public type="dimen" name="monetization_instream_internal_advertiser_icon_margin_vertical" id="0x7f070405" />
-    <public type="dimen" name="monetization_instream_internal_advertiser_icon_size" id="0x7f070406" />
-    <public type="dimen" name="monetization_instream_internal_button_margin_bottom" id="0x7f070407" />
-    <public type="dimen" name="monetization_instream_internal_button_margin_end" id="0x7f070408" />
-    <public type="dimen" name="monetization_instream_internal_button_margin_start" id="0x7f070409" />
-    <public type="dimen" name="monetization_instream_internal_button_size" id="0x7f07040a" />
-    <public type="dimen" name="monetization_instream_internal_call_to_action_height" id="0x7f07040b" />
-    <public type="dimen" name="monetization_instream_internal_call_to_action_margin_horizontal" id="0x7f07040c" />
-    <public type="dimen" name="monetization_instream_internal_call_to_action_margin_vertical" id="0x7f07040d" />
-    <public type="dimen" name="monetization_instream_internal_call_to_action_text_size" id="0x7f07040e" />
-    <public type="dimen" name="monetization_instream_internal_call_to_action_width" id="0x7f07040f" />
-    <public type="dimen" name="monetization_instream_internal_controls_margin_horizontal" id="0x7f070410" />
-    <public type="dimen" name="monetization_instream_internal_controls_margin_vertical" id="0x7f070411" />
-    <public type="dimen" name="monetization_instream_internal_corner_margin" id="0x7f070412" />
-    <public type="dimen" name="monetization_instream_internal_domain_margin_horizontal" id="0x7f070413" />
-    <public type="dimen" name="monetization_instream_internal_domain_margin_vertical" id="0x7f070414" />
-    <public type="dimen" name="monetization_instream_internal_domain_text_size" id="0x7f070415" />
-    <public type="dimen" name="monetization_instream_internal_domain_view_height" id="0x7f070416" />
-    <public type="dimen" name="monetization_instream_internal_domain_view_width" id="0x7f070417" />
-    <public type="dimen" name="monetization_instream_internal_label_margin_start" id="0x7f070418" />
-    <public type="dimen" name="monetization_instream_internal_label_margin_top" id="0x7f070419" />
-    <public type="dimen" name="monetization_instream_internal_mute_height" id="0x7f07041a" />
-    <public type="dimen" name="monetization_instream_internal_mute_height_v2" id="0x7f07041b" />
-    <public type="dimen" name="monetization_instream_internal_mute_width" id="0x7f07041c" />
-    <public type="dimen" name="monetization_instream_internal_mute_width_v2" id="0x7f07041d" />
-    <public type="dimen" name="monetization_instream_internal_progress_bar_height" id="0x7f07041e" />
-    <public type="dimen" name="monetization_instream_internal_progress_bar_height_v2" id="0x7f07041f" />
-    <public type="dimen" name="monetization_instream_internal_skip_block_margin_horizontal" id="0x7f070420" />
-    <public type="dimen" name="monetization_instream_internal_skip_text_size" id="0x7f070421" />
-    <public type="dimen" name="monetization_instream_internal_sponsored_block_height" id="0x7f070422" />
-    <public type="dimen" name="monetization_instream_internal_sponsored_block_text_size" id="0x7f070423" />
-    <public type="dimen" name="monetization_instream_internal_sponsored_margin_horizontal" id="0x7f070424" />
-    <public type="dimen" name="monetization_instream_internal_sponsored_margin_vertical" id="0x7f070425" />
-    <public type="dimen" name="monetization_instream_internal_timer_view_height" id="0x7f070426" />
-    <public type="dimen" name="monetization_instream_internal_timer_view_text_size" id="0x7f070427" />
-    <public type="dimen" name="monetization_instream_internal_timer_view_width" id="0x7f070428" />
-    <public type="dimen" name="monetization_instream_internal_trademark_icon_size" id="0x7f070429" />
-    <public type="dimen" name="monetization_instream_internal_warning_text_size" id="0x7f07042a" />
     <public type="dimen" name="mopub_banner_height" id="0x7f07042b" />
     <public type="dimen" name="mtrl_alert_dialog_background_inset_bottom" id="0x7f07042c" />
     <public type="dimen" name="mtrl_alert_dialog_background_inset_end" id="0x7f07042d" />
@@ -4838,8 +4664,6 @@
     <public type="drawable" name="abc_text_cursor_material" id="0x7f08007d" />
     <public type="drawable" name="abc_textfield_search_material" id="0x7f080085" />
     <public type="drawable" name="abc_vector_test" id="0x7f080086" />
-    <public type="drawable" name="admob_close_button_black_circle_white_cross" id="0x7f080089" />
-    <public type="drawable" name="admob_close_button_white_circle_black_cross" id="0x7f08008a" />
     <public type="drawable" name="arrow_left" id="0x7f080119" />
     <public type="drawable" name="arrow_right" id="0x7f08011a" />
     <public type="drawable" name="avd_hide_password" id="0x7f08011b" />
@@ -4915,7 +4739,6 @@
     <public type="drawable" name="bg_medal_gold" id="0x7f08016a" />
     <public type="drawable" name="bg_medal_silver" id="0x7f08016b" />
     <public type="drawable" name="bg_medals_row_marker" id="0x7f08016c" />
-    <public type="drawable" name="bg_native_ad_big_age" id="0x7f08016d" />
     <public type="drawable" name="bg_new_toolbar_switcher" id="0x7f08016e" />
     <public type="drawable" name="bg_personal_search_button" id="0x7f08016f" />
     <public type="drawable" name="bg_playoff_match_date" id="0x7f080170" />
@@ -5408,7 +5231,6 @@
     <public type="drawable" name="ic_mtrl_chip_checked_black" id="0x7f08039a" />
     <public type="drawable" name="ic_mtrl_chip_checked_circle" id="0x7f08039b" />
     <public type="drawable" name="ic_mtrl_chip_close_circle" id="0x7f08039c" />
-    <public type="drawable" name="ic_native_ad_rating_star" id="0x7f08039d" />
     <public type="drawable" name="ic_new_post" id="0x7f08039e" />
     <public type="drawable" name="ic_notification" id="0x7f08039f" />
     <public type="drawable" name="ic_notifications" id="0x7f0803a0" />
@@ -5768,57 +5590,6 @@
     <public type="drawable" name="messenger_button_blue_bg_selector" id="0x7f0805a5" />
     <public type="drawable" name="messenger_button_white_bg_round" id="0x7f0805a7" />
     <public type="drawable" name="messenger_button_white_bg_selector" id="0x7f0805a8" />
-    <public type="drawable" name="monetization_ads_internal_adtune_control_shape_white" id="0x7f0805a9" />
-    <public type="drawable" name="monetization_ads_internal_adtune_webview_container_shape_white" id="0x7f0805aa" />
-    <public type="drawable" name="monetization_ads_internal_adtune_white_background" id="0x7f0805ac" />
-    <public type="drawable" name="monetization_ads_internal_app_install_circle_for_dark_background" id="0x7f0805ad" />
-    <public type="drawable" name="monetization_ads_internal_app_install_circle_for_light_background" id="0x7f0805ae" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_background" id="0x7f0805b3" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_background_dark" id="0x7f0805b4" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_background_light" id="0x7f0805b5" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_background_shape_blue" id="0x7f0805b6" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_blue_solid_background" id="0x7f0805b7" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_blue_stroke_background" id="0x7f0805b8" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_gradient_yellow_background" id="0x7f0805b9" />
-    <public type="drawable" name="monetization_ads_internal_call_to_action_green_solid_background" id="0x7f0805ba" />
-    <public type="drawable" name="monetization_ads_internal_circle_progress_bar" id="0x7f0805bb" />
-    <public type="drawable" name="monetization_ads_internal_circular_close_progress" id="0x7f0805bc" />
-    <public type="drawable" name="monetization_ads_internal_controls_background" id="0x7f0805be" />
-    <public type="drawable" name="monetization_ads_internal_fullscreen_content_v1_background_tile_dark" id="0x7f0805c1" />
-    <public type="drawable" name="monetization_ads_internal_fullscreen_content_v1_close_selector" id="0x7f0805c4" />
-    <public type="drawable" name="monetization_ads_internal_fullscreen_content_v1_icon_background" id="0x7f0805c5" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_off_default" id="0x7f0805c9" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_on_default" id="0x7f0805cf" />
-    <public type="drawable" name="monetization_ads_internal_icon_grey_solid_background_large_corners" id="0x7f0805d5" />
-    <public type="drawable" name="monetization_ads_internal_icon_grey_solid_background_small_corners" id="0x7f0805d6" />
-    <public type="drawable" name="monetization_ads_internal_instream_adtune_control_v2" id="0x7f0805d7" />
-    <public type="drawable" name="monetization_ads_internal_instream_advertiser_block_background" id="0x7f0805da" />
-    <public type="drawable" name="monetization_ads_internal_instream_advertiser_block_background_focused" id="0x7f0805db" />
-    <public type="drawable" name="monetization_ads_internal_instream_advertiser_block_background_unfocused" id="0x7f0805dc" />
-    <public type="drawable" name="monetization_ads_internal_instream_call_to_action_background" id="0x7f0805dd" />
-    <public type="drawable" name="monetization_ads_internal_instream_ic_sound_off_v2" id="0x7f0805de" />
-    <public type="drawable" name="monetization_ads_internal_instream_ic_sound_on_v2" id="0x7f0805e0" />
-    <public type="drawable" name="monetization_ads_internal_instream_mute_checkable_v2" id="0x7f0805e2" />
-    <public type="drawable" name="monetization_ads_internal_mute_checkable_app_install" id="0x7f0805e8" />
-    <public type="drawable" name="monetization_ads_internal_mute_checkable_default" id="0x7f0805e9" />
-    <public type="drawable" name="monetization_ads_internal_mute_checkable_fullscreen_content_v1" id="0x7f0805ea" />
-    <public type="drawable" name="monetization_ads_internal_rating_bar" id="0x7f0805eb" />
-    <public type="drawable" name="monetization_ads_internal_reward_timer_view_shape_gray" id="0x7f0805ec" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_close_shape_gray" id="0x7f0805ee" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_close_verification_background" id="0x7f0805ef" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_close_verification_button_close_background" id="0x7f0805f0" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_close_verification_button_dismiss_background" id="0x7f0805f1" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_close_with_padding" id="0x7f0805f2" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_feedback_with_padding" id="0x7f0805f4" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_timer_background" id="0x7f0805f5" />
-    <public type="drawable" name="monetization_ads_internal_sponsored_container_background" id="0x7f0805f6" />
-    <public type="drawable" name="monetization_ads_internal_star_black" id="0x7f0805f7" />
-    <public type="drawable" name="monetization_ads_internal_star_half_black" id="0x7f0805f9" />
-    <public type="drawable" name="monetization_ads_progress_view_background" id="0x7f0805fb" />
-    <public type="drawable" name="monetization_ads_video_progress_bar_background" id="0x7f0805fd" />
-    <public type="drawable" name="monetization_instream_internal_progress_display" id="0x7f080601" />
-    <public type="drawable" name="monetization_instream_internal_progress_display_v2" id="0x7f080602" />
-    <public type="drawable" name="monetization_instream_internal_skip" id="0x7f080603" />
     <public type="drawable" name="mtrl_bottomsheet_drag_handle" id="0x7f080606" />
     <public type="drawable" name="mtrl_checkbox_button" id="0x7f080607" />
     <public type="drawable" name="mtrl_checkbox_button_checked_unchecked" id="0x7f080608" />
@@ -5940,41 +5711,6 @@
     <public type="drawable" name="ic_call_answer_video_low" id="0x7f080322" />
     <public type="drawable" name="ic_call_decline" id="0x7f080323" />
     <public type="drawable" name="ic_call_decline_low" id="0x7f080324" />
-    <public type="drawable" name="monetization_ads_internal_adtune_white" id="0x7f0805ab" />
-    <public type="drawable" name="monetization_ads_internal_app_install_close_grey" id="0x7f0805af" />
-    <public type="drawable" name="monetization_ads_internal_app_install_close_white" id="0x7f0805b0" />
-    <public type="drawable" name="monetization_ads_internal_app_install_feedback_grey" id="0x7f0805b1" />
-    <public type="drawable" name="monetization_ads_internal_app_install_feedback_white" id="0x7f0805b2" />
-    <public type="drawable" name="monetization_ads_internal_close_light" id="0x7f0805bd" />
-    <public type="drawable" name="monetization_ads_internal_default_adtune_feedback_icon" id="0x7f0805bf" />
-    <public type="drawable" name="monetization_ads_internal_fullscreen_content_v1_background_tile" id="0x7f0805c0" />
-    <public type="drawable" name="monetization_ads_internal_fullscreen_content_v1_close_disabled" id="0x7f0805c2" />
-    <public type="drawable" name="monetization_ads_internal_fullscreen_content_v1_close_enabled" id="0x7f0805c3" />
-    <public type="drawable" name="monetization_ads_internal_google_play_icon_white" id="0x7f0805c6" />
-    <public type="drawable" name="monetization_ads_internal_ic_close_gray" id="0x7f0805c7" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_off_app_install" id="0x7f0805c8" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_off_default_focused" id="0x7f0805ca" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_off_default_unfocused" id="0x7f0805cb" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_on_app_install" id="0x7f0805ce" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_on_default_focused" id="0x7f0805d0" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_on_default_unfocused" id="0x7f0805d1" />
-    <public type="drawable" name="monetization_ads_internal_icon_empty" id="0x7f0805d4" />
-    <public type="drawable" name="monetization_ads_internal_instream_adtune_control_v2_focused" id="0x7f0805d8" />
-    <public type="drawable" name="monetization_ads_internal_instream_adtune_control_v2_unfocused" id="0x7f0805d9" />
-    <public type="drawable" name="monetization_ads_internal_instream_ic_sound_off_v2_focused" id="0x7f0805df" />
-    <public type="drawable" name="monetization_ads_internal_instream_ic_sound_on_v2_focused" id="0x7f0805e1" />
-    <public type="drawable" name="monetization_ads_internal_instream_skip_arrow" id="0x7f0805e3" />
-    <public type="drawable" name="monetization_ads_internal_instream_trademark_icon" id="0x7f0805e4" />
-    <public type="drawable" name="monetization_ads_internal_landscape_close_button" id="0x7f0805e5" />
-    <public type="drawable" name="monetization_ads_internal_multibanner_left_button_icon" id="0x7f0805e6" />
-    <public type="drawable" name="monetization_ads_internal_multibanner_right_button_icon" id="0x7f0805e7" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_close" id="0x7f0805ed" />
-    <public type="drawable" name="monetization_ads_internal_rewarded_feedback" id="0x7f0805f3" />
-    <public type="drawable" name="monetization_instream_internal_advertiser" id="0x7f0805fe" />
-    <public type="drawable" name="monetization_instream_internal_advertiser_social" id="0x7f0805ff" />
-    <public type="drawable" name="monetization_instream_internal_click_button" id="0x7f080600" />
-    <public type="drawable" name="monetization_instream_internal_skip_focused" id="0x7f080604" />
-    <public type="drawable" name="monetization_instream_internal_skip_unfocused" id="0x7f080605" />
     <public type="drawable" name="abc_ab_share_pack_mtrl_alpha" id="0x7f080038" />
     <public type="drawable" name="abc_btn_check_to_on_mtrl_000" id="0x7f08003d" />
     <public type="drawable" name="abc_btn_check_to_on_mtrl_015" id="0x7f08003e" />
@@ -6095,13 +5831,6 @@
     <public type="drawable" name="messenger_bubble_small_blue" id="0x7f0805a2" />
     <public type="drawable" name="messenger_bubble_small_white" id="0x7f0805a3" />
     <public type="drawable" name="messenger_button_send_round_shadow" id="0x7f0805a6" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_off_fullscreen_content_v1" id="0x7f0805cc" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_off_fullscreen_content_v2" id="0x7f0805cd" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_on_fullscreen_content_v1" id="0x7f0805d2" />
-    <public type="drawable" name="monetization_ads_internal_ic_sound_on_fullscreen_content_v2" id="0x7f0805d3" />
-    <public type="drawable" name="monetization_ads_internal_star_black_16dp" id="0x7f0805f8" />
-    <public type="drawable" name="monetization_ads_internal_star_half_black_16dp" id="0x7f0805fa" />
-    <public type="drawable" name="monetization_ads_video_ic_replay" id="0x7f0805fc" />
     <public type="drawable" name="notification_bg_low_normal" id="0x7f080632" />
     <public type="drawable" name="notification_bg_low_pressed" id="0x7f080633" />
     <public type="drawable" name="notification_bg_normal" id="0x7f080634" />
@@ -6160,15 +5889,6 @@
     <public type="drawable" name="placeholder_hockey_team" id="0x7f080646" />
     <public type="drawable" name="placeholder_hockey_tournament" id="0x7f080647" />
     <public type="font" name="cera_pro_bold" id="0x7f090000" />
-    <public type="font" name="monetization_ads_internal_font_bold" id="0x7f090001" />
-    <public type="font" name="monetization_ads_internal_font_light" id="0x7f090002" />
-    <public type="font" name="monetization_ads_internal_font_medium" id="0x7f090003" />
-    <public type="font" name="monetization_ads_internal_font_regular" id="0x7f090004" />
-    <public type="font" name="monetization_ads_internal_font_text_bold" id="0x7f090005" />
-    <public type="font" name="monetization_ads_internal_font_text_light" id="0x7f090006" />
-    <public type="font" name="monetization_ads_internal_font_text_medium" id="0x7f090007" />
-    <public type="font" name="monetization_ads_internal_font_text_regular" id="0x7f090008" />
-    <public type="font" name="monetization_ads_internal_font_text_regular_italic" id="0x7f090009" />
     <public type="font" name="pf_din_text_comp_pro_bold_ital" id="0x7f09000a" />
     <public type="font" name="pf_din_text_comp_pro_med_ital" id="0x7f09000b" />
     <public type="font" name="roboto_medium_numbers" id="0x7f09000c" />
@@ -6282,7 +6002,6 @@
     <public type="id" name="ad_marker_container" id="0x7f0a006b" />
     <public type="id" name="ad_position" id="0x7f0a006c" />
     <public type="id" name="ad_presenter_view" id="0x7f0a006d" />
-    <public type="id" name="ad_view_container" id="0x7f0a006e" />
     <public type="id" name="adaptive" id="0x7f0a006f" />
     <public type="id" name="add" id="0x7f0a0070" />
     <public type="id" name="addButton" id="0x7f0a0071" />
@@ -6291,7 +6010,6 @@
     <public type="id" name="add_icon_area" id="0x7f0a0074" />
     <public type="id" name="add_to_blacklist" id="0x7f0a0075" />
     <public type="id" name="additionalTime" id="0x7f0a0076" />
-    <public type="id" name="adfox_rating_view" id="0x7f0a0077" />
     <public type="id" name="adjust_height" id="0x7f0a0078" />
     <public type="id" name="adjust_width" id="0x7f0a0079" />
     <public type="id" name="ads" id="0x7f0a007a" />
@@ -6378,7 +6096,6 @@
     <public type="id" name="banner_300x250" id="0x7f0a010b" />
     <public type="id" name="banner_320x50" id="0x7f0a010c" />
     <public type="id" name="banner_728x90" id="0x7f0a010d" />
-    <public type="id" name="banner_ad_view_container" id="0x7f0a010e" />
     <public type="id" name="banner_background" id="0x7f0a010f" />
     <public type="id" name="banner_control_button" id="0x7f0a0110" />
     <public type="id" name="banner_control_view" id="0x7f0a0111" />
@@ -6676,9 +6393,7 @@
     <public type="id" name="design_menu_item_action_area" id="0x7f0a0235" />
     <public type="id" name="design_menu_item_action_area_stub" id="0x7f0a0236" />
     <public type="id" name="design_menu_item_text" id="0x7f0a0237" />
-    <public type="id" name="design_native_ads_container" id="0x7f0a0238" />
     <public type="id" name="design_navigation_view" id="0x7f0a0239" />
-    <public type="id" name="designed_native_ads" id="0x7f0a023a" />
     <public type="id" name="detailImageView" id="0x7f0a023b" />
     <public type="id" name="devider" id="0x7f0a023c" />
     <public type="id" name="dialog_button" id="0x7f0a023d" />
@@ -7022,8 +6737,6 @@
     <public type="id" name="instream_mute" id="0x7f0a038f" />
     <public type="id" name="instream_progress_display_view" id="0x7f0a0390" />
     <public type="id" name="instream_skip" id="0x7f0a0391" />
-    <public type="id" name="interstitial_control_button" id="0x7f0a0392" />
-    <public type="id" name="interstitial_control_view" id="0x7f0a0393" />
     <public type="id" name="invaluable_league_item" id="0x7f0a0394" />
     <public type="id" name="invisible" id="0x7f0a0395" />
     <public type="id" name="inward" id="0x7f0a0396" />
@@ -7289,9 +7002,6 @@
     <public type="id" name="material_value_index" id="0x7f0a049a" />
     <public type="id" name="materialize_root" id="0x7f0a049b" />
     <public type="id" name="matrix" id="0x7f0a049c" />
-    <public type="id" name="mbridgeAttached" id="0x7f0a049d" />
-    <public type="id" name="mbridgeClicked" id="0x7f0a049e" />
-    <public type="id" name="mbridgeDetached" id="0x7f0a049f" />
     <public type="id" name="medal" id="0x7f0a053a" />
     <public type="id" name="media" id="0x7f0a053b" />
     <public type="id" name="media_actions" id="0x7f0a053c" />
@@ -7338,7 +7048,6 @@
     <public type="id" name="more_text" id="0x7f0a0565" />
     <public type="id" name="motion_base" id="0x7f0a0566" />
     <public type="id" name="moveIcon" id="0x7f0a0567" />
-    <public type="id" name="mrec_ad_view_container" id="0x7f0a0568" />
     <public type="id" name="mrec_control_button" id="0x7f0a0569" />
     <public type="id" name="mrec_control_view" id="0x7f0a056a" />
     <public type="id" name="mtrl_anchor_parent" id="0x7f0a056b" />
@@ -7378,28 +7087,10 @@
     <public type="id" name="nativeCta" id="0x7f0a058d" />
     <public type="id" name="nativeIcon" id="0x7f0a058e" />
     <public type="id" name="nativeText" id="0x7f0a058f" />
-    <public type="id" name="native_ad_view1" id="0x7f0a0590" />
-    <public type="id" name="native_ad_view2" id="0x7f0a0591" />
-    <public type="id" name="native_ad_view3" id="0x7f0a0592" />
-    <public type="id" name="native_ad_view4" id="0x7f0a0593" />
-    <public type="id" name="native_ad_view5" id="0x7f0a0594" />
-    <public type="id" name="native_ad_view_container" id="0x7f0a0595" />
     <public type="id" name="native_control_button" id="0x7f0a0596" />
     <public type="id" name="native_control_view" id="0x7f0a0597" />
     <public type="id" name="native_image_ad_container" id="0x7f0a0598" />
     <public type="id" name="native_title" id="0x7f0a0599" />
-    <public type="id" name="nativeads_ad_view" id="0x7f0a059a" />
-    <public type="id" name="nativeads_advertising" id="0x7f0a059b" />
-    <public type="id" name="nativeads_age_restrictions" id="0x7f0a059c" />
-    <public type="id" name="nativeads_call_to_action" id="0x7f0a059d" />
-    <public type="id" name="nativeads_description" id="0x7f0a059e" />
-    <public type="id" name="nativeads_disclaimer" id="0x7f0a059f" />
-    <public type="id" name="nativeads_domain" id="0x7f0a05a0" />
-    <public type="id" name="nativeads_icon" id="0x7f0a05a1" />
-    <public type="id" name="nativeads_media_view" id="0x7f0a05a2" />
-    <public type="id" name="nativeads_rating" id="0x7f0a05a3" />
-    <public type="id" name="nativeads_title" id="0x7f0a05a4" />
-    <public type="id" name="nativeads_votes" id="0x7f0a05a5" />
     <public type="id" name="navigation_bar_item_active_indicator_view" id="0x7f0a05a6" />
     <public type="id" name="navigation_bar_item_icon_container" id="0x7f0a05a7" />
     <public type="id" name="navigation_bar_item_icon_view" id="0x7f0a05a8" />
@@ -7648,10 +7339,6 @@
     <public type="id" name="reverse" id="0x7f0a069b" />
     <public type="id" name="reverseSawtooth" id="0x7f0a069c" />
     <public type="id" name="review_count" id="0x7f0a069d" />
-    <public type="id" name="rewarded_control_button" id="0x7f0a069e" />
-    <public type="id" name="rewarded_control_view" id="0x7f0a069f" />
-    <public type="id" name="rewarded_interstitial_control_button" id="0x7f0a06a0" />
-    <public type="id" name="rewarded_interstitial_control_view" id="0x7f0a06a1" />
     <public type="id" name="right" id="0x7f0a06a2" />
     <public type="id" name="rightBottom" id="0x7f0a06a3" />
     <public type="id" name="rightBottomCrop" id="0x7f0a06a4" />
@@ -8239,20 +7926,6 @@
     <public type="integer" name="material_motion_duration_short_1" id="0x7f0b0035" />
     <public type="integer" name="material_motion_duration_short_2" id="0x7f0b0036" />
     <public type="integer" name="material_motion_path" id="0x7f0b0037" />
-    <public type="integer" name="monetization_ads_internal_age_max_lines" id="0x7f0b0038" />
-    <public type="integer" name="monetization_ads_internal_body_max_lines" id="0x7f0b0039" />
-    <public type="integer" name="monetization_ads_internal_domain_max_lines" id="0x7f0b003a" />
-    <public type="integer" name="monetization_ads_internal_price_max_lines" id="0x7f0b003b" />
-    <public type="integer" name="monetization_ads_internal_rating_num_stars" id="0x7f0b003c" />
-    <public type="integer" name="monetization_ads_internal_review_count_max_lines" id="0x7f0b003d" />
-    <public type="integer" name="monetization_ads_internal_title_max_lines" id="0x7f0b003e" />
-    <public type="integer" name="monetization_ads_internal_warning_max_lines" id="0x7f0b003f" />
-    <public type="integer" name="monetization_ads_internal_warning_max_lines_landscape_v1" id="0x7f0b0040" />
-    <public type="integer" name="monetization_instream_internal_domain_max_length" id="0x7f0b0041" />
-    <public type="integer" name="monetization_instream_internal_fullscreen_content_v1_measure_priority_body" id="0x7f0b0042" />
-    <public type="integer" name="monetization_instream_internal_fullscreen_content_v1_measure_priority_media" id="0x7f0b0043" />
-    <public type="integer" name="monetization_instream_internal_fullscreen_content_v1_measure_priority_title" id="0x7f0b0044" />
-    <public type="integer" name="monetization_instream_internal_progress_bar_max" id="0x7f0b0045" />
     <public type="integer" name="mtrl_badge_max_character_count" id="0x7f0b0046" />
     <public type="integer" name="mtrl_btn_anim_delay_ms" id="0x7f0b0047" />
     <public type="integer" name="mtrl_btn_anim_duration_ms" id="0x7f0b0048" />
@@ -8367,13 +8040,11 @@
     <public type="layout" name="activity_url_photo" id="0x7f0d003f" />
     <public type="layout" name="activity_video_web" id="0x7f0d0040" />
     <public type="layout" name="activity_videogallery" id="0x7f0d0041" />
-    <public type="layout" name="ad_suggested_apps" id="0x7f0d0042" />
     <public type="layout" name="adapter_favorite_item_to_add" id="0x7f0d0043" />
     <public type="layout" name="adapter_favorites_footer" id="0x7f0d0044" />
     <public type="layout" name="adapter_favorites_item" id="0x7f0d0045" />
     <public type="layout" name="adapter_favorites_section" id="0x7f0d0046" />
     <public type="layout" name="add_status_view" id="0x7f0d0047" />
-    <public type="layout" name="admob_empty_layout" id="0x7f0d0048" />
     <public type="layout" name="all_series_dialog" id="0x7f0d0049" />
     <public type="layout" name="auth_layout" id="0x7f0d005b" />
     <public type="layout" name="ayp_default_player_ui" id="0x7f0d005c" />
@@ -8400,7 +8071,6 @@
     <public type="layout" name="comment_blacklist_placeholder2" id="0x7f0d0071" />
     <public type="layout" name="comments_tab_view" id="0x7f0d0072" />
     <public type="layout" name="content_scrolling" id="0x7f0d0073" />
-    <public type="layout" name="creative_debugger_displayed_ad_detail_activity" id="0x7f0d0074" />
     <public type="layout" name="custom_dialog" id="0x7f0d0075" />
     <public type="layout" name="debug_change_domain_dialog" id="0x7f0d0076" />
     <public type="layout" name="debug_change_graphql_endpoint_dialog" id="0x7f0d0077" />
@@ -8411,7 +8081,6 @@
     <public type="layout" name="design_layout_tab_icon" id="0x7f0d007c" />
     <public type="layout" name="design_layout_tab_text" id="0x7f0d007d" />
     <public type="layout" name="design_menu_item_action_area" id="0x7f0d007e" />
-    <public type="layout" name="design_native_ads_layout" id="0x7f0d007f" />
     <public type="layout" name="design_navigation_item" id="0x7f0d0080" />
     <public type="layout" name="design_navigation_item_header" id="0x7f0d0081" />
     <public type="layout" name="design_navigation_item_separator" id="0x7f0d0082" />
@@ -8624,11 +8293,6 @@
     <public type="layout" name="item_ad_bookmaker_carousel_entry" id="0x7f0d0152" />
     <public type="layout" name="item_ad_container" id="0x7f0d0153" />
     <public type="layout" name="item_ad_daily_bonus" id="0x7f0d0154" />
-    <public type="layout" name="item_ad_native_adfox_big" id="0x7f0d0155" />
-    <public type="layout" name="item_ad_native_adfox_big_direct" id="0x7f0d0156" />
-    <public type="layout" name="item_ad_native_adfox_small" id="0x7f0d0157" />
-    <public type="layout" name="item_ad_native_admob_big" id="0x7f0d0158" />
-    <public type="layout" name="item_ad_native_admob_small" id="0x7f0d0159" />
     <public type="layout" name="item_ad_postscript" id="0x7f0d015a" />
     <public type="layout" name="item_ad_request" id="0x7f0d015b" />
     <public type="layout" name="item_ad_who_win" id="0x7f0d015c" />
@@ -8925,7 +8589,6 @@
     <public type="layout" name="layout_match_center_snackbar" id="0x7f0d0285" />
     <public type="layout" name="layout_match_center_xg" id="0x7f0d0286" />
     <public type="layout" name="layout_match_center_zero_data" id="0x7f0d0287" />
-    <public type="layout" name="layout_native_big" id="0x7f0d0288" />
     <public type="layout" name="layout_native_big_direct" id="0x7f0d0289" />
     <public type="layout" name="layout_native_small" id="0x7f0d028a" />
     <public type="layout" name="layout_player_flag" id="0x7f0d028b" />
@@ -8945,7 +8608,6 @@
     <public type="layout" name="legacy_hockey_item_player_stats_section" id="0x7f0d0299" />
     <public type="layout" name="legacy_item_calendar_match" id="0x7f0d029a" />
     <public type="layout" name="legacy_item_legend" id="0x7f0d029b" />
-    <public type="layout" name="loading_alert" id="0x7f0d029c" />
     <public type="layout" name="m3_alert_dialog" id="0x7f0d029d" />
     <public type="layout" name="m3_alert_dialog_actions" id="0x7f0d029e" />
     <public type="layout" name="m3_alert_dialog_title" id="0x7f0d029f" />
@@ -8986,25 +8648,6 @@
     <public type="layout" name="material_timepicker_dialog" id="0x7f0d02c3" />
     <public type="layout" name="material_timepicker_textinput_display" id="0x7f0d02c4" />
     <public type="layout" name="materialize" id="0x7f0d02c5" />
-    <public type="layout" name="max_hybrid_native_ad_view" id="0x7f0d02c6" />
-    <public type="layout" name="max_native_ad_banner_icon_and_text_layout" id="0x7f0d02c7" />
-    <public type="layout" name="max_native_ad_banner_view" id="0x7f0d02c8" />
-    <public type="layout" name="max_native_ad_leader_view" id="0x7f0d02c9" />
-    <public type="layout" name="max_native_ad_media_banner_view" id="0x7f0d02ca" />
-    <public type="layout" name="max_native_ad_medium_template_1" id="0x7f0d02cb" />
-    <public type="layout" name="max_native_ad_mrec_view" id="0x7f0d02cc" />
-    <public type="layout" name="max_native_ad_recycler_view_item" id="0x7f0d02cd" />
-    <public type="layout" name="max_native_ad_small_template_1" id="0x7f0d02ce" />
-    <public type="layout" name="max_native_ad_vertical_banner_view" id="0x7f0d02cf" />
-    <public type="layout" name="max_native_ad_vertical_leader_view" id="0x7f0d02d0" />
-    <public type="layout" name="max_native_ad_vertical_media_banner_view" id="0x7f0d02d1" />
-    <public type="layout" name="mediation_debugger_ad_unit_detail_activity" id="0x7f0d02f7" />
-    <public type="layout" name="mediation_debugger_list_item_right_detail" id="0x7f0d02f8" />
-    <public type="layout" name="mediation_debugger_list_section" id="0x7f0d02f9" />
-    <public type="layout" name="mediation_debugger_list_section_centered" id="0x7f0d02fa" />
-    <public type="layout" name="mediation_debugger_list_view" id="0x7f0d02fb" />
-    <public type="layout" name="mediation_debugger_multi_ad_activity" id="0x7f0d02fc" />
-    <public type="layout" name="mediation_debugger_text_view_activity" id="0x7f0d02fd" />
     <public type="layout" name="messenger_button_send_blue_large" id="0x7f0d02fe" />
     <public type="layout" name="messenger_button_send_blue_round" id="0x7f0d02ff" />
     <public type="layout" name="messenger_button_send_blue_small" id="0x7f0d0300" />
@@ -9012,25 +8655,6 @@
     <public type="layout" name="messenger_button_send_white_round" id="0x7f0d0302" />
     <public type="layout" name="messenger_button_send_white_small" id="0x7f0d0303" />
     <public type="layout" name="mini_post" id="0x7f0d0304" />
-    <public type="layout" name="monetization_ads_feed_item" id="0x7f0d0305" />
-    <public type="layout" name="monetization_ads_internal_adtune_container" id="0x7f0d0306" />
-    <public type="layout" name="monetization_ads_internal_divkit" id="0x7f0d0307" />
-    <public type="layout" name="monetization_ads_internal_instream_skin_v1" id="0x7f0d0308" />
-    <public type="layout" name="monetization_ads_internal_instream_skin_v2" id="0x7f0d0309" />
-    <public type="layout" name="monetization_ads_internal_multibanner_controls" id="0x7f0d030a" />
-    <public type="layout" name="monetization_ads_internal_native_interstitial_close" id="0x7f0d030b" />
-    <public type="layout" name="monetization_ads_internal_native_interstitial_content" id="0x7f0d030c" />
-    <public type="layout" name="monetization_ads_internal_native_interstitial_landscape_horizontal_media" id="0x7f0d030d" />
-    <public type="layout" name="monetization_ads_internal_native_interstitial_landscape_sponsored_container" id="0x7f0d030e" />
-    <public type="layout" name="monetization_ads_internal_native_interstitial_landscape_vetrical_media" id="0x7f0d030f" />
-    <public type="layout" name="monetization_ads_internal_native_interstitial_portrait" id="0x7f0d0310" />
-    <public type="layout" name="monetization_ads_internal_native_rewarded_controls" id="0x7f0d0311" />
-    <public type="layout" name="monetization_ads_internal_native_rewarded_landscape" id="0x7f0d0312" />
-    <public type="layout" name="monetization_ads_internal_native_rewarded_portrait" id="0x7f0d0313" />
-    <public type="layout" name="monetization_ads_internal_outstream_controls_app_install" id="0x7f0d0314" />
-    <public type="layout" name="monetization_ads_internal_outstream_controls_default" id="0x7f0d0315" />
-    <public type="layout" name="monetization_ads_internal_outstream_controls_fullscreen_content_v1" id="0x7f0d0316" />
-    <public type="layout" name="monetization_ads_internal_rewarded_close_verification" id="0x7f0d0317" />
     <public type="layout" name="motion_tag_activity_header" id="0x7f0d0318" />
     <public type="layout" name="mtrl_alert_dialog" id="0x7f0d0319" />
     <public type="layout" name="mtrl_alert_dialog_actions" id="0x7f0d031a" />
@@ -9109,7 +8733,6 @@
     <public type="layout" name="sidebar_category_header" id="0x7f0d0363" />
     <public type="layout" name="spacer" id="0x7f0d0364" />
     <public type="layout" name="suggested_apps_regular_layout" id="0x7f0d0365" />
-    <public type="layout" name="suggested_apps_view_layout" id="0x7f0d0366" />
     <public type="layout" name="suggested_apps_with_image_layout" id="0x7f0d0367" />
     <public type="layout" name="support_simple_spinner_dropdown_item" id="0x7f0d0368" />
     <public type="layout" name="tab_match" id="0x7f0d0369" />
@@ -9190,7 +8813,6 @@
     <public type="layout" name="view_rate2" id="0x7f0d03b4" />
     <public type="layout" name="view_rate_comment_options" id="0x7f0d03b5" />
     <public type="layout" name="view_rate_info_panel" id="0x7f0d03b6" />
-    <public type="layout" name="view_rating_adfox" id="0x7f0d03b7" />
     <public type="layout" name="view_related_feed" id="0x7f0d03b8" />
     <public type="layout" name="view_repost" id="0x7f0d03b9" />
     <public type="layout" name="view_schedule_date_tab" id="0x7f0d03ba" />
@@ -9239,7 +8861,6 @@
     <public type="menu" name="favorite_actions" id="0x7f0f0004" />
     <public type="menu" name="favorites" id="0x7f0f0005" />
     <public type="menu" name="favorites_action_mode" id="0x7f0f0006" />
-    <public type="menu" name="mediation_debugger_activity_menu" id="0x7f0f0007" />
     <public type="menu" name="menu_blog" id="0x7f0f0008" />
     <public type="menu" name="menu_choose_country" id="0x7f0f0009" />
     <public type="menu" name="menu_favourites" id="0x7f0f000a" />
@@ -10511,34 +10132,6 @@
     <public type="string" name="message_subscribed_to_user" id="0x7f130539" />
     <public type="string" name="message_unsubscribed_from_user" id="0x7f13053a" />
     <public type="string" name="messenger_send_button_text" id="0x7f13053b" />
-    <public type="string" name="monetization_ads_internal_after_timer_value" id="0x7f13053c" />
-    <public type="string" name="monetization_ads_internal_before_timer_value" id="0x7f13053d" />
-    <public type="string" name="monetization_ads_internal_go" id="0x7f13053e" />
-    <public type="string" name="monetization_ads_internal_install" id="0x7f13053f" />
-    <public type="string" name="monetization_ads_internal_install_from_google_play" id="0x7f130540" />
-    <public type="string" name="monetization_ads_internal_instream_ad_position" id="0x7f130541" />
-    <public type="string" name="monetization_ads_internal_instream_call_to_action" id="0x7f130542" />
-    <public type="string" name="monetization_ads_internal_instream_skip" id="0x7f130543" />
-    <public type="string" name="monetization_ads_internal_instream_sponsored_default" id="0x7f130544" />
-    <public type="string" name="monetization_ads_internal_instream_sponsored_social" id="0x7f130545" />
-    <public type="string" name="monetization_ads_internal_rewarded_close_verification_button_close" id="0x7f130546" />
-    <public type="string" name="monetization_ads_internal_rewarded_close_verification_button_dismiss" id="0x7f130547" />
-    <public type="string" name="monetization_ads_internal_rewarded_close_verification_text" id="0x7f130548" />
-    <public type="string" name="monetization_ads_internal_rewarded_close_verification_title" id="0x7f130549" />
-    <public type="string" name="monetization_ads_internal_text_divider" id="0x7f13054a" />
-    <public type="string" name="monetization_ads_internal_text_divider_with_space" id="0x7f13054b" />
-    <public type="string" name="monetization_ads_internal_tools_age_text" id="0x7f13054c" />
-    <public type="string" name="monetization_ads_internal_tools_app_install_call_to_action_text" id="0x7f13054d" />
-    <public type="string" name="monetization_ads_internal_tools_app_install_call_to_action_text_large" id="0x7f13054e" />
-    <public type="string" name="monetization_ads_internal_tools_body_text" id="0x7f13054f" />
-    <public type="string" name="monetization_ads_internal_tools_call_to_action_text" id="0x7f130550" />
-    <public type="string" name="monetization_ads_internal_tools_domain_text" id="0x7f130551" />
-    <public type="string" name="monetization_ads_internal_tools_price_text" id="0x7f130552" />
-    <public type="string" name="monetization_ads_internal_tools_rating_text" id="0x7f130553" />
-    <public type="string" name="monetization_ads_internal_tools_review_count_text" id="0x7f130554" />
-    <public type="string" name="monetization_ads_internal_tools_sponsored_text" id="0x7f130555" />
-    <public type="string" name="monetization_ads_internal_tools_title_text" id="0x7f130556" />
-    <public type="string" name="monetization_ads_internal_tools_warning_text" id="0x7f130557" />
     <public type="string" name="move_item" id="0x7f130558" />
     <public type="string" name="msg_delete_post_fail" id="0x7f130559" />
     <public type="string" name="msg_delete_post_success" id="0x7f13055a" />
@@ -10608,7 +10201,6 @@
     <public type="string" name="my_feed" id="0x7f13059a" />
     <public type="string" name="my_feed_for_authorized" id="0x7f13059b" />
     <public type="string" name="national" id="0x7f13059c" />
-    <public type="string" name="native_ad_image" id="0x7f13059d" />
     <public type="string" name="native_body" id="0x7f13059e" />
     <public type="string" name="native_headline" id="0x7f13059f" />
     <public type="string" name="native_media_view" id="0x7f1305a0" />
@@ -11025,7 +10617,6 @@
     <public type="string" name="template_percent" id="0x7f13073b" />
     <public type="string" name="terms_of_payment" id="0x7f13073c" />
     <public type="string" name="terms_of_use" id="0x7f13073d" />
-    <public type="string" name="test_admob_unit_id" id="0x7f13073e" />
     <public type="string" name="text_khl" id="0x7f130740" />
     <public type="string" name="text_online_filter_new" id="0x7f130741" />
     <public type="string" name="text_online_filter_old" id="0x7f130742" />
@@ -11226,8 +10817,6 @@
     <public type="string" name="yandex_ads_context_allow_parsing" id="0x7f130805" />
     <public type="string" name="yandex_ads_context_do_not_parse" id="0x7f130806" />
     <public type="string" name="yandex_appmetrica" id="0x7f130807" />
-    <public type="string" name="yandex_mobileads_age_restricted_user" id="0x7f130808" />
-    <public type="string" name="yandex_mobileads_automatic_sdk_initialization" id="0x7f130809" />
     <public type="string" name="you_authorized_as" id="0x7f13080a" />
     <public type="string" name="you_authorized_through_social_network" id="0x7f13080b" />
     <public type="string" name="zero" id="0x7f13080c" />
@@ -11607,7 +11196,6 @@
     <public type="style" name="ListDivider" id="0x7f140198" />
     <public type="style" name="ListDividerVertical" id="0x7f140199" />
     <public type="style" name="LoginTour" id="0x7f14019a" />
-    <public type="style" name="MBridgeAppTheme" id="0x7f14019b" />
     <public type="style" name="MainApplicationTheme" id="0x7f14019c" />
     <public type="style" name="MainApplicationTheme.MonthViewStyle" id="0x7f14019d" />
     <public type="style" name="MatchCenterButton" id="0x7f14019e" />
@@ -11736,21 +11324,6 @@
     <public type="style" name="MessengerButtonText.White" id="0x7f140219" />
     <public type="style" name="MessengerButtonText.White.Large" id="0x7f14021a" />
     <public type="style" name="MessengerButtonText.White.Small" id="0x7f14021b" />
-    <public type="style" name="MonetizationAdsInternal" id="0x7f14021c" />
-    <public type="style" name="MonetizationAdsInternal.AdActivity" id="0x7f14021d" />
-    <public type="style" name="MonetizationAdsInternal.BaseCallToAction" id="0x7f14021e" />
-    <public type="style" name="MonetizationAdsInternal.BaseCallToActionTextAppearance" id="0x7f14021f" />
-    <public type="style" name="MonetizationAdsInternal.BaseContentAnimatedGradientCallToAction" id="0x7f140220" />
-    <public type="style" name="MonetizationAdsInternal.BottomAdtuneDialog" id="0x7f140221" />
-    <public type="style" name="MonetizationAdsInternal.BottomAdtuneDialogAnimation" id="0x7f140222" />
-    <public type="style" name="MonetizationAdsInternal.CallToAction" id="0x7f140223" />
-    <public type="style" name="MonetizationAdsInternal.CallToAction." id="0x7f140224" />
-    <public type="style" name="MonetizationAdsInternal.CallToActionTextAppearance" id="0x7f140225" />
-    <public type="style" name="MonetizationAdsInternal.ContentAnimatedCallToActionTextAppearance" id="0x7f140226" />
-    <public type="style" name="MonetizationAdsInternal.ContentAnimatedGradientCallToAction" id="0x7f140227" />
-    <public type="style" name="MonetizationAdsInternal.FullscreenDialog" id="0x7f140228" />
-    <public type="style" name="MonetizationAdsInternal.RatingBar.Small" id="0x7f140229" />
-    <public type="style" name="MonetizationAdsInternal.RewardedCallToAction" id="0x7f14022a" />
     <public type="style" name="MyActionMode" id="0x7f14022b" />
     <public type="style" name="MyTabLayout" id="0x7f14022c" />
     <public type="style" name="MyTabLayout.Fixed" id="0x7f14022d" />
@@ -12790,7 +12363,6 @@
     <public type="style" name="com_facebook_button_send" id="0x7f140657" />
     <public type="style" name="com_facebook_button_share" id="0x7f140658" />
     <public type="style" name="com_facebook_loginview_default_style" id="0x7f140659" />
-    <public type="style" name="myDialog" id="0x7f14065e" />
     <public type="style" name="tooltip_bubble_text" id="0x7f14065f" />
     <public type="style" name="Platform.V25.AppCompat" id="0x7f140244" />
     <public type="style" name="Platform.V25.AppCompat.Light" id="0x7f140245" />

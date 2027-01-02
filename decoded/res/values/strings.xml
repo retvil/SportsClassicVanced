@@ -212,48 +212,6 @@
     <string name="app_version">Версия %1$s</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="application_name">Sports ClassicVanced</string>
-    <string name="applovin_agree_message">Please press \"Continue\" if you choose to start using our app.</string>
-    <string name="applovin_alt_privacy_policy_text" />
-    <string name="applovin_continue_button_text">Continue</string>
-    <string name="applovin_creative_debugger_disabled_text">Enable the Creative Debugger SDK settings in order to view recent ads.</string>
-    <string name="applovin_creative_debugger_no_ads_text">No recently displayed ads found.</string>
-    <string name="applovin_gdpr_advertising_partners_screen_message">As explained in our Privacy Policy, with your consent, we may share this data with the following partners to allow them to serve personalized ads or content:</string>
-    <string name="applovin_gdpr_advertising_partners_screen_title">Personalized Ads and Content</string>
-    <string name="applovin_gdpr_analytics_partners_screen_message">As explained in our Privacy Policy, with your consent, we may share this data with the following partners to help measure performance and improve our products and services:</string>
-    <string name="applovin_gdpr_analytics_partners_screen_title">Performance Measurements and Product Development</string>
-    <string name="applovin_gdpr_are_you_sure_screen_message">"Allowing us and/or our partners to use this data for personalized ads and content and other purposes, as described in our Privacy Policy:
-
-• Gives you a more personalized experience, ads, and content
-
-• Helps support product improvements and developments
-
-• Allows you to participate in promotions"</string>
-    <string name="applovin_gdpr_are_you_sure_screen_title">Are you sure?</string>
-    <string name="applovin_gdpr_back_button_text">Back</string>
-    <string name="applovin_gdpr_learn_more_screen_bullet_1">Helping keep our App free!</string>
-    <string name="applovin_gdpr_learn_more_screen_bullet_2">Giving you a more personal experience, including personalized ads and content</string>
-    <string name="applovin_gdpr_learn_more_screen_bullet_3">Helping support product improvements and developments</string>
-    <string name="applovin_gdpr_learn_more_screen_bullet_4">Allowing you to participate in promotions</string>
-    <string name="applovin_gdpr_learn_more_screen_message_1">Thank you for downloading our App! Allowing us and our partners to use this data helps us create a unique App experience, including by:</string>
-    <string name="applovin_gdpr_learn_more_screen_message_2">You can always change your selections later. If you choose not to share your data, you will still be able to access the App and you will still receive ads. However, those ads may be less relevant to your interests.</string>
-    <string name="applovin_gdpr_main_screen_analytics_purposes_switch_text">Performance measurements and product development</string>
-    <string name="applovin_gdpr_main_screen_learn_more_button_text">Learn More</string>
-    <string name="applovin_gdpr_main_screen_message">"As explained in our Privacy Policy, with your consent, we collect certain information concerning your device, such as IP address and advertising identifiers. This data allows us and our partners to serve personalized ads and content and make improvements.
-
-Below you can choose to allow us and/or our partners to use this data for the following purposes:"</string>
-    <string name="applovin_gdpr_main_screen_personalized_advertising_purposes_switch_text">Personalized ads and content</string>
-    <string name="applovin_gdpr_main_screen_pp_and_tos_switch_text">I am over the age of sixteen, accept the Terms of Use, and acknowledge the Privacy Policy applies.</string>
-    <string name="applovin_gdpr_main_screen_privacy_policy_switch_text">I certify that I am over the age of sixteen and that I have read and understood the Privacy Policy.</string>
-    <string name="applovin_gdpr_main_screen_title">"Thank you for downloading 
-%s!"</string>
-    <string name="applovin_gdpr_understand_and_continue_button_text">I understand and confirm</string>
-    <string name="applovin_learn_more_screen_title">Help us keep %s free and more fun for you!</string>
-    <string name="applovin_list_item_image_description">Displays more info about the list item.</string>
-    <string name="applovin_pp_and_tos_title">To use %s you must agree to our Terms &amp; Conditions and affirm you have reviewed our Privacy Policy</string>
-    <string name="applovin_pp_title">To use %s you must affirm that you have reviewed and acknowledged our Privacy Policy.</string>
-    <string name="applovin_privacy_policy_text">Privacy Policy</string>
-    <string name="applovin_terms_of_service_text">Terms &amp; Conditions</string>
-    <string name="applovin_terms_of_use_text">Terms of Use</string>
     <string name="auth_footer">Продолжая, вы принимаете %1$s. Данные о собираемых данных представлены на странице %2$s.</string>
     <string name="auth_privacy_policy">Правила конфиденциальности</string>
     <string name="auth_user_agreement">Пользовательское соглашение</string>
@@ -1343,28 +1301,6 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="materialdrawer_lib_version">6.1.3</string>
     <string name="materialize_lib_version">1.2.0</string>
     <string name="max_numder">99+</string>
-    <string name="mbridge_cm_feedback_btn_text">feedback</string>
-    <string name="mbridge_cm_feedback_dialog_close_close">Close</string>
-    <string name="mbridge_cm_feedback_dialog_close_submit">Submit</string>
-    <string name="mbridge_cm_feedback_dialog_content_fraud">Fraud</string>
-    <string name="mbridge_cm_feedback_dialog_content_misleading">Misleading</string>
-    <string name="mbridge_cm_feedback_dialog_content_not_play">Not playing</string>
-    <string name="mbridge_cm_feedback_dialog_content_other">Other issues</string>
-    <string name="mbridge_cm_feedback_dialog_content_por_violence">Pornography &amp; Violence</string>
-    <string name="mbridge_cm_feedback_dialog_content_sound_problems">Sound problems</string>
-    <string name="mbridge_cm_feedback_dialog_privacy_des">Mintegral Privacy Policy</string>
-    <string name="mbridge_cm_feedback_dialog_submit_notice">Thanks for your feedback</string>
-    <string name="mbridge_cm_feedback_dialog_title">Report Ads</string>
-    <string name="mbridge_reward_appdesc">app desc</string>
-    <string name="mbridge_reward_apptitle">app title</string>
-    <string name="mbridge_reward_clickable_cta_btntext">Play Game</string>
-    <string name="mbridge_reward_endcard_ad">AD</string>
-    <string name="mbridge_reward_endcard_vast_notice">Do you want to learn more?</string>
-    <string name="mbridge_reward_heat_count_unit">w</string>
-    <string name="mbridge_reward_install">Install Now</string>
-    <string name="mbridge_reward_video_view_reward_time_complete">you have been rewarded</string>
-    <string name="mbridge_reward_video_view_reward_time_left">s left to be rewarded</string>
-    <string name="mbridge_reward_viewed_text_str">Viewed</string>
     <string name="mc_match_of_day_fonbet_bonus">Бонус 1000 рублей</string>
     <string name="mc_match_of_day_fonbet_bonus_kz">Бонус 3000 тенге</string>
     <string name="mc_match_of_day_fonbet_broadcast">Смотреть трансляцию</string>
@@ -1379,34 +1315,6 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="message_subscribed_to_user">Вы подписались на пользователя</string>
     <string name="message_unsubscribed_from_user">Вы отписались от пользователя</string>
     <string name="messenger_send_button_text">Send</string>
-    <string name="monetization_ads_internal_after_timer_value">сек</string>
-    <string name="monetization_ads_internal_before_timer_value">До начисления награды осталось</string>
-    <string name="monetization_ads_internal_go">Перейти</string>
-    <string name="monetization_ads_internal_install">Установить</string>
-    <string name="monetization_ads_internal_install_from_google_play">Установить из Google Play</string>
-    <string name="monetization_ads_internal_instream_ad_position">%1$d из %2$d</string>
-    <string name="monetization_ads_internal_instream_call_to_action">Перейти ➔</string>
-    <string name="monetization_ads_internal_instream_skip">Пропустить</string>
-    <string name="monetization_ads_internal_instream_sponsored_default">РЕКЛАМА</string>
-    <string name="monetization_ads_internal_instream_sponsored_social">СОЦИАЛЬНАЯ РЕКЛАМА</string>
-    <string name="monetization_ads_internal_rewarded_close_verification_button_close">Закрыть</string>
-    <string name="monetization_ads_internal_rewarded_close_verification_button_dismiss">Досмотреть</string>
-    <string name="monetization_ads_internal_rewarded_close_verification_text">Если закрыть рекламу до окончания таймера, награда за просмотр не будет начислена</string>
-    <string name="monetization_ads_internal_rewarded_close_verification_title">Закрыть рекламу?</string>
-    <string name="monetization_ads_internal_text_divider">·</string>
-    <string name="monetization_ads_internal_text_divider_with_space">·</string>
-    <string name="monetization_ads_internal_tools_age_text">3+</string>
-    <string name="monetization_ads_internal_tools_app_install_call_to_action_text">Установить</string>
-    <string name="monetization_ads_internal_tools_app_install_call_to_action_text_large">Установить из Google Play</string>
-    <string name="monetization_ads_internal_tools_body_text">Огромный выбор авто. Удобный поиск. Авто новые и с пробегом. Ежедневные обновления. Огромный выбор авто. Огромный выбор авто. Удобный поиск. Авто новые и с пробегом. Ежедневные обновления. Огромный выбор авто</string>
-    <string name="monetization_ads_internal_tools_call_to_action_text">Перейти на сайт</string>
-    <string name="monetization_ads_internal_tools_domain_text">domain</string>
-    <string name="monetization_ads_internal_tools_price_text">price</string>
-    <string name="monetization_ads_internal_tools_rating_text">rating</string>
-    <string name="monetization_ads_internal_tools_review_count_text">review count</string>
-    <string name="monetization_ads_internal_tools_sponsored_text">sponsored</string>
-    <string name="monetization_ads_internal_tools_title_text">Покупка и продажа элитных и дешёвых машин на Авто.ру</string>
-    <string name="monetization_ads_internal_tools_warning_text">Есть противопоказания. Обратитесь к специалисту Есть противопоказания. Обратитесь к специалисту</string>
     <string name="move_item">переместить категорию</string>
     <string name="msg_delete_post_fail">Не удалось удалить пост</string>
     <string name="msg_delete_post_success">Пост удален</string>
@@ -1476,7 +1384,6 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="my_feed">Моя лента</string>
     <string name="my_feed_for_authorized">"  МОЯ ЛЕНТА ДОСТУПНА АВТОРИЗИРОВАННЫМ ПОЛЬЗОВАТЕЛЯМ"</string>
     <string name="national">Национальные</string>
-    <string name="native_ad_image">Native ad image</string>
     <string name="native_body">Body</string>
     <string name="native_headline">Headline</string>
     <string name="native_media_view">Media View</string>
@@ -1903,7 +1810,6 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="template_percent">%1$d percent.</string>
     <string name="terms_of_payment">Деньги за подписку будут списаны с вашего аккаунта Google Play после подтверждения покупки. Ваша месячная/годовая подписка будет автоматически продлеваться каждый месяц/год, средства за нее будут списываться с аккаунта Google Play; деньги за подписку на постоянное отключение рекламы будут списаны единовременно. Вы можете отключить автоматическое продление подписки в любой момент в настройках вашего аккаунта Google Play. Отмена периода подписки после его начала не допускается.</string>
     <string name="terms_of_use">Условия использования</string>
-    <string name="test_admob_unit_id">ca-app-pub-3940256099942544/2247696110</string>
     <string name="text_amediateka">До конца августа дарим месяцы ваших любимых сериалов при покупке любой подписки.</string>
     <string name="text_khl">и получайте возможность разделить трофей с игроком любимого клуба</string>
     <string name="text_online_filter_new">Сначала новые</string>
@@ -2109,8 +2015,6 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="yandex_ads_context_allow_parsing">allow-parsing</string>
     <string name="yandex_ads_context_do_not_parse">do-not-parse</string>
     <string name="yandex_appmetrica">4f8a805b-9ca4-4fd0-ba2e-cd0de73eaa96</string>
-    <string name="yandex_mobileads_age_restricted_user">com.yandex.mobile.ads.AGE_RESTRICTED_USER</string>
-    <string name="yandex_mobileads_automatic_sdk_initialization">com.yandex.mobile.ads.AUTOMATIC_SDK_INITIALIZATION</string>
     <string name="you_authorized_as">"Вы авторизованы под именем 
  %1$s"</string>
     <string name="you_authorized_through_social_network">"Вы авторизованы через социальную сеть 

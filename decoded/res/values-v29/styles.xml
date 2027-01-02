@@ -29,7 +29,4 @@
         <item name="android:forceDarkAllowed">false</item>
         <item name="layout_constraintDimensionRatio">16:24</item>
     </style>
-    <style name="MonetizationAdsInternal.AdActivity" parent="@android:style/Theme.Translucent.NoTitleBar">
-        <item name="android:forceDarkAllowed">false</item>
-    </style>
 </resources>
