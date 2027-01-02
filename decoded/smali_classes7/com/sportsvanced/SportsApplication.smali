@@ -1400,6 +1400,19 @@
 
     .line 162
     :cond_0
+
+    # fg: hoisted metrica-kill flag (before Firebase/DI; ads bridge may fire on worker thread)
+    invoke-static {p0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :fg_early_done
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    :fg_early_done
     invoke-static {p0}, Lcom/google/firebase/FirebaseApp;->initializeApp(Landroid/content/Context;)Lcom/google/firebase/FirebaseApp;
 
     .line 164
@@ -1427,6 +1440,20 @@
 
     invoke-interface {v1, p0}, Lcom/sportsvanced/di/components/AppComponent;->inject(Lcom/sportsvanced/SportsApplication;)V
 
+    .line 167
+    invoke-static {p0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :fg_metrica_default
+
+    const/4 v1, 0x1
+
+    sput-boolean v1, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    goto :fg_metrica_done
+
+    :fg_metrica_default
     .line 168
     invoke-virtual {p0}, Lcom/sportsvanced/SportsApplication;->getAppConfig()Lcom/sportsvanced/modules/core/config/app/ApplicationConfig;
 
@@ -1453,6 +1480,8 @@
 
     .line 170
     invoke-static {p0}, Lcom/yandex/metrica/YandexMetrica;->enableActivityAutoTracking(Landroid/app/Application;)V
+
+    :fg_metrica_done
 
     .line 172
     sget-object v1, Lcom/sportsvanced/modules/core/applinks/core/AppLink;->Companion:Lcom/sportsvanced/modules/core/applinks/core/AppLink$Companion;
@@ -1532,7 +1561,18 @@
 
     move-result-object v0
 
+    invoke-static {v0}, Lcom/sportsvanced/modules/utils/ForkUiPreferences;->isGraphicsEnabled(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-eqz v1, :fg_push_default
+
+    goto :fg_push_done
+
+    :fg_push_default
     invoke-static {v0}, Lcom/yandex/metrica/push/YandexMetricaPush;->init(Landroid/content/Context;)V
+
+    :fg_push_done
 
     .line 202
     invoke-static {p0}, Lcom/sportsvanced/modules/utils/Typefaces;->init(Landroid/content/Context;)V

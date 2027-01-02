@@ -355,12 +355,20 @@
 
     .line 59
     :cond_2
+    sget-boolean v3, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v3, :fg_push_proc_default
+
+    goto :fg_push_proc_skip
+
+    :fg_push_proc_default
     new-instance v3, Lcom/yandex/metrica/push/firebase/MetricaMessagingService;
 
     invoke-direct {v3}, Lcom/yandex/metrica/push/firebase/MetricaMessagingService;-><init>()V
 
     invoke-virtual {v3, v0, v1}, Lcom/yandex/metrica/push/firebase/MetricaMessagingService;->processPush(Landroid/content/Context;Lcom/google/firebase/messaging/RemoteMessage;)V
 
+    :fg_push_proc_skip
     :cond_3
     const-string v3, "type"
 

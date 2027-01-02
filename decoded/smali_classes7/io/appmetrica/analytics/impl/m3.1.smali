@@ -175,6 +175,17 @@
 .method public final c()Z
     .locals 4
 
+
+    # fg: fg_m3_go
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v0, :fg_m3_go
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :fg_m3_go
     .line 1
     iget-object v0, p0, Lio/appmetrica/analytics/impl/m3;->h:Lio/appmetrica/analytics/impl/Hb;
 

@@ -341,6 +341,15 @@
 .method public final b()V
     .locals 4
 
+
+    # fg: fg_zb_go
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v0, :fg_zb_go
+
+    return-void
+
+    :fg_zb_go
     .line 2
     monitor-enter p0
 

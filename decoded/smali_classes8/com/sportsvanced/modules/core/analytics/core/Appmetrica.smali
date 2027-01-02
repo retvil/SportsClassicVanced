@@ -17,6 +17,8 @@
 # static fields
 .field public static final Companion:Lcom/sportsvanced/modules/core/analytics/core/Appmetrica$Companion;
 
+.field public static sFgNoMetrica:Z
+
 
 # instance fields
 .field private final androidId:Ljava/lang/String;
@@ -221,6 +223,14 @@
         }
     .end annotation
 
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v0, :fg_track_default
+
+    return-void
+
+    :fg_track_default
+
     const-string v0, "event"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
@@ -255,6 +265,14 @@
 
 .method public trackUserProfile()V
     .locals 1
+
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v0, :fg_track_profile_default
+
+    return-void
+
+    :fg_track_profile_default
 
     .line 35
     iget-object v0, p0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->androidId:Ljava/lang/String;

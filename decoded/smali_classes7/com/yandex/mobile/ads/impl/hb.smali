@@ -141,6 +141,13 @@
 .method public final a(Landroid/content/Context;Ljava/lang/String;Lcom/yandex/mobile/ads/impl/z41;)V
     .locals 1
 
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v0, :fg_hb_reporter_go
+
+    return-void
+
+    :fg_hb_reporter_go
     const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V

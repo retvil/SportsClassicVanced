@@ -336,6 +336,15 @@
         .end annotation
     .end param
 
+
+    # fg: metrica kill gate - all reporter activation funnels through here
+    sget-boolean v0, Lcom/sportsvanced/modules/core/analytics/core/Appmetrica;->sFgNoMetrica:Z
+
+    if-eqz v0, :fg_sb_go
+
+    return-void
+
+    :fg_sb_go
     monitor-enter p0
 
     .line 33
